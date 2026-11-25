@@ -275,8 +275,8 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-11-23",
- "swept": "2026-11-23",
+ "checked": "2026-11-24",
+ "swept": "2026-11-24",
  "items": [
   {
    "id": "nvda-huang-back",
@@ -284,9 +284,9 @@ window.BUBBLE = {
    "status": "context",
    "rule": null,
    "size": null,
-   "text": "Nvidia's board reinstated Jensen Huang as president and chief executive on Monday by a unanimous vote, and said its committee's investigation will run to its conclusion. NBC reported that major U.S. stock indexes rose sharply on Monday on his return.",
-   "why": "Context, zero points. A change at the top is not one of the scoring rules, and the price move that followed is a price. A bounce counts the same as a fall: nothing. The day's closing numbers are added at the next refresh.",
-   "gains": "Said by Nvidia's board in its own release, with the price move from NBC News. The release says the vote was unanimous and the investigation continues. What changed since he resigned, and who gains from a fast return?",
+   "text": "Nvidia's board reinstated Jensen Huang as president and chief executive on Monday by a unanimous vote, and said its committee's investigation will run to its conclusion. At the close Nvidia was up 31.48 percent at 165.05 dollars, the S&P 500 up 4.73 percent at 7,237.17 and the Nasdaq composite up 6.51 percent. NBC notes Nvidia was still down 30 percent from its October 6 record high.",
+   "why": "Context, zero points. A change at the top is not one of the scoring rules, and the price move that followed is a price. A bounce counts the same as a fall: nothing. The figures are the day's closing numbers from two end-of-day recaps.",
+   "gains": "Said by Nvidia's board in its own release, with the closing prices from The Motley Fool and StockTitan and the record-high comparison from NBC News. The release says the vote was unanimous and the investigation continues. What changed since he resigned, and who gains from a fast return?",
    "use": "Treat a bounce the way you treat a fall. The investigation is still open, so wait for what it finds.",
    "sources": [
     {
@@ -298,6 +298,21 @@ window.BUBBLE = {
      "name": "NBC News",
      "date": "2026-11-23",
      "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833"
+    },
+    {
+     "name": "The Motley Fool",
+     "date": "2026-11-23",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/"
+    },
+    {
+     "name": "The Motley Fool, market close",
+     "date": "2026-11-23",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/"
+    },
+    {
+     "name": "StockTitan",
+     "date": "2026-11-23",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
     }
    ],
    "quotes": [
@@ -319,12 +334,34 @@ window.BUBBLE = {
     },
     {
      "source": "NBC News",
-     "quote": "Major U.S. stock indexes soared Monday, as Wall Street cheered Jensen Huang's return to Nvidia",
+     "quote": "Major U.S. stock indexes soared Monday to their best day since April 2025, as Wall Street cheered Jensen Huang’s return to Nvidia.",
+     "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "staged a historic comeback on Monday, November 23, surging 31.48% to close at $165.05",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-nvidia-surges-31-adding-nearly-usd1-trillion-in-market-value-as-jensen-huang-reclaims-ceo-role/",
+     "about": "Nvidia's shares"
+    },
+    {
+     "source": "StockTitan",
+     "quote": "The S&P 500 index itself closed at 7,237.17 at 4:00 p.m. ET, up 4.73% from Friday's close.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    },
+    {
+     "source": "The Motley Fool, market close",
+     "quote": "surged 6.51% to 24,090",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/",
+     "about": "the Nasdaq Composite on November 23"
+    },
+    {
+     "source": "NBC News",
+     "quote": "Even with the day’s jump higher, Nvidia shares are still down 30% from their record high on Oct. 6.",
      "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833"
     }
    ],
    "kind": "bounce",
-   "short": "US stock indexes rose as Nvidia's chief was reinstated"
+   "short": "Nvidia rose 31.48 percent as its chief was reinstated"
   },
   {
    "id": "nvda-nov20-fall",
@@ -3998,6 +4035,287 @@ window.BUBBLE = {
    "date_label": "Jan 8",
    "kind": "bounce",
    "short": "Zhipu AI rose in its Hong Kong debut, week not checked"
+  },
+  {
+   "id": "hpe-after-results-nov23",
+   "date": "2026-11-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "HPE reported fiscal fourth-quarter revenue of 14.5 billion dollars, up 50 percent from a year earlier, with server sales up 94.7 percent to 8.8 billion, and raised its fiscal 2027 revenue outlook. Its forecast for the current quarter, 14 billion to 14.6 billion dollars, sat just under the highest analyst estimate of 14.7 billion. Its shares were down 6.90 percent after hours.",
+   "why": "Context, zero points. An after-hours price is not a close, and the results were mixed: sales and the year's outlook rose, but the forecast for this quarter came in under the most hopeful estimate. That is not a clean fall on good news. Prices alone do not score.",
+   "gains": "Said by HPE in its own results, with the after-hours price from StockTitan and the estimates from Stocktwits. StockTitan notes the release does not explain the move. Who set the highest estimate, and who gains when a forecast is measured against it?",
+   "use": "Wait for the next full day's close before reading meaning into an after-hours move.",
+   "sources": [
+    {
+     "name": "StockTitan",
+     "date": "2026-11-23",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    },
+    {
+     "name": "Stocktwits",
+     "date": "2026-11-23",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "StockTitan",
+     "quote": "HPE was down 6.90% in after-hours trading at 7:59 p.m. ET on November 23, 2026, against its 4:00 p.m. ET close.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    },
+    {
+     "source": "StockTitan",
+     "quote": "That evening it reported fiscal fourth-quarter revenue of $14.5 billion, up 50% from a year earlier, and raised its revenue outlook for fiscal 2027.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
+     "about": "HPE"
+    },
+    {
+     "source": "StockTitan",
+     "quote": "The release does not explain the stock move.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
+     "about": "HPE's results release"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "For the current fiscal first quarter ending in January, HPE forecast revenue between $14 billion and $14.6 billion.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "the top-line range fell just shy of the most bullish analyst projections of $14.7 billion",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
+     "about": "HPE's forecast for the current quarter"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "server revenue soared 94.7% to $8.8 billion",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
+     "about": "HPE's Cloud & AI division in the quarter"
+    }
+   ],
+   "kind": "drop",
+   "short": "HPE fell 6.90 percent after hours on its results night"
+  },
+  {
+   "id": "musk-cash-shortage-warning",
+   "date": "2026-11-21",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Elon Musk wrote on X that the cash shortage will be nuts next year, and that even a few months of industry delays between paying for computing power and earning money from it will mean hundreds of billions of extra dollars just for working capital. He asked where that money will come from.",
+   "why": "Context, zero points. A warning is a reading, not an event, and a forecast is not a fact yet. It leans closer because it asks who will lend to cover the gap. IBTimes UK notes he gave no public working for the figure.",
+   "gains": "Said by Elon Musk in his own post, as quoted by Business Today and IBTimes UK. Who gains from a warning that money will be short, and who would be doing the lending?",
+   "use": "Watch the money itself: new loans and bond sales for data center builders, and the rates they pay.",
+   "sources": [
+    {
+     "name": "Business Today",
+     "date": "2026-11-22",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
+    },
+    {
+     "name": "IBTimes UK",
+     "date": "2026-11-23",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Business Today",
+     "quote": "Musk wrote on X",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
+    },
+    {
+     "source": "Business Today",
+     "quote": "The cash shortage is also going to be nuts next year. Even cumulative industry delays of a few months between paying for compute and getting it reliable enough to generate revenue will mean hundreds of billions of incremental dollars just for working capital. Where will that come from?",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22",
+     "about": "Elon Musk, in his post on X"
+    },
+    {
+     "source": "IBTimes UK",
+     "quote": "The warning on Saturday, 21 November 2026",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
+     "about": "Elon Musk's post"
+    },
+    {
+     "source": "IBTimes UK",
+     "quote": "He provided no public calculations for his estimate",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
+     "about": "Elon Musk"
+    }
+   ],
+   "short": "Musk warned of a cash shortage for AI builders next year",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "spacex-74b-campuses-nov12",
+   "date": "2026-11-12",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "SpaceX said it plans to invest more than 74 billion dollars in two AI computing campuses: more than 24 billion at its Starbase site in South Texas and about 50 billion in Cochise County, Arizona.",
+   "why": "Context, zero points. This is a new plan, not a raise of a spending plan SpaceX had already given, and the spending-raised rule scores only a raise. It is listed so the size of the build-out is on the record.",
+   "gains": "Said by SpaceX in its own release, as reported by StockAnalysis. SpaceX presented the plan as good for the towns near the sites. Who gains from a large headline number, and over how many years will it be spent?",
+   "use": "Set the 74 billion next to what SpaceX already spends: 16.4 billion dollars on capital projects in its third quarter.",
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "date": "2026-11-13",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "StockAnalysis",
+     "quote": "said on Thursday that it plans to invest more than $74B in two AI supercomputing campuses in Texas and Arizona.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX, on November 12"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "The company expects to spend more than $24B at its Starbase site in South Texas.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "About $50B goes to Cochise County, a rural part of Arizona east of Tucson.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "SpaceX presented the plan as good for the towns around the sites.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "It spent $16.4B on capital projects in the quarter",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX, in its third quarter"
+    }
+   ]
+  },
+  {
+   "id": "pltr-cto-plan-sale-nov19",
+   "date": "2026-11-19",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Palantir's chief technology officer, Shyam Sankar, converted 300,000 Class B shares to Class A on November 19 and sold them on the open market. His filing says the sales ran under a trading plan entered into on August 10, 2026, the same plan as his earlier sales.",
+   "why": "Context, zero points. A sale under a plan set in advance is routine. Only an open-market sale or purchase outside a plan would score, and it would always be small.",
+   "gains": "Said by his own filing with the Securities and Exchange Commission. A plan is set before the news is known. Did the pace of selling change after the plan was set?",
+   "use": "Check the footnote for a preset plan and its date before reading meaning into an insider sale.",
+   "sources": [
+    {
+     "name": "SEC filing, Palantir",
+     "date": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "Officer title: Chief Technology Officer and Executive Vice President.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "undertaken on November 19, 2026 pursuant to a preexisting Rule 10b5-1 trading plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar's sales"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "entered into on August 10, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "the Palantir trading plan"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "The Reporting Person converted 300,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar"
+    }
+   ],
+   "date_label": "Nov 19",
+   "short": "Palantir's tech chief sold again under his preset plan",
+   "signal": "insiders",
+   "lean": "none"
+  },
+  {
+   "id": "tsmc-nov23-bounce",
+   "date": "2026-11-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "TSMC's US-listed shares rose 44.89 dollars, or 14.08 percent, on Monday, November 23, to close at 363.60 dollars after falling 9.48 percent to 318.71 dollars on Friday, November 20. It was the shares' largest one-day percentage gain since October 28, 2008, when they rose 21.07 percent, though the close stayed about 25 percent below the October 5 record of 485.80 dollars.",
+   "why": "Context, zero points. A bounce counts the same as a fall: zero points. Listed so big rallies sit on the price-moves board beside big falls.",
+   "gains": "Said by exchange closing prices, as reported in a markets recap. Who gains from framing a single-day rally as a turning point while the shares remain about 25 percent below their October 5 record?",
+   "use": "Keep a single big up-day in context by checking the close before it and the record high above it.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-11-24",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "On Monday, November 23, 2026, the U.S.-listed shares of Taiwan Semiconductor Manufacturing ... rose $44.89, or 14.08%, and closed at $363.60.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "The gain followed a 9.48% drop to $318.71 on Friday, November 20.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Monday was the ADR's biggest one-day percentage gain since October 28, 2008, when it rose 21.07%.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "still closed about 25% below its record close of $485.80 on October 5, 2026",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares on November 23"
+    }
+   ],
+   "kind": "bounce",
+   "short": "TSMC US shares rose 14.08 percent, best day since 2008"
+  },
+  {
+   "id": "ant-founders-ipo-sale-nov20",
+   "date": "2026-11-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Anthropic's first insider sale filings, posted after the close on Monday, November 23, show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at the 83.00 dollar offering price, or 280,405,374 dollars each and about 560.8 million dollars together.",
+   "why": "Context, zero points. Shares sold at the 83.00 dollar offering price as part of the IPO are not open-market sales under the insiders-sell rule, and Anthropic's pricing release already disclosed shares sold by existing holders.",
+   "gains": "Said by Anthropic's insider filings, as reported in a markets recap. Who receives the proceeds when founders sell shares in a listing, and how much of their stake did they keep?",
+   "use": "Distinguish IPO offering sales by existing holders from open-market sales after trading begins, and check what share of each seller's stake was sold.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-11-24",
+     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Anthropic (NASDAQ:ANT) posted its first insider sale filings after the close on Monday, November 23, 2026. They show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at $83.00 a share. That comes to $280,405,374 each, or about $560.8 million together.",
+     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
+    }
+   ],
+   "short": "Anthropic founders sold 560.8 million of stock at IPO price",
+   "signal": "insiders",
+   "lean": "none"
   }
  ],
  "playbook": {
