@@ -279,6 +279,116 @@ window.BUBBLE = {
  "swept": "2026-11-24",
  "items": [
   {
+   "id": "banks-sell-dc-loans-nov25",
+   "date": "2026-11-25",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "ING offered about 500 million dollars of data center loans for sale, HSBC sold about 300 million dollars of a loan for a New Mexico project at prices in the mid-80s percent of face value, and Societe Generale sought buyers for 300 million dollars of loans tied to Oracle projects. Together about 1.1 billion dollars sold or offered.",
+   "why": "Context, zero points. Banks selling loans is not a scoring rule, and the details rest on people familiar with the sales. The source says the discounts are a repricing of building risk, not proof that borrowers stopped paying.",
+   "gains": "Said by people familiar with the sales, as reported by Roic and Crypto Briefing. Who buys a loan at a discount, and who gains when the original lender steps back?",
+   "use": "Watch the price a loan sells for. Near face value means buyers trust the project; a deep discount means they are worried about it.",
+   "sources": [
+    {
+     "name": "Roic",
+     "date": "2026-11-25",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "name": "Crypto Briefing",
+     "date": "2026-11-25",
+     "url": "https://cryptobriefing.com/banks-sell-ai-data-center-loans/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Roic",
+     "quote": "ING has offered approximately $500 million in data center loans for sale",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "source": "Roic",
+     "quote": "according to people familiar with the matter",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "source": "Roic",
+     "quote": "HSBC sold roughly $300 million of an $18 billion construction-financing package for Project Jupiter at prices in the mid-80s percent of face value",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "source": "Roic",
+     "quote": "The three figures total approximately $1.1 billion of loans sold or offered",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "source": "Roic",
+     "quote": "The discounts reflect a repricing of construction risk rather than evidence that banks have stopped financing AI or that borrowers have defaulted.",
+     "url": "https://www.roic.ai/news/banks-offload-ai-data-center-loans-as-construction-risks-mount-11-25-2026"
+    },
+    {
+     "source": "Crypto Briefing",
+     "quote": "Société Générale is trying to offload $300 million in loans linked to Oracle projects in Wisconsin and Texas.",
+     "url": "https://cryptobriefing.com/banks-sell-ai-data-center-loans/"
+    },
+    {
+     "source": "Crypto Briefing",
+     "quote": "HSBC reportedly sold roughly $300 million of a separate loan tied to a New Mexico project, at a discount.",
+     "url": "https://cryptobriefing.com/banks-sell-ai-data-center-loans/"
+    }
+   ],
+   "short": "Banks offered about 1.1 billion of data center loans for sale",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "nov27-best-week",
+   "date": "2026-11-27",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On Friday, in a session cut short after Thanksgiving, the S&P 500 rose 1.6 percent to 7,297.49 and the Nasdaq 2.3 percent to 24,129.50. The S&P 500 gained 5.6 percent for the week, its best week since April 2025, a week after it had closed more than 10 percent below its record.",
+   "why": "Context, zero points. Prices moving up or down do not score. A bounce is listed the same way as a fall.",
+   "gains": "Said by the Associated Press from the day's closing numbers. Who gains when a sharp fall is followed by a sharp rise, and what changed in between?",
+   "use": "Treat a big week up the way you treat a big week down: look for the cause, not the mood.",
+   "sources": [
+    {
+     "name": "Associated Press (WSVN)",
+     "date": "2026-11-27",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "The S&P 500 index rose 1.6%.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "The benchmark index notched a gain of 5.6% for the week, its strongest since April of 2025.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "It also marks a sharp turnaround from last week, when the S&P 500 index slumped and finished more than 10% below its all-time high set last month.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "All told, the S&P 500 rose 114.71 points to 7,297.49. The Dow gained 591.99 points, or 1.2%, to 50,774.94, and the Nasdaq rose 543.70 points, or 2.3%, to 24,129.50.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "U.S. markets were closed on Thursday for Thanksgiving.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "kind": "bounce",
+   "short": "S&P 500 had its best week since April 2025"
+  },
+  {
    "id": "spacex-chip-debt-nov19",
    "date": "2026-11-19",
    "status": "scored",
