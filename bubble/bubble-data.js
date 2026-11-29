@@ -275,9 +275,140 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-11-24",
+ "checked": "2026-11-28",
  "swept": "2026-11-24",
  "items": [
+  {
+   "id": "spacex-chip-debt-nov19",
+   "date": "2026-11-19",
+   "status": "scored",
+   "rule": "debt",
+   "size": "medium",
+   "text": "SpaceX sold 32 billion dollars of bonds through a trust that buys Nvidia chips and leases them to the company. The largest piece, about 25.2 billion dollars, was priced to yield 8.259 percent, when high-grade company debt averaged 5.95 percent.",
+   "why": "AI spending paid for with borrowed money: 32 billion dollars, so 10 to 100 billion is medium. The trust keeps the debt off SpaceX's own books, but its lease payments are what pay the lenders back.",
+   "gains": "Said by Bloomberg, as reported by Quartz and The Motley Fool. Who earns the 8 percent, who arranged the trust, and who carries the risk if the chips lose value before the leases end?",
+   "use": "Compare what a borrower pays with the average for safe company debt. A wide gap is lenders asking to be paid for risk.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-11-20",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "name": "Quartz",
+     "date": "2026-11-20",
+     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "SpaceX sold $32 billion of bonds through a trust that buys Nvidia chips and leases them to the company, with the largest piece priced at a yield above 8%.",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The largest piece, about $25.2 billion, was priced at a yield of 8.259%. The average yield on high-grade U.S. corporate debt was 5.95% that day",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "Functionally, however, SpaceX is still the one borrowing, and its quarterly lease payments are what pay the bondholders back.",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "Quartz",
+     "quote": "SpaceX sold $32 billion of debt tied to Nvidia $NVDA chips on Thursday, with most of it priced at yields above 8%, according to Bloomberg.",
+     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
+    }
+   ],
+   "rail": "SpaceX borrowed 32 billion dollars to pay for Nvidia chips",
+   "event": "spacex-chip-debt-2026-11"
+  },
+  {
+   "id": "sp-nvda-creditwatch-nov25",
+   "date": "2026-11-25",
+   "status": "scored",
+   "rule": "downgrade",
+   "size": "small",
+   "text": "S&P put Nvidia's AA issuer and senior unsecured debt ratings on CreditWatch negative, with a possible cut of one notch within 90 days, and lowered its management and governance assessment to neutral from positive. Moody's kept its Aa1 rating and stable outlook the same day. Nvidia's shares closed at 149.30 dollars, down 3.91 percent.",
+   "why": "A rating firm signalling a possible cut on an AI borrower's debt. The rating itself was not cut, so it is sized like an outlook change: small. The share move that day is part of the same event and does not count again. Moody's earlier outlook change is a separate event by a separate firm.",
+   "gains": "Said by S&P Global Ratings, as reported by InvestingLive and FinanceFeeds. Moody's read the same week the other way. Who gains when two rating firms disagree, and what would settle it?",
+   "use": "A watch is a rating firm saying it may move. Note the 90 day clock and watch for board changes that could head off a cut.",
+   "sources": [
+    {
+     "name": "InvestingLive",
+     "date": "2026-11-26",
+     "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/"
+    },
+    {
+     "name": "FinanceFeeds",
+     "date": "2026-11-26",
+     "url": "https://financefeeds.com/nvidia-shares-sp-creditwatch-negative/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "InvestingLive",
+     "quote": "S&P placed Nvidia's AA issuer and senior unsecured debt ratings on CreditWatch negative, with a possible downgrade within 90 days",
+     "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/"
+    },
+    {
+     "source": "InvestingLive",
+     "quote": "It expects any cut to be limited to one notch",
+     "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/",
+     "about": "S&P Global Ratings"
+    },
+    {
+     "source": "InvestingLive",
+     "quote": "It lowered its management and governance assessment to neutral from positive",
+     "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/",
+     "about": "S&P Global Ratings, on Nvidia"
+    },
+    {
+     "source": "InvestingLive",
+     "quote": "Moody's kept its Aa1 rating and stable outlook on the same day",
+     "url": "https://investinglive.com/stocks/s-p-puts-nvidia-s-aa-rating-on-watch-for-a-possible-cut-as-moody-s-holds-steady/"
+    },
+    {
+     "source": "FinanceFeeds",
+     "quote": "Nvidia shares closed at $149.30 on Wednesday, 25 November, down 3.91%, after S&P Global Ratings placed the chipmaker",
+     "url": "https://financefeeds.com/nvidia-shares-sp-creditwatch-negative/"
+    }
+   ],
+   "rail": "S&P put Nvidia's AA rating on watch for a possible one-notch cut",
+   "event": "nvidia-rating-sp-2026-11"
+  },
+  {
+   "id": "ant-first-week-nov27",
+   "date": "2026-11-27",
+   "status": "scored",
+   "rule": "demand",
+   "size": "medium",
+   "text": "Anthropic's shares, sold at 83 dollars, closed the first full week of trading at 91.88 dollars after rising 11 percent on Friday, about 10.7 percent above the asking price and below the 115 dollar high of the first day.",
+   "why": "New AI shares still above their asking price after a full week on the open market: about 10.7 percent above, so 5 to 15 percent is medium. The buyers are not named, the price is well off its first-day high, and a hot start can also mark a top.",
+   "gains": "Said by the exchange's closing prices, as reported by the Associated Press. Who gains from a listing that holds its price: the company, its banks, its early holders? Does one week show lasting demand?",
+   "use": "Keep the 83 dollar asking price in mind. If the shares fall below it later, that is worth noting as much as this.",
+   "sources": [
+    {
+     "name": "Associated Press (WSVN)",
+     "date": "2026-11-27",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "Anthropic, which is the first major frontier lab to go public, rose 11% to $91.88. It remains above its IPO price of $83 per share, though it has eased back from reaching a high of $115 on its first day of trading last week.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "rail": "Anthropic's shares held above their 83 dollar asking price after a full week",
+   "derived": [
+    "about 10.7 percent above the asking price: 91.88 divided by 83 is 1.107"
+   ],
+   "event": "anthropic-listing-week-2026-11"
+  },
   {
    "id": "nvda-huang-back",
    "date": "2026-11-23",
