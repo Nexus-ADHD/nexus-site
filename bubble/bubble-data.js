@@ -275,9 +275,230 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "swept": "2026-11-24",
  "items": [
+  {
+   "id": "akamai-sp-junk-nov9",
+   "date": "2026-11-09",
+   "status": "scored",
+   "rule": "downgrade",
+   "size": "big",
+   "text": "S&P cut Akamai's credit rating to BB+ from BBB-, from the lowest investment grade into junk, and Moody's cut it one notch to Baa3, the lowest investment grade, both on the same day. Both pointed to higher borrowing in 2027. Akamai was selling 2.5 billion dollars of convertible bonds to pay for its cloud build-out, which includes an 11.6 billion dollar computing deal with Anthropic, after its bank lenders agreed to let it take on the extra debt.",
+   "why": "A rating firm cut an AI borrower's rating across the line between investment grade and junk, so it is big. Moody's cut on the same day for the same borrowing, so the two cuts are one event, sized on the larger move and scored once. The bond sale and the bank waivers that came with it are part of the same event and are not scored again.",
+   "gains": "Said by S&P and Moody's, as reported by IFR and Capmad. Who gains when a borrower keeps raising money as its rating falls: the banks that sell the bonds, the buyers paid 1 percent, or the AI lab the computing is for?",
+   "use": "Find the line between investment grade and junk on a rating chart. Watch whether other AI cloud borrowers that fund build-outs with convertible bonds get the same treatment.",
+   "sources": [
+    {
+     "name": "IFR",
+     "date": "2026-11-14",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
+    },
+    {
+     "name": "Capmad",
+     "date": "2026-11-10",
+     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "IFR",
+     "quote": "S&P moved it into junk territory at BB+ from BBB",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai"
+    },
+    {
+     "source": "IFR",
+     "quote": "cut it one notch to the lowest investment-grade rating of Baa3",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Moody's, on Akamai"
+    },
+    {
+     "source": "IFR",
+     "quote": "both downgraded Akamai on Monday due to elevated leverage in 2027",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Moody's and S&P"
+    },
+    {
+     "source": "Capmad",
+     "quote": "On 9 November 2026, Moody's Ratings and S&P Global Ratings simultaneously cut Akamai Technologies' credit ratings",
+     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
+    },
+    {
+     "source": "IFR",
+     "quote": "Akamai Technologies raised US$2.5bn on Monday from the two-part sale of convertible bonds to fund the continued buildout of its cloud infrastructure business, after gaining waivers from bank lenders to take on the extra debt and despite being downgraded by two ratings agencies.",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
+    },
+    {
+     "source": "IFR",
+     "quote": "including to support an US$11.6bn compute offtake agreement signed in September with Anthropic",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai's planned capex"
+    },
+    {
+     "source": "IFR",
+     "quote": "The two-year CB launched at US$1.1bn and priced at a 1% coupon",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai's convertible bonds"
+    }
+   ],
+   "rail": "S&P cut Akamai's rating into junk over debt for its AI cloud build-out",
+   "event": "akamai-ratings-2026-11"
+  },
+  {
+   "id": "adi-nov24-fall",
+   "date": "2026-11-24",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Analog Devices fell 17.37 percent on Tuesday to close at 312.95 dollars, its worst day since May 1998, right after a quarter that beat on revenue and earnings. It gave a cautious outlook for its next quarter and plans for a sizeable rise in capital spending.",
+   "why": "Context, zero points. Half of its sales are industrial, so it is not read as an AI stock here, and the outlook was cautious, so it is not a clean fall on good news. Prices alone do not score.",
+   "gains": "Said by a markets writer on Yahoo Finance and by Simply Wall St, from the day's closing price and the company's results. Who gains from a big one-day fall in a chipmaker that beat its numbers?",
+   "use": "When a company beats and still falls, read its outlook and spending plan: that is usually what the price is reacting to.",
+   "sources": [
+    {
+     "name": "24/7 Wall St. (Yahoo Finance)",
+     "date": "2026-11-25",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
+    },
+    {
+     "name": "Simply Wall St",
+     "date": "2026-11-27",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "The stock fell 17.37% Tuesday and closed at $312.95.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "That was its worst day since May 1998 in daily price history going back to 1980",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "The gap opened right after a quarter that beat on both revenue and earnings.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "industrial makes up 50% of ADI's sales",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
+    },
+    {
+     "source": "Simply Wall St",
+     "quote": "then issued a cautious outlook for fiscal Q1",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "Simply Wall St",
+     "quote": "plans for a sizeable increase in capital expenditures",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
+     "about": "Analog Devices"
+    }
+   ],
+   "kind": "drop",
+   "short": "Analog Devices fell 17.37 percent, worst day since 1998"
+  },
+  {
+   "id": "coreweave-insure-nov25",
+   "date": "2026-11-25",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The cost of insuring CoreWeave's debt for five years reached 1,314 basis points by November 25, about 13.1 percent of the amount insured each year; a separate reading put it at 1,407. CoreWeave had about 47.5 billion dollars of debt at the end of September, about 11 billion dollars of it due in 2027.",
+   "why": "Context, zero points. The cost of insuring debt is a price, not a company event. It is listed because the insurance price rose again after easing earlier in the month.",
+   "gains": "Said by TokenPost from market readings. Who sells this insurance and who buys it, and does a high price reflect worry about CoreWeave or bets placed against it?",
+   "use": "Watch the 2027 repayments. The insurance price will tell you how sure lenders are that CoreWeave can roll them over.",
+   "sources": [
+    {
+     "name": "TokenPost",
+     "date": "2026-11-26",
+     "url": "https://www.tokenpost.com/news/investing/63230"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "TokenPost",
+     "quote": "CoreWeave's five-year credit-default swap spread reached 1,314 basis points by Nov. 25",
+     "url": "https://www.tokenpost.com/news/investing/63230"
+    },
+    {
+     "source": "TokenPost",
+     "quote": "A separate market reading placed the spread at 1,407 basis points.",
+     "url": "https://www.tokenpost.com/news/investing/63230",
+     "about": "CoreWeave's five-year credit-default swap spread"
+    },
+    {
+     "source": "TokenPost",
+     "quote": "The company had about $47.5 billion in total debt as of Sept. 30, including about $11 billion in principal due in 2027.",
+     "url": "https://www.tokenpost.com/news/investing/63230",
+     "about": "CoreWeave"
+    }
+   ],
+   "derived": [
+    "about 13.1 percent a year: 100 basis points is one percentage point, so 1,314 basis points is 13.14 percentage points"
+   ],
+   "short": "CoreWeave debt insurance at 1,314 basis points by Nov 25",
+   "signal": "insure",
+   "lean": "closer"
+  },
+  {
+   "id": "google-farciennes-halt-nov29",
+   "date": "2026-11-29",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Google halted work on an AI data centre at Farciennes, Belgium, after local officials said it was building without the right permit, saying it had stopped in line with the authorities' direction and pending more guidance. The site had a 2024 permit for a 1 billion euro air-cooled campus; a later permit for river-water cooling was refused, and Google's appeal is due to be heard on 7 January.",
+   "why": "Context, zero points. The work was stopped on the authorities' direction over a permit, not by a change in Google's spending plan, and no amount or end date for the pause is given. When it is not clear a spending commitment was cut or delayed, it waits at zero.",
+   "gains": "Said by Google's spokesperson to POLITICO, as reported by The Next Web. Who gains from the halt: local residents worried about water, the region that set the rules, or rival sites that can build sooner?",
+   "use": "Watch the 7 January hearing. If Google later moves or drops the site in its own name, that would be a fact for the spending rule.",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "date": "2026-11-29",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Next Web",
+     "quote": "Google has stopped work on an AI data centre in Farciennes, Belgium, after local officials said it was building without the right permit.",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "We have halted works consistent with the direction from local authorities and pending additional guidance",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+     "about": "Google"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "Google won a permit in 2024 for an €1bn data centre campus cooled by air.",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "Its appeal to Belgium's Council of State is due to be heard on 7 January",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+     "about": "Google"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "The new plan had fewer buildings, cooled with water from the nearby River Sambre.",
+     "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+     "about": "Google's amended plan"
+    }
+   ],
+   "short": "Google halted work on a Belgian AI data centre over a permit"
+  },
   {
    "id": "banks-sell-dc-loans-nov25",
    "date": "2026-11-25",
