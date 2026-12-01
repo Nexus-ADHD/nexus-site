@@ -275,9 +275,66 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-11-29",
- "swept": "2026-11-24",
+ "checked": "2026-11-30",
+ "swept": "2026-11-30",
  "items": [
+  {
+   "id": "core-scientific-bridge-loan-nov23",
+   "date": "2026-11-23",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "Core Scientific entered into a 1.125 billion dollar senior secured delayed-draw bridge credit agreement with lenders led by Morgan Stanley Senior Funding on November 23, drawing 925 million dollars at closing with 200.0 million dollars remaining available. The filing says proceeds may be used for data center asset development, and the loans carry term SOFR plus 3.50 percent a year.",
+   "why": "AI data center spending paid for with borrowed money, confirmed in the company's own filing: 1.125 billion dollars in total commitments and 925 million dollars drawn, both under 10 billion, so it is small.",
+   "gains": "Said by Core Scientific in its filing with the Securities and Exchange Commission. Who gains from a senior secured bridge loan: the builder keeping its sites moving, or the banks arranging the debt?",
+   "use": "Compare the 3.50 percent margin above term SOFR with what larger cloud borrowers pay, and watch whether Core Scientific replaces this bridge loan with longer-term debt.",
+   "sources": [
+    {
+     "name": "SEC filing, Core Scientific",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "On November 23, 2026 (the \"Closing Date\"), Core Scientific, Inc. (the \"Company\") entered into a Delayed-Draw Bridge Credit Agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge credit agreement"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "The Credit Agreement provides for a senior secured loan facility (the \"Term Loan Facility\") in an aggregate principal amount of $1.125 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "The Borrowers borrowed $925 million of the $1.125 billion initially available under the Credit Agreement on November 23, 2026, with the remaining $200.0 million available for draw subject to the satisfaction of specified conditions",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's borrowing entities"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Loans under the Term Loan Facility bear interest at a rate equal to term SOFR (subject to a 0% floor), plus an applicable margin of 3.50% per annum.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge loan"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Proceeds of loans under the Term Loan Facility may be used (a) for general corporate purposes related to the development of data center assets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge loan"
+    }
+   ],
+   "rail": "Core Scientific borrowed 925 million dollars under a 1.125 billion bridge loan",
+   "event": "core-scientific-bridge-loan-2026-11"
+  },
   {
    "id": "akamai-sp-junk-nov9",
    "date": "2026-11-09",
