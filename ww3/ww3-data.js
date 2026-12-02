@@ -1,0 +1,700 @@
+window.WW3 = {
+ "rules": {
+  "version": 1,
+  "written": "2026-12-01",
+  "start": 50,
+  "min": 0,
+  "max": 100,
+  "points": {
+   "small": 2,
+   "medium": 4,
+   "big": 6
+  },
+  "fade": {
+   "full_days": 30,
+   "half_days": 60
+  },
+  "one_line": "A scoreboard with receipts. Not the odds of a world war, not a forecast.",
+  "reminder": "KNOWLEDGE IS POWER",
+  "reminder_sub": "EXPOSE THE TRUTH, DON'T SELL THE FEAR",
+  "how_to_read": "This meter asks one question: are the wars that already exist getting wider or narrower? The needle starts at 50, which means the record of the last 60 days points neither way. Only facts on the record move it: confirmed by the government or alliance that acted, by the country it happened to, or by both sides. Each one moves the needle 2, 4 or 6 points, half after 30 days and none after 60, and a fact that points toward calm counts exactly as much as one that points toward a wider war. One side's claim waits at zero until someone else confirms it. Viral claims are checked and listed at zero with what the record says. Fighting inside a war that is already running, and prices like oil, are listed as context at zero.",
+  "sizes": [
+   "Small is one incident with no one hurt.",
+   "Medium is repeated incidents, real damage, or a whole border, airspace or sea lane.",
+   "Big is people killed, or a new country fighting.",
+   "The same ladder is used in both directions: a ceasefire that ends deaths is big, a talk between ministers is small."
+  ],
+  "guards": [
+   "Every item is one dated fact with a link to a named source, written in our own words, never a headline as given. No link, no item.",
+   "Every item has one of four grades: on the record, one side's claim, unproven, or context. Only on the record scores.",
+   "Every item says who is saying it, then asks who gains and why now. It asks; it never states a motive and never accuses. It ends with one plain thing a viewer can do with it.",
+   "Every number on screen must appear in a quote copied from the source page, kept in the fact file. The build refuses a number it cannot find there.",
+   "Every rule has a mirror, and a fact counts the same number of points in either direction.",
+   "Fighting inside a war that is already running is listed at zero. The meter scores a war getting wider or narrower, not how loud it is.",
+   "Prices (oil, shipping insurance, defence shares) do not score. They are context.",
+   "One event scores once, under one rule.",
+   "An item counts in full for 30 days, half from day 31 to day 60, then FADED: still listed, zero points.",
+   "Fear words are refused by the build: no doom, no countdowns, no brink. Name the risk, name the distance, name what would change it."
+  ],
+  "bands": [
+   {
+    "upto": 30,
+    "label": "CALMER"
+   },
+   {
+    "upto": 45,
+    "label": "LEANING CALMER"
+   },
+   {
+    "upto": 55,
+    "label": "BALANCED"
+   },
+   {
+    "upto": 70,
+    "label": "LEANING WIDER"
+   },
+   {
+    "upto": 100,
+    "label": "WIDER"
+   }
+  ],
+  "rules": [
+   {
+    "id": "widens",
+    "pair": 1,
+    "dir": "closer",
+    "label": "WAR SPILLS OVER",
+    "plain": "A missile, drone or force from a country at war lands in or hits a country that is not in that war, or a new country's forces join the fighting. Confirmed by that country's government or its alliance.",
+    "by": "body"
+   },
+   {
+    "id": "narrows",
+    "pair": 1,
+    "dir": "further",
+    "label": "WAR NARROWS",
+    "plain": "A ceasefire, truce or prisoner exchange, or a country leaving a war. Confirmed by both sides, or by the country leaving.",
+    "by": "body"
+   },
+   {
+    "id": "shut",
+    "pair": 2,
+    "dir": "closer",
+    "label": "BORDER SHUT",
+    "plain": "A government closes border crossings, airspace or a sea lane to a rival country for security reasons, on the record.",
+    "by": "body"
+   },
+   {
+    "id": "reopen",
+    "pair": 2,
+    "dir": "further",
+    "label": "BORDER REOPENED",
+    "plain": "A government reopens border crossings, airspace or a sea lane it had closed for security reasons, on the record.",
+    "by": "body"
+   },
+   {
+    "id": "callup",
+    "pair": 3,
+    "dir": "closer",
+    "label": "TROOPS CALLED UP",
+    "plain": "A government orders reservists or conscripts to report beyond its routine intake, or moves forces up to a rival's border, on the record. A letter asking people to update their details is not a call-up.",
+    "by": "body"
+   },
+   {
+    "id": "standdown",
+    "pair": 3,
+    "dir": "further",
+    "label": "TROOPS STOOD DOWN",
+    "plain": "A government ends a call-up or pulls forces back from a rival's border, on the record.",
+    "by": "body"
+   },
+   {
+    "id": "shiphit",
+    "pair": 4,
+    "dir": "closer",
+    "label": "SHIPPING HIT",
+    "plain": "A commercial ship is struck, mined or seized in a sea lane the world depends on (Hormuz, the Red Sea, the Black Sea, the Baltic, the Taiwan Strait). Confirmed by the owner, the flag country, a navy or the UK's maritime trade office.",
+    "by": "body"
+   },
+   {
+    "id": "shipsafe",
+    "pair": 4,
+    "dir": "further",
+    "label": "SHIPPING SAFER",
+    "plain": "A sea lane reopens, an escort mission ends because the threat ended, or the authorities lift a war-risk zone, on the record.",
+    "by": "body"
+   },
+   {
+    "id": "clause",
+    "pair": 5,
+    "dir": "closer",
+    "label": "ALLIANCE CLAUSE USED",
+    "plain": "A country formally asks for NATO Article 4 talks, or Article 5 (an attack on one is an attack on all) or another defence treaty clause is invoked.",
+    "by": "body"
+   },
+   {
+    "id": "talks",
+    "pair": 5,
+    "dir": "further",
+    "label": "RIVALS TALK",
+    "plain": "Sides at war, or rival powers (the US or NATO and Russia, the US and Iran, the US and China), hold direct talks on the record, led by ministers, a leader's named envoy, or higher.",
+    "by": "body"
+   },
+   {
+    "id": "nuclear",
+    "pair": 6,
+    "dir": "closer",
+    "label": "NUCLEAR STEP UP",
+    "plain": "A nuclear-armed country changes its doctrine, raises its alert level, tests, or puts nuclear weapons somewhere new, on the record. Words alone do not count.",
+    "by": "body"
+   },
+   {
+    "id": "armslimit",
+    "pair": 6,
+    "dir": "further",
+    "label": "NUCLEAR STEP DOWN",
+    "plain": "A nuclear-armed country signs, extends or rejoins an arms limit or test ban, or lowers an alert, on the record.",
+    "by": "body"
+   }
+  ],
+  "signals": []
+ },
+ "items": [
+  {
+   "id": "estonia-road-border-shut-nov-20",
+   "date": "2026-12-01",
+   "grade": "record",
+   "rule": "shut",
+   "size": "medium",
+   "text": "Estonia closed its road crossings with Russia on December 1. The foreign minister confirmed the closure. Rail freight continues, and the government plans to review the restriction after six months.",
+   "sources": [
+    {
+     "name": "Estonian Government",
+     "date": "2026-11-20",
+     "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
+    },
+    {
+     "name": "ERR, quoting Estonia's foreign minister",
+     "date": "2026-12-01",
+     "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Estonian Government",
+     "quote": "The government has decided to suspend road border crossings between Estonia and Russia from December 1.",
+     "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
+    },
+    {
+     "source": "Estonian Government",
+     "quote": "After six months, the government will assess whether there is a need to change the restriction",
+     "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
+    },
+    {
+     "source": "Estonian Government",
+     "quote": "Rail freight will continue in line with the restrictions and arrangements currently in place",
+     "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
+    },
+    {
+     "source": "ERR, quoting Estonia's foreign minister",
+     "quote": "The border is closed now. Until the threat is gone.",
+     "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia"
+    }
+   ],
+   "theater": "Europe",
+   "event": "estonia-road-border-2026",
+   "why": "The foreign minister confirmed the road crossings had closed. The meter dates the action to the closure and counts the whole road border once.",
+   "gains": "Said by Estonia's government and foreign minister. How does the closure affect people on each side, and why is rail freight still running?",
+   "use": "Watch whether freight trains keep running and whether the crossings reopen at the six-month review. A closure with a review date is not a war.",
+   "rail": "Estonia shut its road crossings with Russia; rail freight still runs.",
+   "short": "Estonia shut its road crossings with Russia",
+   "status": "scored"
+  },
+  {
+   "id": "estonia-threod-arson-nov-14",
+   "date": "2026-11-14",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Estonian authorities say an arson attempt at drone maker Threod was ordered by Russia's military intelligence. Russia's foreign ministry called Estonia's border plan Russophobia, and Russia has denied sabotage claims in Europe before.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-11-15",
+     "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    },
+    {
+     "name": "IBTimes UK",
+     "date": "2026-12-01",
+     "url": "https://www.ibtimes.co.uk/estonia-close-road-crossings-russia-suspected-arson-1832359"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Estonian authorities said the attacks had been ordered by Russia’s GRU military intelligence.",
+     "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "yet another bout of aggressive and unrestrained Russophobia",
+     "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker"
+    },
+    {
+     "source": "IBTimes UK",
+     "quote": "Russia has repeatedly denied allegations of sabotage in Europe.",
+     "url": "https://www.ibtimes.co.uk/estonia-close-road-crossings-russia-suspected-arson-1832359"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Context, zero points. An attribution by one government is a claim, and sabotage is not one of our six rules. It is listed because it is the reason Estonia gives for the border closure.",
+   "gains": "Said by Estonian authorities, and answered by Russia's foreign ministry. Who has shown evidence in public, and what would settle it either way?",
+   "use": "Look for a court case or published evidence. Until then, treat it as Estonia's account and Russia's denial side by side.",
+   "short": "Estonia blames Russia's military intelligence for the arson",
+   "status": "context"
+  },
+  {
+   "id": "russian-missiles-poland-nov-20",
+   "date": "2026-11-20",
+   "grade": "record",
+   "rule": "widens",
+   "size": "small",
+   "text": "AP reported Russian missiles and a suspected drone falling in Poland. Poland's prime minister confirmed that Russian objects had landed on Polish soil and reported no damage or casualties.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "date": "2026-11-20",
+     "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
+    },
+    {
+     "name": "Polish prime minister",
+     "date": "2026-11-20",
+     "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "PBS NewsHour (AP)",
+     "quote": "Two Russian missiles and a suspected drone came down in Poland on Friday",
+     "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
+    },
+    {
+     "source": "PBS NewsHour (AP)",
+     "quote": "NATO Secretary-General Mark Rutte called the development in Poland a \"grave violation\" of that country's airspace.",
+     "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
+    },
+    {
+     "source": "PBS NewsHour (AP)",
+     "quote": "There was no immediate comment from Moscow",
+     "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
+    },
+    {
+     "source": "Polish prime minister",
+     "quote": "Russian objects violated Polish airspace and fell on Polish soil. There is no damage and there are no casualties",
+     "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident"
+    }
+   ],
+   "theater": "Europe",
+   "event": "poland-missiles-2026-11",
+   "why": "Poland confirmed spillover onto its territory. Its report of no casualties or damage puts this event on the small rung.",
+   "gains": "Said by AP, quoting NATO's secretary-general and Poland's prime minister. Were the missiles aimed at Poland or did they stray from strikes on Ukraine, and who has said which?",
+   "use": "Watch for Poland asking for formal NATO talks. That is the next real step; a strong statement is not.",
+   "rail": "Russian missiles came down in Poland; NATO called it a grave violation.",
+   "short": "Russian missiles came down in Poland",
+   "status": "scored"
+  },
+  {
+   "id": "uk-100k-callup-claim-unproven",
+   "date": "2026-12-01",
+   "grade": "unproven",
+   "rule": null,
+   "size": null,
+   "text": "We found no order calling up Britain's strategic reserve. A planned exercise would involve a group drawn from the roughly 95,000-strong reserve. The Ministry of Defence described raising the recall age to 65 as a proposal still subject to parliamentary approval.",
+   "sources": [
+    {
+     "name": "LBC",
+     "date": "2026-09-08",
+     "url": "https://www.lbc.co.uk/news/uk/army-veterans-recalled-war-armed-forces-bill-military-mobilisation-uk/"
+    },
+    {
+     "name": "GOV.UK",
+     "date": "2026-01-15",
+     "url": "https://www.gov.uk/government/news/major-boost-to-pool-of-skilled-former-military-personnel-called-upon-in-crises-as-uk-strengthen-preparedness"
+    },
+    {
+     "name": "Ministry of Defence, November update",
+     "date": "2026-11-26",
+     "url": "https://www.gov.uk/government/publications/the-strategic-reserve/proposed-changes-in-the-armed-forces-bill-2026"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "LBC",
+     "quote": "A group drawn from the UK’s 95,000-strong “strategic reserve” of former servicemen and women will be mobilised next year in an exercise",
+     "url": "https://www.lbc.co.uk/news/uk/army-veterans-recalled-war-armed-forces-bill-military-mobilisation-uk/"
+    },
+    {
+     "source": "GOV.UK",
+     "quote": "Increase the maximum age for call from 55 to 65",
+     "url": "https://www.gov.uk/government/news/major-boost-to-pool-of-skilled-former-military-personnel-called-upon-in-crises-as-uk-strengthen-preparedness"
+    },
+    {
+     "source": "Ministry of Defence, November update",
+     "quote": "an extended period of recall up to age 65",
+     "url": "https://www.gov.uk/government/publications/the-strategic-reserve/proposed-changes-in-the-armed-forces-bill-2026"
+    },
+    {
+     "source": "Ministry of Defence, November update",
+     "quote": "The detail remains subject to parliamentary approval, commencement regulations and final policy.",
+     "url": "https://www.gov.uk/government/publications/the-strategic-reserve/proposed-changes-in-the-armed-forces-bill-2026"
+    }
+   ],
+   "theater": "Europe",
+   "claim": "Posts say Britain has called up 100,000 former troops to fight Russia.",
+   "why": "Unproven, zero points. No government order to report was found. A planned exercise is not a call-up under our rules.",
+   "gains": "Said by viral posts, against a radio report and a government release. Who gains when a planned exercise is shared as a call-up for war?",
+   "use": "Before sharing a call-up claim, look for the government's own order. Britain's Ministry of Defence publishes them.",
+   "short": "No call-up order found; a planned exercise is on record",
+   "status": "context",
+   "derived": [
+    "100,000 is the figure in the posts being checked, not a figure from any source; the reserve's size on the record is about 95,000"
+   ]
+  },
+  {
+   "id": "irgc-three-tankers-mines-dec-01",
+   "date": "2026-12-01",
+   "grade": "claim",
+   "rule": "shiphit",
+   "size": "medium",
+   "text": "Iran's Revolutionary Guard navy says three tankers hit mines in the Strait of Hormuz off Oman. The UK's maritime trade office had not issued alerts for any of them when ABC reported it.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "date": "2026-12-01",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "ABC News",
+     "quote": "Iran's Islamic Revolutionary Guard Corps Navy said in a statement on Tuesday that a third tanker hit a naval mine in the Strait of Hormuz off the northern Omani coast.",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    },
+    {
+     "source": "ABC News",
+     "quote": "did not immediately issue alerts for any of the three incidents claimed by the IRGC on Tuesday",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "One side's claim, zero points until a ship's owner, flag country, a navy or the UK's maritime trade office confirms it. Confirmed, it would be medium under shipping hit.",
+   "gains": "Said by Iran's Revolutionary Guard navy. Who gains if the world believes Hormuz is mined, and why has no ship's owner spoken yet?",
+   "use": "Check the UK maritime trade office's alerts and the ships' owners. If they confirm, this moves the needle; if not, it stays a claim.",
+   "short": "Iran says three tankers hit mines; no independent alert yet",
+   "status": "watching"
+  },
+  {
+   "id": "tanker-struck-oman-nov-10",
+   "date": "2026-11-10",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "small",
+   "text": "The UK's maritime trade office said a tanker was struck northeast of Lima in Oman. Iran's Revolutionary Guard navy separately said two tankers caught fire after hitting mines.",
+   "sources": [
+    {
+     "name": "Khaleej Times (Reuters)",
+     "date": "2026-11-11",
+     "url": "https://www.khaleejtimes.com/business/oil-steadies-as-hormuz-attacks-blunt-hopes-for-iran-truce-2"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Khaleej Times (Reuters)",
+     "quote": "A tanker was struck northeast of Lima in Oman, the United Kingdom Maritime Trade Operations agency said on Tuesday.",
+     "url": "https://www.khaleejtimes.com/business/oil-steadies-as-hormuz-attacks-blunt-hopes-for-iran-truce-2"
+    },
+    {
+     "source": "Khaleej Times (Reuters)",
+     "quote": "Iran's Revolutionary Guards Navy said separately on Tuesday that two tankers caught fire after hitting naval mines on an \"unauthorized route\" in the strait.",
+     "url": "https://www.khaleejtimes.com/business/oil-steadies-as-hormuz-attacks-blunt-hopes-for-iran-truce-2"
+    }
+   ],
+   "theater": "Middle East",
+   "event": "hormuz-tanker-2026-11-10",
+   "why": "On the record from the UK's maritime trade office, which confirmed one tanker struck. Iran's figure of two is its own claim and adds nothing. One ship, no injuries reported: small.",
+   "gains": "Said by the UK maritime trade office, with a separate claim from Iran. Who is laying mines on that route, and who has shown it?",
+   "use": "Shipping hits in Hormuz feed straight into fuel prices. Watch the insurers' war-risk notices as well as the headlines.",
+   "rail": "A tanker was struck off Oman, the UK maritime trade office says.",
+   "short": "A tanker was struck off Oman",
+   "status": "scored"
+  },
+  {
+   "id": "brent-two-month-low-nov-09",
+   "date": "2026-11-09",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Brent crude fell by more than $7 a barrel after the settlement on November 9, to its lowest since late August.",
+   "sources": [
+    {
+     "name": "The Nation Thailand",
+     "date": "2026-11-09",
+     "url": "https://www.nationthailand.com/news/world/40073309"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Nation Thailand",
+     "quote": "Brent crude’s losses widened to more than US$7 a barrel after settlement on Monday (November 9, 2026), taking the benchmark to its lowest since late August.",
+     "url": "https://www.nationthailand.com/news/world/40073309"
+    }
+   ],
+   "theater": "Markets",
+   "why": "Context, zero points. A price is not a widening or a narrowing. Oil is listed because it is where the Gulf tension reaches everyone's wallet, and where this meter meets the AI meter.",
+   "gains": "Said by a markets report. Who gains when oil swings on war headlines, and who is on the other side of those trades?",
+   "use": "Compare the oil price with the shipping record. A price moving on a claim is different from a price moving on a confirmed event.",
+   "short": "Brent fell more than $7 to its lowest since late August",
+   "status": "context"
+  },
+  {
+   "id": "prisoner-swap-oct-23",
+   "date": "2026-10-23",
+   "grade": "record",
+   "rule": "narrows",
+   "size": "small",
+   "text": "Ukraine and Russia swapped prisoners of war. Ukraine says 261 service members and nine civilians came home, and 270 Russian prisoners went back. It was the first swap in two months.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-10-23",
+     "url": "https://kyivindependent.com/270-ukrainian-pows-return-home-in-latest-swap-with-russia/"
+    },
+    {
+     "name": "UAE foreign ministry",
+     "date": "2026-10-23",
+     "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/10/23/UAE-Russia-Ukraine"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Kyiv Independent",
+     "quote": "Ukraine and Russia exchanged prisoners of war on Oct. 23, with 261 Ukrainian service members and nine civilians returning home",
+     "url": "https://kyivindependent.com/270-ukrainian-pows-return-home-in-latest-swap-with-russia/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "The exchange, the first in two months, also saw 270 Russian",
+     "url": "https://kyivindependent.com/270-ukrainian-pows-return-home-in-latest-swap-with-russia/"
+    },
+    {
+     "source": "UAE foreign ministry",
+     "quote": "resulting in the release of 270 captives from each side",
+     "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/10/23/UAE-Russia-Ukraine"
+    }
+   ],
+   "theater": "Europe",
+   "event": "pow-swap-2026-10-23",
+   "why": "The UAE, which mediated the exchange, confirmed the release on both sides. The completed swap qualifies as a small step toward calm.",
+   "gains": "Said by Ukraine's president and the Kyiv Independent. What did each side give up to make the swap happen, and why now?",
+   "use": "Swaps keep a channel open between the two sides. Watch whether they get bigger and more frequent.",
+   "rail": "Ukraine and Russia swapped prisoners, the first swap in two months.",
+   "short": "Ukraine and Russia swapped prisoners",
+   "status": "scored"
+  },
+  {
+   "id": "abu-dhabi-talks-nov-10",
+   "date": "2026-11-10",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "Russian and Ukrainian delegations met face to face in Abu Dhabi for two days of talks run by the United States, their first meeting in nine months. There was no breakthrough on ending the war.",
+   "sources": [
+    {
+     "name": "AP via KUOW",
+     "date": "2026-11-11",
+     "url": "https://www.kuow.org/npr-news/2026-11-11/russia-and-ukraine-agree-to-a-large-exchange-of-prisoners-of-war-officials-say"
+    },
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-11-11",
+     "url": "https://kyivindependent.com/large-scale-prisoner-exchange-agreed-as-2nd-day-of-abu-dhabi-talks-concludes-umerov-says/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "AP via KUOW",
+     "quote": "Hopes had been low for any significant development in the first meeting in nine months between the delegations.",
+     "url": "https://www.kuow.org/npr-news/2026-11-11/russia-and-ukraine-agree-to-a-large-exchange-of-prisoners-of-war-officials-say"
+    },
+    {
+     "source": "AP via KUOW",
+     "quote": "Vladimir Medinsky, head of the Russian delegation, and Rustem Umerov, who led Kyiv's contingent, confirmed the planned POW exchange",
+     "url": "https://www.kuow.org/npr-news/2026-11-11/russia-and-ukraine-agree-to-a-large-exchange-of-prisoners-of-war-officials-say"
+    }
+   ],
+   "theater": "Europe",
+   "event": "abu-dhabi-talks-2026-11",
+   "why": "AP names Vladimir Medinsky and Rustem Umerov as their respective delegation leads. The direct talks qualify as a small step under the envoys rule.",
+   "gains": "Said by AP and the Kyiv Independent, quoting both delegations. What does each side want from the United States as the go-between, and what changed after nine months?",
+   "use": "Watch for a second round with a date. One meeting is a channel, not a peace.",
+   "rail": "Russia and Ukraine met face to face, their first talks in nine months.",
+   "short": "Russia and Ukraine met face to face",
+   "status": "scored"
+  },
+  {
+   "id": "big-swap-agreed-nov-11",
+   "date": "2026-11-11",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Russia and Ukraine both said they agreed to a large prisoner exchange as the talks ended. No number or date was given, and we found no report that it has happened yet.",
+   "sources": [
+    {
+     "name": "AP via KUOW",
+     "date": "2026-11-11",
+     "url": "https://www.kuow.org/npr-news/2026-11-11/russia-and-ukraine-agree-to-a-large-exchange-of-prisoners-of-war-officials-say"
+    },
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-11-11",
+     "url": "https://kyivindependent.com/large-scale-prisoner-exchange-agreed-as-2nd-day-of-abu-dhabi-talks-concludes-umerov-says/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "AP via KUOW",
+     "quote": "Russia and Ukraine agreed to a large exchange of prisoners of war, both sides said Wednesday as two days of U.S. mediated talks concluded",
+     "url": "https://www.kuow.org/npr-news/2026-11-11/russia-and-ukraine-agree-to-a-large-exchange-of-prisoners-of-war-officials-say"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "We reached a fundamental agreement on another large-scale prisoner exchange. Details will be announced soon",
+     "url": "https://kyivindependent.com/large-scale-prisoner-exchange-agreed-as-2nd-day-of-abu-dhabi-talks-concludes-umerov-says/"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Context, zero points. An agreement to swap is not a swap. When the exchange happens and both sides confirm it, it scores under war narrows.",
+   "gains": "Said by both delegations. Why announce an exchange without numbers or a date, and who will say when it happens?",
+   "use": "Hold the applause until the buses cross. Check for the actual exchange.",
+   "short": "November exchange agreed; completion unverified",
+   "status": "context"
+  },
+  {
+   "id": "energy-ceasefire-oct-11",
+   "date": "2026-10-11",
+   "grade": "claim",
+   "rule": "narrows",
+   "size": "small",
+   "text": "The US president announced that Russia and Ukraine had agreed to stop hitting each other's power plants. The Kremlin did not confirm it, and Ukraine's president said Russia was already breaking it.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-10-12",
+     "url": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Kremlin spokesperson Dmitry Peskov said talks for a possible “energy ceasefire” were ongoing",
+     "url": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Trump’s announcement on Sunday that the two countries had agreed to an “energy ceasefire”",
+     "url": "https://www.aljazeera.com/news/2026/10/12/ukraines-zelenskyy-accuses-russia-of-violating-trumps-energy-ceasefire"
+    }
+   ],
+   "theater": "Europe",
+   "why": "One side's claim, zero points. A ceasefire counts only when both sides confirm it. Confirmed, it would be small under war narrows.",
+   "gains": "Said by the US president, with the Kremlin and Kyiv each answering differently. Who gains from announcing a ceasefire before both sides sign it?",
+   "use": "When a ceasefire is announced, wait for both sides' own words before counting it.",
+   "short": "A US-announced energy ceasefire; the Kremlin did not confirm it",
+   "status": "watching"
+  },
+  {
+   "id": "latvia-unidentified-drone-nov-02",
+   "date": "2026-11-03",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Latvia issued an air-raid warning overnight. Its armed forces said the drone resembled a type used by Ukraine, and that the drone's origin remained unconfirmed.",
+   "sources": [
+    {
+     "name": "Ukrainska Pravda via Yahoo",
+     "date": "2026-11-03",
+     "url": "https://www.yahoo.com/news/world/articles/drone-crashes-latvia-nato-aircraft-060900779.html"
+    },
+    {
+     "name": "Latvian Public Media, citing the armed forces",
+     "date": "2026-11-03",
+     "url": "https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-nbs-svetdien-latvija-visticamak-ielidojis-krievijas-drons-nakti-uz-otrdienu-ukrainas-dronam-lidzigs-lidaparats.a670419/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Ukrainska Pravda via Yahoo",
+     "quote": "According to early reports, the object that triggered the alert crashed in the Balvi municipality, near the Russian border.",
+     "url": "https://www.yahoo.com/news/world/articles/drone-crashes-latvia-nato-aircraft-060900779.html"
+    },
+    {
+     "source": "Latvian Public Media, citing the armed forces",
+     "quote": "tas līdzinājies Ukrainas bruņoto spēku izmantotajiem droniem, tomēr tā tips un izcelsme pagaidām nav apstiprināti",
+     "url": "https://www.lsm.lv/raksts/zinas/latvija/03.11.2026-nbs-svetdien-latvija-visticamak-ielidojis-krievijas-drons-nakti-uz-otrdienu-ukrainas-dronam-lidzigs-lidaparats.a670419/"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Context, zero points. A visual resemblance falls short of the government's confirmation required by the spillover rule.",
+   "gains": "Said by early reports from Ukrainska Pravda. Who will name the drone's origin, and what evidence will they show?",
+   "use": "Wait for the Latvian government's finding on where the drone came from.",
+   "short": "Latvia reported a drone of unconfirmed origin",
+   "status": "context"
+  },
+  {
+   "id": "shenzhen-leaders-talks-nov-19",
+   "date": "2026-11-19",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "The presidents of China, Russia and the United States met in Shenzhen. Their joint declaration committed them to further dialogue on nuclear risks. It announced no arms cuts.",
+   "sources": [
+    {
+     "name": "White House",
+     "date": "2026-11-19",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
+    },
+    {
+     "name": "Chinese foreign ministry",
+     "date": "2026-11-19",
+     "url": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063266.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "White House",
+     "quote": "met in Shenzhen on November 19, 2026",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
+    },
+    {
+     "source": "White House",
+     "quote": "The three countries will conduct a dialogue on reducing nuclear risks",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
+    },
+    {
+     "source": "Chinese foreign ministry",
+     "quote": "Chinese President Xi Jinping, together with Russian President Vladimir Putin and U.S. President Donald J. Trump, held a China-Russia-U.S. summit in Shenzhen.",
+     "url": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202611/t20261119_12063266.html"
+    }
+   ],
+   "theater": "Asia Pacific",
+   "event": "shenzhen-leaders-summit-2026-11-19",
+   "why": "The participating governments confirm direct talks at head-of-state level. The summit counts once as a small move toward calm. The promise of further dialogue earns no arms-control points.",
+   "gains": "Said by the White House and China's foreign ministry. What will the participants do next, and when will they report it?",
+   "use": "Check the next joint readout for a date or an agreement that changes what the governments actually do.",
+   "rail": "The Chinese, Russian and US presidents met in Shenzhen for direct talks.",
+   "short": "Chinese, Russian and US presidents held direct talks",
+   "status": "scored"
+  }
+ ],
+ "checked": "2026-12-01",
+ "swept": "2026-12-01"
+};
