@@ -275,237 +275,1173 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-11-30",
- "swept": "2026-11-30",
+ "checked": "2026-12-15",
+ "swept": "2026-12-15",
  "items": [
   {
-   "id": "core-scientific-bridge-loan-nov23",
-   "date": "2026-11-23",
-   "status": "scored",
-   "rule": "debt",
+   "id": "oracle-supplier-loan-dec15",
+   "date": "2026-12-15",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "In its quarterly report for the second quarter of fiscal 2027, Oracle disclosed that it entered into a secured delayed-draw term loan credit agreement with a supplier providing aggregate commitments of up to 15.7 billion dollars. Borrowings may be drawn in separate tranches through March 29, 2029, and may only be used to fund specified equipment purchases for approved data center deployments and related transaction costs. Oracle said no borrowings were outstanding under the agreement as of November 30.",
+   "why": "Context, zero points. The source gives a ceiling (up to), not a measured amount, and Oracle says nothing had been borrowed at the quarter's end. The meter sizes a fact on the change it reports, so a ceiling does not score. It is read on the supplier row, leaning closer, the same way as the guarantee totals disclosed in November.",
+   "gains": "Said by Oracle in its quarterly filing with the Securities and Exchange Commission. Who gains when an equipment supplier finances its own buyer's data center purchases, and who carries the loss if demand slows before borrowings are repaid?",
+   "use": "Check future quarterly filings to see how much of the supplier facility Oracle draws and how those borrowings sit beside its regular debt.",
+   "sources": [
+    {
+     "name": "SEC filing, Oracle",
+     "date": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "During the second quarter of fiscal 2027, we entered into a secured delayed draw term loan credit agreement with a supplier that provides for aggregate commitments of up to... 15.7 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+     "about": "Oracle's Supplier Credit Agreement"
+    },
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "Borrowings may be drawn in separate tranches through March 29, 2029, subject to customary conditions.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+     "about": "Oracle's Supplier Credit Agreement"
+    },
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "may only be used to fund specified equipment purchases for approved data center deployments and related transaction costs",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+     "about": "Oracle's Supplier Credit Agreement"
+    },
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "As of November 30, 2026, no borrowings were outstanding under the Supplier Credit Agreement.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    }
+   ],
+   "short": "Oracle got a supplier credit line of up to 15.7 billion",
+   "signal": "vendor",
+   "lean": "closer"
+  },
+  {
+   "id": "oracle-q2-fy27-results-dec14",
+   "date": "2026-12-14",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Oracle reported fiscal second-quarter total revenue rose 38 percent from a year earlier to 22.1 billion dollars, with total cloud revenue up 80 percent to 14.3 billion dollars and cloud infrastructure revenue up 146 percent to 10.0 billion dollars. Remaining performance obligations rose 115 billion dollars from a year earlier to 638 billion dollars.",
+   "why": "Context, zero points. As with Oracle's first-quarter results, the figure covers cloud infrastructure as a whole rather than sales from AI use alone, and remaining performance obligations are contracted future sales rather than reported sales.",
+   "gains": "Said by Oracle in its quarterly earnings release furnished to the Securities and Exchange Commission. Who gains when contracted future obligations are placed beside quarterly revenue, and how quickly will the 638 billion dollar backlog turn into cash?",
+   "use": "Keep reported quarterly cloud revenue of 14.3 billion dollars and contracted future obligations of 638 billion dollars in separate columns when reading cloud earnings.",
+   "sources": [
+    {
+     "name": "SEC filing, Oracle",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $22.1 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+    },
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "Cloud revenues (IaaS + SaaS) increased 80% to $14.3 billion. Cloud Infrastructure (IaaS) grew 146% to $10.0 billion and Cloud Applications (SaaS) grew 10% to $4.3 billion.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+     "about": "Oracle Q2 FY27"
+    },
+    {
+     "source": "SEC filing, Oracle",
+     "quote": "Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
+     "about": "Oracle Q2 FY27"
+    }
+   ]
+  },
+  {
+   "id": "terawulf-notes-offering-dec14",
+   "date": "2026-12-14",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "TeraWulf announced on December 14 that its subsidiary Raylan Finance LLC intends to offer 5.25 billion dollars of senior secured notes due 2031 to help finance construction and development of its Justified Data Campus in Hawesville, Kentucky, comprising three data center buildings under a 20-year lease with Anthropic.",
+   "why": "Context, zero points. The 5.25 billion dollar bond offering is announced as an intended sale subject to market conditions rather than priced or closed debt. It is read on the loan-papers row, leaning closer.",
+   "gains": "Said by TeraWulf in its press release filed with the Securities and Exchange Commission. Who gains from a secured bond sale tied to a single 20-year tenant lease, and what interest rate will buyers demand when the notes price?",
+   "use": "Watch for the pricing filing to see the final size and interest rate of the 5.25 billion dollar notes once sold.",
+   "sources": [
+    {
+     "name": "SEC filing, TeraWulf",
+     "date": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, TeraWulf",
+     "quote": "December 14, 2026 -- TeraWulf Inc. (Nasdaq: WULF)... today announced that its subsidiary, Raylan Finance LLC (the \"Issuer\"), intends to offer, subject to market conditions and other factors, $5.25 billion aggregate principal amount of senior secured notes due 2031",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm"
+    },
+    {
+     "source": "SEC filing, TeraWulf",
+     "quote": "The Issuer intends to use the net proceeds from the offering to finance a portion of the cost of the construction and development of TeraWulf's Justified Data Campus in Hawesville, Kentucky, comprising three data center buildings under a 20-year lease with Anthropic",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm"
+    }
+   ],
+   "short": "TeraWulf launched a 5.25 billion dollar AI campus bond sale",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "msft-busan-dc-stall-dec13",
+   "date": "2026-12-13",
+   "status": "watching",
+   "rule": "cut",
    "size": "small",
-   "text": "Core Scientific entered into a 1.125 billion dollar senior secured delayed-draw bridge credit agreement with lenders led by Morgan Stanley Senior Funding on November 23, drawing 925 million dollars at closing with 200.0 million dollars remaining available. The filing says proceeds may be used for data center asset development, and the loans carry term SOFR plus 3.50 percent a year.",
-   "why": "AI data center spending paid for with borrowed money, confirmed in the company's own filing: 1.125 billion dollars in total commitments and 925 million dollars drawn, both under 10 billion, so it is small.",
-   "gains": "Said by Core Scientific in its filing with the Securities and Exchange Commission. Who gains from a senior secured bridge loan: the builder keeping its sites moving, or the banks arranging the debt?",
-   "use": "Compare the 3.50 percent margin above term SOFR with what larger cloud borrowers pay, and watch whether Core Scientific replaces this bridge loan with longer-term debt.",
+   "text": "The Korea Economic Daily reported, citing unnamed industry and government sources, that Microsoft's planned 125-megawatt third AI data center in Busan, South Korea has not cleared the country's power grid impact assessment and that Microsoft is weighing shelving the expansion and redirecting investment to Japan or neighboring countries. Microsoft did not comment and has not announced a change to its Korea plans.",
+   "why": "Watching, zero points. The report rests on unnamed industry and government sources, and Microsoft has not commented or confirmed any pause or relocation.",
+   "gains": "Said by unnamed industry and government sources to the Korea Economic Daily, reported by MLQ.ai. Who gains from publicizing a grid-review bottleneck: local officials seeking policy changes, or developers pushing for faster power approvals?",
+   "use": "Wait for a statement from Microsoft or South Korean grid authorities before counting a Busan relocation as a confirmed delay.",
    "sources": [
     {
-     "name": "SEC filing, Core Scientific",
-     "date": "2026-11-30",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+     "name": "MLQ.ai (citing Korea Economic Daily)",
+     "date": "2026-12-13",
+     "url": "https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/"
     }
    ],
    "quotes": [
     {
-     "source": "SEC filing, Core Scientific",
-     "quote": "On November 23, 2026 (the \"Closing Date\"), Core Scientific, Inc. (the \"Company\") entered into a Delayed-Draw Bridge Credit Agreement",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+     "source": "MLQ.ai (citing Korea Economic Daily)",
+     "quote": "Microsoft is considering shelving a planned AI data center expansion in Busan, South Korea, and redirecting the investment to Japan or other neighboring countries after the project failed to clear the country's power grid review, the Korea Economic Daily (Hankyung) reported on Dec. 13, citing unnamed industry and government sources",
+     "url": "https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/"
     },
     {
-     "source": "SEC filing, Core Scientific",
-     "quote": "Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-     "about": "Core Scientific's bridge credit agreement"
+     "source": "MLQ.ai (citing Korea Economic Daily)",
+     "quote": "The stalled project is a 125-megawatt third AI data center in the International Industrial Logistics City in Busan's Gangseo district.",
+     "url": "https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/",
+     "about": "Microsoft's planned Busan AI data center expansion"
     },
     {
-     "source": "SEC filing, Core Scientific",
-     "quote": "The Credit Agreement provides for a senior secured loan facility (the \"Term Loan Facility\") in an aggregate principal amount of $1.125 billion",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-     "about": "Core Scientific"
-    },
-    {
-     "source": "SEC filing, Core Scientific",
-     "quote": "The Borrowers borrowed $925 million of the $1.125 billion initially available under the Credit Agreement on November 23, 2026, with the remaining $200.0 million available for draw subject to the satisfaction of specified conditions",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-     "about": "Core Scientific's borrowing entities"
-    },
-    {
-     "source": "SEC filing, Core Scientific",
-     "quote": "Loans under the Term Loan Facility bear interest at a rate equal to term SOFR (subject to a 0% floor), plus an applicable margin of 3.50% per annum.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-     "about": "Core Scientific's bridge loan"
-    },
-    {
-     "source": "SEC filing, Core Scientific",
-     "quote": "Proceeds of loans under the Term Loan Facility may be used (a) for general corporate purposes related to the development of data center assets",
-     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-     "about": "Core Scientific's bridge loan"
+     "source": "MLQ.ai (citing Korea Economic Daily)",
+     "quote": "Neither report included a comment from Microsoft, and the company has not announced any change to its Korea plans",
+     "url": "https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/"
     }
-   ],
-   "rail": "Core Scientific borrowed 925 million dollars under a 1.125 billion bridge loan",
-   "event": "core-scientific-bridge-loan-2026-11"
+   ]
   },
   {
-   "id": "akamai-sp-junk-nov9",
-   "date": "2026-11-09",
+   "id": "huawei-ascend-1m-chips-dec12",
+   "date": "2026-12-12",
    "status": "scored",
-   "rule": "downgrade",
-   "size": "big",
-   "text": "S&P cut Akamai's credit rating to BB+ from BBB-, from the lowest investment grade into junk, and Moody's cut it one notch to Baa3, the lowest investment grade, both on the same day. Both pointed to higher borrowing in 2027. Akamai was selling 2.5 billion dollars of convertible bonds to pay for its cloud build-out, which includes an 11.6 billion dollar computing deal with Anthropic, after its bank lenders agreed to let it take on the extra debt.",
-   "why": "A rating firm cut an AI borrower's rating across the line between investment grade and junk, so it is big. Moody's cut on the same day for the same borrowing, so the two cuts are one event, sized on the larger move and scored once. The bond sale and the bank waivers that came with it are part of the same event and are not scored again.",
-   "gains": "Said by S&P and Moody's, as reported by IFR and Capmad. Who gains when a borrower keeps raising money as its rating falls: the banks that sell the bonds, the buyers paid 1 percent, or the AI lab the computing is for?",
-   "use": "Find the line between investment grade and junk on a rating chart. Watch whether other AI cloud borrowers that fund build-outs with convertible bonds get the same treatment.",
+   "rule": "orders",
+   "size": "small",
+   "text": "Huawei Rotating Chairman Eric Xu reported at Huawei's 2026 Global Core Supplier Conference, published on its official Xinsheng Community channel, that full-year 2026 shipments of Huawei's Ascend AI computing products surpassed 1 million units, exceeding early-year expectations. Xu also cautioned that insufficient supply will remain the main limit on Huawei's development in the coming years.",
+   "why": "Reported AI chip shipments exceeded expectations in Huawei's own name; no dollar figure is given for the chip sales rise, so under the size ladder it is small. Five-year targets and annual revenue estimates are not scored.",
+   "gains": "Said by Huawei Rotating Chairman Eric Xu on Huawei's official Xinsheng Community channel, reported by MLQ.ai. Who gains from highlighting domestic AI chip volume at a supplier conference while warning of supply limits?",
+   "use": "Read Huawei's Ascend volume alongside Nvidia and Broadcom results to track how much AI hardware demand is shifting to non-U.S. suppliers.",
    "sources": [
     {
-     "name": "IFR",
-     "date": "2026-11-14",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
-    },
-    {
-     "name": "Capmad",
-     "date": "2026-11-10",
-     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
+     "name": "MLQ.ai (citing Huawei Xinsheng Community)",
+     "date": "2026-12-12",
+     "url": "https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/"
     }
    ],
    "quotes": [
     {
-     "source": "IFR",
-     "quote": "S&P moved it into junk territory at BB+ from BBB",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
-     "about": "Akamai"
+     "source": "MLQ.ai (citing Huawei Xinsheng Community)",
+     "quote": "Huawei Technologies' full-year shipments of its Ascend artificial intelligence computing products surpassed 1 million units in 2026, exceeding early-year expectations",
+     "url": "https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/"
     },
     {
-     "source": "IFR",
-     "quote": "cut it one notch to the lowest investment-grade rating of Baa3",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
-     "about": "Moody's, on Akamai"
+     "source": "MLQ.ai (citing Huawei Xinsheng Community)",
+     "quote": "In remarks from Huawei's 2026 Global Core Supplier Conference published on its official Xinsheng Community channel, Rotating Chairman Eric Xu (Xu Zhijun) said the company's results had \"withstood the harshest test\"",
+     "url": "https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/"
     },
     {
-     "source": "IFR",
-     "quote": "both downgraded Akamai on Monday due to elevated leverage in 2027",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
-     "about": "Moody's and S&P"
-    },
-    {
-     "source": "Capmad",
-     "quote": "On 9 November 2026, Moody's Ratings and S&P Global Ratings simultaneously cut Akamai Technologies' credit ratings",
-     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
-    },
-    {
-     "source": "IFR",
-     "quote": "Akamai Technologies raised US$2.5bn on Monday from the two-part sale of convertible bonds to fund the continued buildout of its cloud infrastructure business, after gaining waivers from bank lenders to take on the extra debt and despite being downgraded by two ratings agencies.",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
-    },
-    {
-     "source": "IFR",
-     "quote": "including to support an US$11.6bn compute offtake agreement signed in September with Anthropic",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
-     "about": "Akamai's planned capex"
-    },
-    {
-     "source": "IFR",
-     "quote": "The two-year CB launched at US$1.1bn and priced at a 1% coupon",
-     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
-     "about": "Akamai's convertible bonds"
+     "source": "MLQ.ai (citing Huawei Xinsheng Community)",
+     "quote": "Even at 1 million units, Xu warned that \"insufficient supply will remain the main shortcoming limiting Huawei's development in the coming years\"",
+     "url": "https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/",
+     "about": "Huawei Rotating Chairman Eric Xu on Ascend AI chips"
     }
    ],
-   "rail": "S&P cut Akamai's rating into junk over debt for its AI cloud build-out",
-   "event": "akamai-ratings-2026-11"
+   "rail": "Huawei reported 2026 Ascend AI chip shipments passed 1 million units",
+   "event": "huawei-ascend-2026-12"
   },
   {
-   "id": "adi-nov24-fall",
-   "date": "2026-11-24",
+   "id": "openai-enterprise-miss-dec12",
+   "date": "2026-12-12",
+   "status": "watching",
+   "rule": "miss",
+   "size": "small",
+   "text": "Following its earlier revenue-pacing report, The Wall Street Journal reported that OpenAI missed most of its November revenue targets, including a 42 percent shortfall on its enterprise product target, with corporate sales growing 1 percent month over month and consumer sales 6 percent. The report cited sharp spending drops at customers including GitHub, Jane Street and OpenRouter after the launch of GPT 6.2, while CEO Sam Altman acknowledged there was stuff people did not like about 6.2.",
+   "why": "Watching, zero points. The revenue figures come from unnamed sources reported by The Wall Street Journal and measure internal targets rather than a company-reported year-over-year fall in sales.",
+   "gains": "Said by unnamed sources to The Wall Street Journal, summarized by TechCrunch, with a product comment from OpenAI CEO Sam Altman. Who gains from detailing November enterprise target misses ahead of further funding rounds?",
+   "use": "Compare leaked internal target misses with OpenAI's own audited revenue statements when they are released.",
+   "sources": [
+    {
+     "name": "TechCrunch (citing WSJ)",
+     "date": "2026-12-12",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "TechCrunch (citing WSJ)",
+     "quote": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal.",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+     "source": "TechCrunch (citing WSJ)",
+     "quote": "For example, the WSJ says sales of OpenAI's enterprise product missed the company's revenue target by 42%.",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+     "source": "TechCrunch (citing WSJ)",
+     "quote": "Overall, the company's sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%. The WSJ also claims spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply.",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "about": "OpenAI"
+    },
+    {
+     "source": "TechCrunch (citing WSJ)",
+     "quote": "as well as a lackluster launch of GPT 6.2, prompting CEO Sam Altman to acknowledge, \"Clearly, there was stuff people didn't like about 6.2.\"",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "about": "OpenAI CEO Sam Altman"
+    }
+   ]
+  },
+  {
+   "id": "dimon-jpm-dc-deals-dec11",
+   "date": "2026-12-11",
    "status": "context",
    "rule": null,
    "size": null,
-   "text": "Analog Devices fell 17.37 percent on Tuesday to close at 312.95 dollars, its worst day since May 1998, right after a quarter that beat on revenue and earnings. It gave a cautious outlook for its next quarter and plans for a sizeable rise in capital spending.",
-   "why": "Context, zero points. Half of its sales are industrial, so it is not read as an AI stock here, and the outlook was cautious, so it is not a clean fall on good news. Prices alone do not score.",
-   "gains": "Said by a markets writer on Yahoo Finance and by Simply Wall St, from the day's closing price and the company's results. Who gains from a big one-day fall in a chipmaker that beat its numbers?",
-   "use": "When a company beats and still falls, read its outlook and spending plan: that is usually what the price is reacting to.",
+   "text": "JPMorgan Chase CEO Jamie Dimon said in a December 11 CNBC interview that the bank has walked away from a lot of data center deals it viewed as improperly structured, adding that someone would get hurt though the damage would not be systemic. The report noted the Federal Reserve's November Financial Stability Report put the largest US banks' exposure to tech firms, data center developers, financing vehicles and utilities at close to 1 trillion dollars, while JPMorgan holds 29 billion dollars of loans and commitments in the property category that includes data centers.",
+   "why": "Context, zero points. A bank chief's remarks on turning down deals and a Federal Reserve exposure estimate sit on the loan-papers row rather than under a scored company event.",
+   "gains": "Said by JPMorgan Chase CEO Jamie Dimon on CNBC, reported by TIKR.com. Who gains when the largest US bank publicly stresses that it walked away from aggressive data center loans during a bank-stock pullback?",
+   "use": "Watch big-bank earnings in January for concrete numbers on data center loan books, credit reserves and terms.",
    "sources": [
     {
-     "name": "24/7 Wall St. (Yahoo Finance)",
-     "date": "2026-11-25",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
-    },
-    {
-     "name": "Simply Wall St",
-     "date": "2026-11-27",
-     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin"
+     "name": "TIKR.com",
+     "date": "2026-12-13",
+     "url": "https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced"
     }
    ],
    "quotes": [
     {
-     "source": "24/7 Wall St. (Yahoo Finance)",
-     "quote": "The stock fell 17.37% Tuesday and closed at $312.95.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
-     "about": "Analog Devices"
+     "source": "TIKR.com",
+     "quote": "The Fed's November Financial Stability Report put the largest US banks' exposure to tech firms, data center developers, related financing vehicles and utilities at close to $1 trillion.",
+     "url": "https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced"
     },
     {
-     "source": "24/7 Wall St. (Yahoo Finance)",
-     "quote": "That was its worst day since May 1998 in daily price history going back to 1980",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
-     "about": "Analog Devices"
+     "source": "TIKR.com",
+     "quote": "CNBC's Karen Finerman asked Dimon about it in an interview that aired on Fast Money on Dec. 11. \"We've walked away from a lot of data center deals,\" he said, because the bank thought they were improperly done. Then he looked ahead, saying someone would get hurt but that the damage wouldn't be systemic.",
+     "url": "https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced",
+     "about": "JPMorgan Chase CEO Jamie Dimon"
     },
     {
-     "source": "24/7 Wall St. (Yahoo Finance)",
-     "quote": "The gap opened right after a quarter that beat on both revenue and earnings.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
-     "about": "Analog Devices"
-    },
-    {
-     "source": "24/7 Wall St. (Yahoo Finance)",
-     "quote": "industrial makes up 50% of ADI's sales",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
-    },
-    {
-     "source": "Simply Wall St",
-     "quote": "then issued a cautious outlook for fiscal Q1",
-     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
-     "about": "Analog Devices"
-    },
-    {
-     "source": "Simply Wall St",
-     "quote": "plans for a sizeable increase in capital expenditures",
-     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
-     "about": "Analog Devices"
-    }
-   ],
-   "kind": "drop",
-   "short": "Analog Devices fell 17.37 percent, worst day since 1998"
-  },
-  {
-   "id": "coreweave-insure-nov25",
-   "date": "2026-11-25",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "The cost of insuring CoreWeave's debt for five years reached 1,314 basis points by November 25, about 13.1 percent of the amount insured each year; a separate reading put it at 1,407. CoreWeave had about 47.5 billion dollars of debt at the end of September, about 11 billion dollars of it due in 2027.",
-   "why": "Context, zero points. The cost of insuring debt is a price, not a company event. It is listed because the insurance price rose again after easing earlier in the month.",
-   "gains": "Said by TokenPost from market readings. Who sells this insurance and who buys it, and does a high price reflect worry about CoreWeave or bets placed against it?",
-   "use": "Watch the 2027 repayments. The insurance price will tell you how sure lenders are that CoreWeave can roll them over.",
-   "sources": [
-    {
-     "name": "TokenPost",
-     "date": "2026-11-26",
-     "url": "https://www.tokenpost.com/news/investing/63230"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "TokenPost",
-     "quote": "CoreWeave's five-year credit-default swap spread reached 1,314 basis points by Nov. 25",
-     "url": "https://www.tokenpost.com/news/investing/63230"
-    },
-    {
-     "source": "TokenPost",
-     "quote": "A separate market reading placed the spread at 1,407 basis points.",
-     "url": "https://www.tokenpost.com/news/investing/63230",
-     "about": "CoreWeave's five-year credit-default swap spread"
-    },
-    {
-     "source": "TokenPost",
-     "quote": "The company had about $47.5 billion in total debt as of Sept. 30, including about $11 billion in principal due in 2027.",
-     "url": "https://www.tokenpost.com/news/investing/63230",
-     "about": "CoreWeave"
+     "source": "TIKR.com",
+     "quote": "JPMorgan still has potential AI exposure through its private-credit financing and $29 billion of loans and commitments in the property category that includes data centers.",
+     "url": "https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced"
     }
    ],
    "derived": [
-    "about 13.1 percent a year: 100 basis points is one percentage point, so 1,314 basis points is 13.14 percentage points"
+    "December 11: Dec. 11 in the TIKR.com quote",
+    "1 trillion dollars: $1 trillion in the TIKR.com quote",
+    "29 billion dollars: $29 billion in the TIKR.com quote"
    ],
-   "short": "CoreWeave debt insurance at 1,314 basis points by Nov 25",
+   "short": "Dimon says JPMorgan walked away from data center deals",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "nasdaq100-anthropic-coreweave-dec11",
+   "date": "2026-12-11",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Nasdaq Global Indexes announced late Friday that Anthropic will join the Nasdaq-100 Index before markets open on December 21 under its Fast Entry provisions, while AI cloud provider CoreWeave will be removed in the annual December reconstitution.",
+   "why": "Context, zero points. An index reconstitution reflects market-value thresholds rather than one of the meter's scoring rules, and shows a public AI lab entering the index as a debt-heavy AI cloud operator exits.",
+   "gains": "Said by Nasdaq Global Indexes, reported by Seeking Alpha via TradingView. Who gains from passive index-fund flows when a major index swaps one AI company for another?",
+   "use": "Treat index additions and removals as mechanical fund flows, not a judgment on either company's balance sheet.",
+   "sources": [
+    {
+     "name": "TradingView (Seeking Alpha)",
+     "date": "2026-12-12",
+     "url": "https://www.tradingview.com/news/seekingalpha:6e1eae398094b:0-anthropic-to-join-nasdaq-100-effective-dec-21-coreweave-to-exit/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "TradingView (Seeking Alpha)",
+     "quote": "Anthropic, PBC ANT is scheduled to join the Nasdaq-100 Index before the markets open on Dec. 21 alongside four other firms, while the neocloud provider CoreWeave CRWV is slated to exit, according to a statement from the Nasdaq Global Indexes late Friday.",
+     "url": "https://www.tradingview.com/news/seekingalpha:6e1eae398094b:0-anthropic-to-join-nasdaq-100-effective-dec-21-coreweave-to-exit/"
+    },
+    {
+     "source": "TradingView (Seeking Alpha)",
+     "quote": "which are being removed as part of the index's annual reconstitution in December. Nasdaq-100, which tracks the performance of 100 of the largest non-financial firms listed on the Nasdaq Stock Market, was previously expected to add Anthropic ANT later this month in line with the Fast Entry provisions outlined in its Index Methodology.",
+     "url": "https://www.tradingview.com/news/seekingalpha:6e1eae398094b:0-anthropic-to-join-nasdaq-100-effective-dec-21-coreweave-to-exit/",
+     "about": "CoreWeave and other firms exiting the Nasdaq-100"
+    }
+   ],
+   "derived": [
+    "December 21: Dec. 21 in the quote"
+   ]
+  },
+  {
+   "id": "broadcom-chip-bounce-dec11",
+   "date": "2026-12-11",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Broadcom closed up 8.7 percent at 350.80 dollars on December 11 after its quarterly results, while Nvidia rose 1.6 percent to 127.39 dollars and Qualcomm rose 2.4 percent to 155.65 dollars. The Nasdaq Composite gained 1.1 percent to 23,588 and the S&P 500 rose 0.3 percent to 7,066.",
+   "why": "Context, zero points. Prices moving up or down do not score. A bounce is listed the same way as a fall.",
+   "gains": "Said by The Motley Fool from December 11 closing prices. Who gains when chip shares rebound the day after a broad sell-off, and what changed in the underlying loans?",
+   "use": "Read a rebound next to the prior day's fall and check whether borrowing terms moved with the share prices.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-12-11",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "Broadcom's revenue surge to $35.4 billion and a lifted dividend are drawing investors, today, Dec. 11, 2026.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "stock price closed at $350.80, up 8.7%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/",
+     "about": "Broadcom, December 11"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The S&P 500 (SNPINDEX: ^GSPC) rose 0.3% to 7,066, and the Nasdaq Composite (NASDAQINDEX: ^IXIC) gained 1.1% to 23,588.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "Among semiconductors and infrastructure software peers, Nvidia... closed at $127.39, up 1.6%, and Qualcomm... closed at $155.65, up 2.4%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/"
+    }
+   ],
+   "kind": "bounce",
+   "short": "Broadcom +8.7%, Nasdaq +1.1%, Nvidia +1.6% on Dec 11"
+  },
+  {
+   "id": "rowan-stampede-pause-dec11",
+   "date": "2026-12-11",
+   "status": "scored",
+   "rule": "cut",
+   "size": "small",
+   "text": "Rowan Digital Infrastructure paused construction on its 400-megawatt Stampede data center in Temple, Texas, part of a planned 4.2 billion dollar campus. After ERCOT audited 252 large-load projects and cleared 234, Rowan CEO Charley Daitch told Bloomberg the reclassification left Rowan without certainty on when the site can connect at full capacity, and the company said it will hold construction until its complaint is resolved.",
+   "why": "A named data center developer paused construction on a 4.2 billion dollar AI campus in its own name, which is under 10 billion dollars, so it is small.",
+   "gains": "Said by Rowan Digital Infrastructure CEO Charley Daitch to Bloomberg, as reported by Tom's Hardware. Who gains from raising a public dispute over grid clearance: the developer seeking priority power, or the grid operator holding back load?",
+   "use": "Track whether ERCOT clears the remaining 18 queued projects and whether power-grid delays keep pushing back data center schedules.",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "date": "2026-12-11",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Tom's Hardware",
+     "quote": "Stampede, a 400-megawatt data center under construction in Temple, Texas, is currently facing a delay as its operator, Rowan Digital Infrastructure Pty, worries if power will be available in time for the project.",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
+    },
+    {
+     "source": "Tom's Hardware",
+     "quote": "The Temple data center is part of Rowan Digital's plan to build a $4.2-billion campus in Texas",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium"
+    },
+    {
+     "source": "Tom's Hardware",
+     "quote": "Out of the 252 proposed large facilities that it audited, only 234",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+     "about": "ERCOT's audit of large-load grid requests in Texas"
+    },
+    {
+     "source": "Tom's Hardware",
+     "quote": "The company says that it will hold construction until its complaint against the grid operator has been resolved.",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+     "about": "Rowan Digital Infrastructure"
+    },
+    {
+     "source": "Tom's Hardware",
+     "quote": "ERCOT's reclassification means Rowan no longer has certainty on when the project can connect to the grid at full capacity",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+     "about": "Rowan Digital CEO Charley Daitch, quoted via Bloomberg"
+    }
+   ],
+   "rail": "Rowan paused its 400 MW Temple, Texas AI campus over grid timing",
+   "derived": [
+    "under 10 billion dollars: the small threshold in the meter's size ladder; 4.2 billion is below 10 billion",
+    "remaining 18 queued projects: 252 audited minus 234 cleared equals 18"
+   ],
+   "event": "rowan-stampede-pause-2026-12"
+  },
+  {
+   "id": "tsmc-nov-2026-sales-dec10",
+   "date": "2026-12-10",
+   "status": "scored",
+   "rule": "orders",
+   "size": "small",
+   "text": "TSMC reported consolidated net revenue for November 2026 of approximately NT$561.91 billion, up 63.5 percent from November 2025 and down 4.3 percent from October 2026. Cumulative revenue from January through November 2026 reached NT$5,047.52 billion, up 45.3 percent from the same period in 2025.",
+   "why": "Chip sales grew from a year earlier, reported by the maker in its own filing. Because the filing reports in New Taiwan dollars with no U.S. dollar rise stated, it is scored small.",
+   "gains": "Said by TSMC in its Form 6-K filing with the Securities and Exchange Commission. Does a 63.5 percent year-over-year rise in monthly foundry sales show sustained end-user demand, or customers pulling orders ahead?",
+   "use": "Compare monthly foundry sales growth with cloud and AI lab revenue growth to see whether end-customer demand keeps pace with chip shipments.",
+   "sources": [
+    {
+     "name": "SEC filing, TSMC",
+     "date": "2026-12-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, TSMC",
+     "quote": "FORM 6-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+     "about": "TSMC's December 10, 2026 filing"
+    },
+    {
+     "source": "SEC filing, TSMC",
+     "quote": "revenue for November 2026 was approximately NT$561.91 billion, a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+     "about": "TSMC consolidated net revenue"
+    },
+    {
+     "source": "SEC filing, TSMC",
+     "quote": "Revenue for January through November 2026 totaled NT$5,047.52 billion, an increase of 45.3 percent compared to the same period in 2025.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+     "about": "TSMC consolidated net revenue"
+    }
+   ],
+   "rail": "TSMC November sales rose 63.5 percent year over year to NT$561.91B",
+   "event": "tsmc-nov-2026-sales-2026-12"
+  },
+  {
+   "id": "ai-selloff-dec10",
+   "date": "2026-12-10",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On December 10, the S&P 500 fell 2.91 percent to 7,047, the Nasdaq Composite fell 3.03 percent to 23,334, and the Dow Jones Industrial Average fell 3.13 percent to 49,149. The sell-off followed the Federal Reserve's 25-basis-point rate hike on December 9, November annual inflation at 3.7 percent, and Nscale's pause on a West Virginia data center for Anthropic.",
+   "why": "Context, zero points. Share prices moving by themselves do not score, up or down.",
+   "gains": "Said by The Motley Fool from December 10 closing prices. Who gains from a sharp one-day drop, and how much of the move came from higher rates versus AI spending news?",
+   "use": "Separate broad interest-rate moves from company-specific AI news before drawing conclusions from a red day.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-12-10",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "Down 2.91% to 7,047, the S&P 500",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "while the Nasdaq Composite... tumbled 3.03% to 23,334 on AI spending concerns.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The Dow Jones Industrial Average... also plunged, falling 3.13% to 49,149.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The S&P 500 slumped Dec. 10, following the Federal Reserve's 25-basis-point hike on Dec. 9 and today's release of U.S. Consumer Price Index (CPI) data for November 2026, which showed annual inflation still elevated at 3.7%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "Another factor weighing on markets was the announcement that Nvidia -backed data center builder Nscale paused work on a West Virginia site for Anthropic while seeking funding.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"
+    }
+   ],
+   "kind": "drop",
+   "short": "S&P 500 -2.91%, Nasdaq -3.03%, Dow -3.13% on Dec 10"
+  },
+  {
+   "id": "cds-softbank-oracle-nvda-dec10",
+   "date": "2026-12-10",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Bloomberg data charts shared by economist Mohamed El-Erian showed SoftBank's credit default swap spread rose from around 200 basis points to more than 600 basis points by December 2026. Over the same span, Oracle's five-year spread climbed from around 120-130 basis points to more than 400 basis points, and Nvidia's spread rose to approximately 150 basis points.",
+   "why": "Context, zero points. The cost of insuring debt is a price, not a company event, so it sits on the insurance row with its direction.",
+   "gains": "Said by IDNFinancials, reporting Bloomberg charts posted by Mohamed El-Erian. Who buys and sells credit protection on large tech borrowers, and do wider spreads reflect debt risk or hedging of stock positions?",
+   "use": "Watch whether Oracle and SoftBank debt insurance spreads stay above 400 and 600 basis points as new AI bonds come to market.",
+   "sources": [
+    {
+     "name": "IDNFinancials",
+     "date": "2026-12-10",
+     "url": "https://www.idnfinancials.com/news/72987/el-erian-highlights-widening-cds-spreads-among-tech-giants"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "IDNFinancials",
+     "quote": "Between November 2025 and December 2026, SoftBank's CDS spread rose sharply from around 200 basis points (bps) to more than 600 bps.",
+     "url": "https://www.idnfinancials.com/news/72987/el-erian-highlights-widening-cds-spreads-among-tech-giants"
+    },
+    {
+     "source": "IDNFinancials",
+     "quote": "Meanwhile, Nvidia's CDS spread also followed an upward trend, reaching approximately 150 bps towards the end of the period.",
+     "url": "https://www.idnfinancials.com/news/72987/el-erian-highlights-widening-cds-spreads-among-tech-giants"
+    },
+    {
+     "source": "IDNFinancials",
+     "quote": "The second chart shows movements in Oracle's CDS spread for the five-year ORCLCP CDS USD SR 5Y D14 Corp instrument. This credit risk indicator increased from around 120-130 bps at the beginning of the period to more than 400 bps in December 2026.",
+     "url": "https://www.idnfinancials.com/news/72987/el-erian-highlights-widening-cds-spreads-among-tech-giants"
+    }
+   ],
+   "short": "SoftBank CDS tops 600 bps, Oracle 400 bps, Nvidia 150 bps",
    "signal": "insure",
    "lean": "closer"
+  },
+  {
+   "id": "nvda-kress-plan-sale-dec10",
+   "date": "2026-12-10",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Nvidia chief financial officer Colette Kress sold 7,451 shares on the open market on December 10 across three tranches of 861, 5,691 and 899 shares at weighted average prices of 130.84, 131.67 and 132.28 dollars. Her filing states the sales were made under a Rule 10b5-1 trading plan adopted on June 16, 2026.",
+   "why": "Context, zero points. An insider sale made under a trading plan set months in advance is routine and does not score.",
+   "gains": "Said by Colette Kress's Form 4 filing with the Securities and Exchange Commission. A plan is set before current news is known: did the selling come from a new choice or an automated schedule?",
+   "use": "Check the Rule 10b5-1 checkbox and adoption date in Form 4 footnotes before treating an executive sale as a warning sign.",
+   "sources": [
+    {
+     "name": "SEC filing, Nvidia",
+     "date": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress's December 11, 2026 Nvidia filing"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "Kress Colette",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Nvidia reporting officer"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "EVP & Chief Financial Officer",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress, Nvidia"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on June 16, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress's December 10 sales of Nvidia shares"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "12/10/2026 S (3) 861 D $ 130.84",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress's first December 10 sale tranche"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "12/10/2026 S (3) 5,691 D $ 131.67",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress's second December 10 sale tranche"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "12/10/2026 S (3) 899 D $ 132.28",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+     "about": "Colette Kress's third December 10 sale tranche"
+    }
+   ],
+   "date_label": "Dec 10",
+   "derived": [
+    "7,451 shares: 861 plus 5,691 plus 899 shares sold across the three December 10 tranches"
+   ],
+   "short": "Nvidia CFO sold 7,451 shares under preset 10b5-1 plan",
+   "signal": "insiders",
+   "lean": "none"
+  },
+  {
+   "id": "fitch-ai-contagion-report-dec9",
+   "date": "2026-12-09",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Fitch Ratings published a December 9 special report titled AI Overbuild Credit Risk Contained for Now, but Contagion Risk Rising. Analysts Frederic Gits and Yee Man Chin said the AI build-out is a bigger threat to stock markets than to credit markets today, while off-balance-sheet guarantees and GPU-backed financing make industry debt harder to measure.",
+   "why": "Context, zero points. This is a sector warning rather than a rating or outlook change on a named borrower.",
+   "gains": "Said by Fitch Ratings analysts Frederic Gits and Yee Man Chin, as reported by Startup Fortune. Who gains from a warning on off-balance-sheet debt: bond buyers demanding higher terms, or a rating agency flagging risks ahead of time?",
+   "use": "Watch whether Fitch follows this sector report with outlook or rating cuts on specific data center borrowers.",
+   "sources": [
+    {
+     "name": "Startup Fortune",
+     "date": "2026-12-10",
+     "url": "https://startupfortune.com/fitch-warns-the-debt-behind-the-ai-boom-could-spread-losses-through-credit-markets/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Startup Fortune",
+     "quote": "Fitch Ratings published a special report on December 9 titled \"AI Overbuild Credit Risk Contained for Now, but Contagion Risk Rising,\" written by analysts Frederic Gits and Yee Man Chin.",
+     "url": "https://startupfortune.com/fitch-warns-the-debt-behind-the-ai-boom-could-spread-losses-through-credit-markets/"
+    },
+    {
+     "source": "Startup Fortune",
+     "quote": "Fitch says the AI buildout is a bigger threat to stock markets than to the credit system today.",
+     "url": "https://startupfortune.com/fitch-warns-the-debt-behind-the-ai-boom-could-spread-losses-through-credit-markets/"
+    },
+    {
+     "source": "Startup Fortune",
+     "quote": "Fitch points to the growing use of off-balance-sheet guarantees and GPU-backed financing.",
+     "url": "https://startupfortune.com/fitch-warns-the-debt-behind-the-ai-boom-could-spread-losses-through-credit-markets/"
+    },
+    {
+     "source": "Startup Fortune",
+     "quote": "Fitch says this makes it harder to measure how much debt the industry is really carrying",
+     "url": "https://startupfortune.com/fitch-warns-the-debt-behind-the-ai-boom-could-spread-losses-through-credit-markets/",
+     "about": "off-balance-sheet guarantees and GPU-backed financing"
+    }
+   ],
+   "short": "Fitch: AI credit risk contained, contagion risk rising",
+   "signal": "ratings",
+   "lean": "closer"
+  },
+  {
+   "id": "blackrock-private-credit-dec9",
+   "date": "2026-12-09",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "BlackRock chief financial officer Martin Small said private credit is outperforming most other segments of the fixed income market despite redemption pressures. Speaking at the Goldman Sachs US Financial Services Conference, Small said institutional investors kept committing capital to closed-end direct lending funds at record levels and BlackRock had not seen evidence of widespread defaults.",
+   "why": "Context, zero points. An executive's statement on credit conditions is not an early debt repayment or missed payment by an AI borrower, so it sits on the payments row leaning further.",
+   "gains": "Said by BlackRock CFO Martin Small, reported by Private Equity Wire citing Reuters. Who gains from calming private credit nerves: a major asset manager raising direct-lending funds, or borrowers relying on private loans?",
+   "use": "Weigh reassurances from large lenders alongside actual default and redemption numbers across private credit funds.",
+   "sources": [
+    {
+     "name": "Private Equity Wire",
+     "date": "2026-12-09",
+     "url": "https://privateequitywire.com/news/blackrock-cfo-says-private-credit-outperforming-despite-redemption-pressures"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Private Equity Wire",
+     "quote": "BlackRock Chief Financial Officer Martin Small has said private credit is outperforming most other segments of the fixed income market despite ongoing redemption pressures across the industry, according to a report by Reuters.",
+     "url": "https://privateequitywire.com/news/blackrock-cfo-says-private-credit-outperforming-despite-redemption-pressures"
+    },
+    {
+     "source": "Private Equity Wire",
+     "quote": "Small said institutional investors continued to commit capital to closed-end direct lending funds at record levels, adding that BlackRock had not seen evidence of widespread defaults across the asset class.",
+     "url": "https://privateequitywire.com/news/blackrock-cfo-says-private-credit-outperforming-despite-redemption-pressures"
+    }
+   ],
+   "short": "BlackRock CFO: no widespread defaults in private credit",
+   "signal": "paying",
+   "lean": "further"
+  },
+  {
+   "id": "broadcom-q4-ai-chips-dec9",
+   "date": "2026-12-09",
+   "status": "scored",
+   "rule": "orders",
+   "size": "medium",
+   "text": "Broadcom reported 22.3 billion dollars in AI chip sales for its fourth quarter, up 245 percent from a year earlier, a rise of about 15.8 billion dollars. Total quarterly revenue reached 35.44 billion dollars, up 97 percent from a year earlier. Broadcom also said it expects first quarter fiscal 2027 revenue to double from the prior year to 38.7 billion dollars.",
+   "why": "A chip maker reporting its own AI chip sales rising in its own name. Working back from the stated 245 percent growth, the rise is about 15.8 billion dollars, between 10 and 100 billion, so it is medium. The 38.7 billion dollar forecast for next quarter is not scored: a forecast is not a fact yet.",
+   "gains": "Said by Broadcom chief executive Hock Tan and in Broadcom's fourth-quarter results, as reported by SiliconANGLE. Who gains when a chip maker's surging sales are read as proof of lasting demand, and are its customers' own AI sales growing as fast?",
+   "use": "Set Broadcom's 22.3 billion dollar AI chip quarter beside what its hyperscaler buyers report in AI revenue and borrowing.",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "date": "2026-12-09",
+     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SiliconANGLE",
+     "quote": "revealed that sales of those AI chips specifically soared 245% compared to a year earlier, accounting for $22.3 billion of the company's overall sales",
+     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+     "about": "Broadcom chief executive Hock Tan, on Q4 AI chip sales"
+    },
+    {
+     "source": "SiliconANGLE",
+     "quote": "Revenue for the period leapt 97% from a year earlier to $35.44 billion, edging past analysts' $34.88 billion consensus estimate.",
+     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+     "about": "Broadcom's fourth-quarter revenue"
+    },
+    {
+     "source": "SiliconANGLE",
+     "quote": "For the first quarter of fiscal 2027, the chipmaker said it expects its revenue to double from the prior year to $38.7 billion",
+     "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+     "about": "Broadcom"
+    }
+   ],
+   "rail": "Broadcom's AI chip sales reached 22.3 billion dollars, up 245 percent in a year",
+   "derived": [
+    "about 15.8 billion rise: 22.3 billion divided by 3.45 is about 6.5 billion a year earlier, and 22.3 minus 6.5 is about 15.8 billion"
+   ],
+   "event": "broadcom-ai-chips-2026-12"
+  },
+  {
+   "id": "nscale-monarch-pause-dec9",
+   "date": "2026-12-09",
+   "status": "scored",
+   "rule": "cut",
+   "size": "small",
+   "text": "AI cloud developer Nscale announced a managed ramp-down and temporary pause in construction at its Monarch Compute Campus in Mason County, West Virginia, saying full project financing is not yet secured and current market conditions are causing it to take more time. A company spokesperson said construction is expected to resume after financing closes in the first quarter of 2027.",
+   "why": "An AI cloud and data center company delaying a build-out commitment in its own name because financing is not yet in place. No dollar figure for the paused construction is given in Nscale's statement, so it is small.",
+   "gains": "Said by Nscale in a statement reported by West Virginia MetroNews. Who gains when a developer frames a financing halt as a managed ramp-down, and what happens to tenant timelines if financing slips past the first quarter of 2027?",
+   "use": "Watch whether Nscale closes project financing in the first quarter of 2027 or whether other debt-funded campuses pause for the same reason.",
+   "sources": [
+    {
+     "name": "West Virginia MetroNews",
+     "date": "2026-12-09",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "West Virginia MetroNews",
+     "quote": "Nscale, which is building a sprawling campus for data centers in Mason County, has announced a temporary pause in construction as it seeks to secure financing for the Monarch Compute Campus",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    },
+    {
+     "source": "West Virginia MetroNews",
+     "quote": "As of today, we are beginning a managed ramp-down of work at the Monarch Compute Campus, with work expected to temporarily pause as we address project financing.",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+     "about": "Nscale's statement on December 9, 2026"
+    },
+    {
+     "source": "West Virginia MetroNews",
+     "quote": "full financing for Monarch is not yet secured, and current market conditions are causing it to take more time.",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+     "about": "Nscale's statement"
+    },
+    {
+     "source": "West Virginia MetroNews",
+     "quote": "will resume and accelerate after the project financing is closed, which is expected to be in the first quarter of 2027.",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+     "about": "Nscale spokesperson, on Monarch Compute Campus construction"
+    }
+   ],
+   "rail": "Nscale paused work at its West Virginia AI data center campus over financing delays",
+   "event": "nscale-monarch-pause-2026-12"
+  },
+  {
+   "id": "adobe-ai-first-revenue-dec9",
+   "date": "2026-12-09",
+   "status": "scored",
+   "rule": "revenue",
+   "size": "small",
+   "text": "Adobe reported in its fiscal 2026 results that AI-first revenue more than tripled year over year to over 450 million dollars. Total fourth-quarter revenue was 6.87 billion dollars, up 11 percent year over year.",
+   "why": "A software company reporting rising sales from people and businesses paying to use AI in its own filing. Over 450 million dollars is under 10 billion, so the rise is small.",
+   "gains": "Said by Adobe in its fourth-quarter earnings release filed with the Securities and Exchange Commission. Who gains from highlighting AI-first sales alongside total quarterly revenue, and how big a share of the business is AI today?",
+   "use": "Compare the 450 million dollar AI-first line with Adobe's 6.87 billion dollar quarter to see both the growth rate and the current size.",
+   "sources": [
+    {
+     "name": "SEC filing, Adobe",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Adobe",
+     "quote": "FY26 AI-first revenue more than triples year over year to over $450 million.",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+     "about": "Adobe"
+    },
+    {
+     "source": "SEC filing, Adobe",
+     "quote": "Adobe achieved record revenue of $6.87 billion in its fourth quarter of FY2026, which represents 11% year-over-year growth, or 10% in constant currency.",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    }
+   ],
+   "rail": "Adobe reported FY26 AI-first revenue more than tripled to over 450 million dollars",
+   "event": "adobe-ai-first-revenue-2026-12"
+  },
+  {
+   "id": "nvda-delayed-10q-controls-dec9",
+   "date": "2026-12-09",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "In its delayed quarterly report filed December 9, Nvidia said its disclosure controls and procedures were not effective due to material weaknesses in internal control over financial reporting, and warned that potential fines and penalties tied to its review of certain Taiwan deliveries of controlled products are reasonably possible and could be material. A separate filing disclosed that chief executive Jensen Huang forfeited unvested equity awards valued at about 189 million dollars upon his November resignation and agreed to a 1 dollar annual base salary after his reinstatement.",
+   "why": "Context, zero points. Internal control weaknesses, possible export-compliance fines, and executive pay changes are governance and regulatory disclosures rather than a scoring rule on the meter.",
+   "gains": "Said by Nvidia in its quarterly report and current report filed with the Securities and Exchange Commission. Who carries the risk while export-control reviews remain open, and what will it take to satisfy auditors and rating agencies?",
+   "use": "Read the controls and export-compliance notes in Nvidia's filing yourself, and watch S&P's CreditWatch review.",
+   "sources": [
+    {
+     "name": "SEC filing, Nvidia 10-Q",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "name": "SEC filing, Nvidia 8-K",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Nvidia 10-Q",
+     "quote": "our Chief Executive Officer and our Chief Financial Officer have concluded that our disclosure controls and procedures (as defined in Rule 13a-15(e) under the Exchange Act) were not effective... due to the material weaknesses in our internal control over financial reporting, as previously disclosed in our Form 12b-25, filed with the SEC on December 4, 2026, and as described below.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "about": "Nvidia"
+    },
+    {
+     "source": "SEC filing, Nvidia 10-Q",
+     "quote": "We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "about": "Nvidia"
+    },
+    {
+     "source": "SEC filing, Nvidia 8-K",
+     "quote": "Upon his resignation, Mr. Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company's closing stock price on November 11, 2026, assuming maximum achievement of associated corporate performance goals.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "about": "Nvidia chief executive Jensen Huang"
+    },
+    {
+     "source": "SEC filing, Nvidia 8-K",
+     "quote": "After Mr. Huang's reinstatement as the Company's President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "about": "Nvidia chief executive Jensen Huang"
+    }
+   ],
+   "derived": [
+    "December 9: filing date of Nvidia's Form 10-Q; 1 dollar: $1 in the Form 8-K quote"
+   ]
+  },
+  {
+   "id": "applied-digital-notes-dec8",
+   "date": "2026-12-08",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "Applied Digital announced on December 8 that its subsidiary APLD ComputeCo 4 priced 1.49 billion dollars of 8.500 percent senior secured notes due 2031 at an issue price of 95.607 percent. Proceeds are designated to build a 150 megawatt data center at its Delta Forge 1 AI campus in Boyce, Louisiana, leased to a Meta Platforms subsidiary, and to repay a November 20 secured bridge loan.",
+   "why": "AI data center construction paid for with borrowed money, confirmed in the company's own SEC filing: 1.49 billion dollars is under 10 billion, so it is small.",
+   "gains": "Said by Applied Digital in its filing with the Securities and Exchange Commission. Who carries the risk when an AI campus is funded with secured notes sold below face value?",
+   "use": "Note both the 8.500 percent coupon and the 95.607 percent issue price: selling below face value lifts the effective cost of borrowing.",
+   "sources": [
+    {
+     "name": "SEC filing, Applied Digital",
+     "date": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Applied Digital",
+     "quote": "On December 8, 2026, Applied Digital Corporation, a Nevada corporation (the \"Company\"), issued a press release announcing that APLD ComputeCo 4 LLC (\"APLD ComputeCo 4\"), its subsidiary, priced its offering of $1.49 billion aggregate principal amount of 8.500% senior secured notes due 2031 (the \"Notes\") at an issue price of 95.607% (the \"Offering\").",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm"
+    },
+    {
+     "source": "SEC filing, Applied Digital",
+     "quote": "APLD ComputeCo 4 intends to use the net proceeds from the Offering to (i) fund the development and construction of a 150 MW (critical IT load) data center building at Delta Forge 1, the Company's AI Factory campus in Boyce, Louisiana currently leased to a subsidiary of Meta Platforms, Inc., (ii) repay in full the aggregate principal balance, if any, plus any accrued interest under the secured bridge loan facility entered into on November 20, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm"
+    }
+   ],
+   "rail": "Applied Digital unit priced 1.49 billion dollars of 8.500 percent AI data center notes",
+   "derived": [
+    "150 megawatt: 150 MW in the filing"
+   ],
+   "event": "applied-digital-notes-2026-12"
+  },
+  {
+   "id": "coreweave-ddtl-financing-dec7",
+   "date": "2026-12-07",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "CoreWeave announced on December 7 that it priced a 4.3 billion dollar delayed draw term loan facility at SOFR plus 300 basis points, backed by contracted customer workloads and supporting HPC infrastructure, as part of more than 9.5 billion dollars in parent- and asset-level capital initiatives to fund its existing backlog through 2027. The package also included a 3 billion dollar equity and warrant offering purchased by Jane Street, about 650 million dollars raised via its at-the-market equity program in the fourth quarter, and more than 1.5 billion dollars expected from an incremental customer prepayment.",
+   "why": "AI cloud infrastructure funded with a new 4.3 billion dollar term loan facility, stated in CoreWeave's own press release: the borrowed debt portion of 4.3 billion dollars is under 10 billion, so it is small.",
+   "gains": "Said by CoreWeave in its own press release. Who carries the risk when equity, customer prepayments and a 4.3 billion dollar term loan are bundled together?",
+   "use": "Separate the 4.3 billion dollar debt facility from the equity and prepayments, and check the SOFR plus 300 basis points rate against CoreWeave's unsecured bond yields.",
+   "sources": [
+    {
+     "name": "CoreWeave press release",
+     "date": "2026-12-07",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CoreWeave press release",
+     "quote": "December 7, 2026 Latest Transactions to Deliver More than $9.5 billion of Parent- and Asset-Level Capital",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx",
+     "about": "CoreWeave financing announcement"
+    },
+    {
+     "source": "CoreWeave press release",
+     "quote": "Earlier today, CoreWeave announced the pricing of a $3 billion equity offering through the sale of 7 million shares of Class A common stock and 43 million pre-funded warrants at a price of $60 per share and 50 million detachable warrants with an exercise price of $95 per share... The securities offered will be purchased from the underwriters by Jane Street.",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+    },
+    {
+     "source": "CoreWeave press release",
+     "quote": "In addition, CoreWeave received approximately $650 million of proceeds from using a portion of its ATM program in Q4 2026 and expects to receive more than $1.5 billion in an incremental customer prepayment.",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+    },
+    {
+     "source": "CoreWeave press release",
+     "quote": "As a result of these successful capital initiatives, CoreWeave has satisfied its expected parent-level capital requirements to fund its backlog through 2027.",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+    },
+    {
+     "source": "CoreWeave press release",
+     "quote": "Separately, CoreWeave recently priced a $4.3 billion delayed draw term loan facility (DDTL 4.5 Facility) at SOFR + 300 basis points, reflecting strong investor demand. Backed by contracted customer workloads and the HPC infrastructure that supports them, the DDTL 4.5 Facility reflects CoreWeave's proven approach to financing infrastructure investments against customer commitments.",
+     "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+    }
+   ],
+   "rail": "CoreWeave priced a 4.3 billion dollar delayed draw term loan for AI cloud build-out",
+   "derived": [
+    "under 10 billion: the small threshold in the meter's size ladder; 4.3 billion is below 10 billion",
+    "4.3 billion dollar: $4.3 billion in the release",
+    "9.5 billion dollars: $9.5 billion in the release",
+    "3 billion dollar: $3 billion in the release",
+    "650 million dollars: $650 million in the release",
+    "1.5 billion dollars: $1.5 billion in the release",
+    "fourth quarter: Q4 2026 in the release",
+    "SOFR plus 300 basis points: SOFR + 300 basis points in the release"
+   ],
+   "event": "coreweave-ddtl-2026-12"
+  },
+  {
+   "id": "equinix-senior-notes-dec7",
+   "date": "2026-12-07",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Equinix Europe 2 Financing Corporation LLC offered 750 million dollars of 6.300 percent senior notes due 2034, guaranteed by Equinix, Inc., to fund acquisitions, development opportunities, working capital and refinancing of upcoming maturities.",
+   "why": "Context, zero points. The prospectus lists general corporate purposes and refinancing existing debt alongside development, without tying the bond specifically to an AI data center build-out, so it is read on the loan-papers row rather than scored under the debt rule.",
+   "gains": "Said by Equinix in its prospectus supplement filed with the Securities and Exchange Commission. Who gains when a data center landlord borrows to roll over debt and fund expansion?",
+   "use": "Compare an investment-grade data center landlord's 6.300 percent borrowing rate with what higher-risk AI builders pay.",
+   "sources": [
+    {
+     "name": "SEC filing, Equinix",
+     "date": "2026-12-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Equinix",
+     "quote": "Equinix Europe 2 Financing Corporation LLC (the \"Issuer\"), a Delaware limited liability company that is an indirect, wholly-owned subsidiary of Equinix, Inc. (the \"Parent\"), is offering $750,000,000 aggregate principal amount of 6.300% Senior Notes due 2034 (the \"notes\").",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm"
+    },
+    {
+     "source": "SEC filing, Equinix",
+     "quote": "The date of this prospectus supplement is December 7, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm",
+     "about": "Equinix Europe 2 Financing Corporation LLC senior notes offering"
+    },
+    {
+     "source": "SEC filing, Equinix",
+     "quote": "We intend to use the net proceeds from this offering to fund the acquisition of additional properties or businesses, fund development opportunities, and to provide for working capital and other general corporate purposes, including but not limited to refinancing upcoming maturities and for repayment of existing borrowings.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm",
+     "about": "Equinix Europe 2 Financing Corporation LLC"
+    }
+   ],
+   "derived": [
+    "750 million dollars: $750,000,000 in the prospectus supplement"
+   ],
+   "short": "Equinix unit offered 750 million dollars of 6.300 percent notes",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "openai-q4-revenue-target-dec4",
+   "date": "2026-12-04",
+   "status": "watching",
+   "rule": "miss",
+   "size": "small",
+   "text": "The Wall Street Journal, citing unnamed sources familiar with the situation, reported that OpenAI's annual revenue run rate stood at 50 billion dollars in late November, roughly flat from two months earlier and nearly 20 percent below its fourth-quarter target. OpenAI did not confirm the figures, saying instead it ended the third quarter with more than 130 billion dollars on its balance sheet.",
+   "why": "Watching, zero points. The report rests on unnamed sources and describes missing an internal target rather than a company-reported fall in year-over-year sales.",
+   "gains": "Said by unnamed sources to The Wall Street Journal, summarized by ForkLog, with a balance-sheet response from OpenAI. Who gains from leaking internal revenue pacing before a possible public listing: rivals, short sellers, or investors negotiating terms?",
+   "use": "Wait for OpenAI's own reported numbers or audited filings before counting leaked run-rate figures as a confirmed sales drop.",
+   "sources": [
+    {
+     "name": "ForkLog (citing WSJ)",
+     "date": "2026-12-04",
+     "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "ForkLog (citing WSJ)",
+     "quote": "OpenAI is falling short of its fourth-quarter revenue targets, according to The Wall Street Journal, citing sources familiar with the situation.",
+     "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/"
+    },
+    {
+     "source": "ForkLog (citing WSJ)",
+     "quote": "These sources indicate that by late November, the annual revenue run rate for the ChatGPT developer was $50 billion. This figure was roughly the same two months earlier, leaving it nearly 20% below the quarterly target.",
+     "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/",
+     "about": "OpenAI"
+    },
+    {
+     "source": "ForkLog (citing WSJ)",
+     "quote": "In response to a WSJ inquiry, OpenAI stated that by the end of the third quarter, the company had more than $130 billion on its balance sheet, which they believe is sufficient for long-term planning.",
+     "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/"
+    }
+   ]
+  },
+  {
+   "id": "c3ai-q2-revenue-fall-dec2",
+   "date": "2026-12-02",
+   "status": "scored",
+   "rule": "miss",
+   "size": "small",
+   "text": "Enterprise AI software company C3.ai reported fiscal second-quarter total revenue of 53.2 million dollars, down about 29.1 percent or 21.9 million dollars from 75.1 million dollars a year earlier, and withdrew its previously issued full-year fiscal 2027 guidance.",
+   "why": "Reported sales from people and businesses paying to use AI software fell from a year earlier, confirmed in the company's own filing. The drop of about 21.9 million dollars is under 10 billion, so it is small.",
+   "gains": "Said by C3.ai in its fiscal second-quarter earnings release filed with the Securities and Exchange Commission. Who gains from putting a steep revenue drop down to a business-model transition, and will customers return under the new pricing?",
+   "use": "Hold enterprise AI software results beside chipmaker growth: chip demand and end-customer software sales do not always move together.",
+   "sources": [
+    {
+     "name": "SEC filing, C3.ai",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, C3.ai",
+     "quote": "Total Revenue was $53.2 million.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm",
+     "about": "C3.ai, fiscal second quarter 2027"
+    },
+    {
+     "source": "SEC filing, C3.ai",
+     "quote": "in thousands ... Total revenue ... 53,245 ... 75,147",
+     "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm",
+     "about": "C3.ai total revenue in thousands of dollars, three months ended October 31, 2026 versus October 31, 2025"
+    },
+    {
+     "source": "SEC filing, C3.ai",
+     "quote": "Due to the Company's transition to a new business model based on C3 Code and the resulting reduced near-term predictability of financial results, the Company is withdrawing its previously-issued guidance for full-year fiscal 2027.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm",
+     "about": "C3.ai"
+    }
+   ],
+   "rail": "C3.ai quarterly revenue fell about 29.1 percent to 53.2 million dollars and full-year guidance was withdrawn",
+   "derived": [
+    "75.1 million, 21.9 million fall, about 29.1 percent: table figures in thousands are 53,245 versus 75,147 a year earlier, down 21,902 thousand (about 21.9 million dollars, or 29.1 percent)"
+   ],
+   "event": "c3ai-q2-fy27-revenue-2026-12"
+  },
+  {
+   "id": "amazon-convertible-notes-dec1",
+   "date": "2026-12-01",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Amazon announced on December 1 the pricing of 13.0 billion dollars of 0.75 percent convertible senior notes due 2030, with an initial purchasers option for up to an additional 2.0 billion dollars and expected net proceeds of about 12.96 billion dollars. Amazon said it intends to use about 1,385 million dollars for capped call transactions and the remainder for general corporate purposes including debt repayment, acquisitions, investments, working capital and capital expenditures.",
+   "why": "Context, zero points. As with Equinix's offering, Amazon's release designates proceeds for general corporate purposes including debt repayment, acquisitions and capital expenditures without tying the notes specifically to AI data center construction, so it sits on the loan-papers row rather than scoring under the debt rule.",
+   "gains": "Said by Amazon in its own press release. Who carries the upside and who carries the risk when 13.0 billion dollars is borrowed at 0.75 percent in convertible notes?",
+   "use": "Compare Amazon's 0.75 percent convertible coupon with the higher interest rates smaller AI infrastructure borrowers pay.",
+   "sources": [
+    {
+     "name": "Amazon press release",
+     "date": "2026-12-01",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Amazon press release",
+     "quote": "Amazon.com, Inc. (NASDAQ:AMZN) today announced the pricing of its private offering of $13.0 billion aggregate principal amount of 0.75% Convertible Senior Notes due 2030",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+     "about": "Amazon December 1, 2026 convertible notes pricing"
+    },
+    {
+     "source": "Amazon press release",
+     "quote": "December 01, 2026 Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    },
+    {
+     "source": "Amazon press release",
+     "quote": "Amazon has also granted to the initial purchasers of the notes an option to purchase, for settlement within a 13-day period beginning on, and including, the date on which the notes are first issued, up to an additional $2.0 billion aggregate principal amount of the notes.",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    },
+    {
+     "source": "Amazon press release",
+     "quote": "Amazon expects the net proceeds from the offering of the notes to be approximately $12.96 billion",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    },
+    {
+     "source": "Amazon press release",
+     "quote": "Amazon intends to use approximately $1,385 million of the net proceeds from the offering to pay the cost of the capped call transactions",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    },
+    {
+     "source": "Amazon press release",
+     "quote": "Amazon intends to use the remainder of the net proceeds from the offering for general corporate purposes, which may include, but are not limited to, repayment of debt, acquisitions, investments, working capital, investments in its subsidiaries, and capital expenditures.",
+     "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"
+    }
+   ],
+   "derived": [
+    "December 1: December 01, 2026 in the release",
+    "13.0 billion dollars: $13.0 billion in the release",
+    "0.75 percent: 0.75% in the release",
+    "2.0 billion dollars: $2.0 billion in the release",
+    "12.96 billion dollars: $12.96 billion in the release",
+    "1,385 million dollars: $1,385 million in the release"
+   ],
+   "short": "Amazon priced 13 billion dollars of 0.75% convertible notes",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "marvell-q3-datacenter-dec1",
+   "date": "2026-12-01",
+   "status": "scored",
+   "rule": "orders",
+   "size": "small",
+   "text": "Marvell Technology reported record fiscal third-quarter revenue of 3.155 billion dollars, up 52 percent year over year, led by data center chip sales that grew 75 percent to 2,650.4 million dollars from 1,517.9 million dollars a year earlier, a rise of about 1.13 billion dollars.",
+   "why": "A chip maker reporting its own data center chip sales rising in its SEC filing. The rise of about 1.13 billion dollars is under 10 billion, so it is small.",
+   "gains": "Said by Marvell Technology in its third-quarter earnings release filed with the Securities and Exchange Commission. Who gains from strong custom-chip and optical-networking growth, and how concentrated is it among a few cloud buyers?",
+   "use": "Check whether data center chip growth holds up across both GPU makers and custom-silicon suppliers like Broadcom and Marvell.",
+   "sources": [
+    {
+     "name": "SEC filing, Marvell Technology",
+     "date": "2026-12-01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Marvell Technology",
+     "quote": "Marvell delivered record third-quarter fiscal 2027 revenue of $3.155 billion, up 52% year over year, driven by continued strong demand across our Data Center portfolio, where revenue growth accelerated to 75% year over year",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+     "about": "Marvell chairman and chief executive Matt Murphy"
+    },
+    {
+     "source": "SEC filing, Marvell Technology",
+     "quote": "Data center ... 2,650.4 ... 1,517.9",
+     "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+     "about": "Marvell's data center net revenue in millions of dollars, three months ended October 31, 2026 versus a year earlier"
+    }
+   ],
+   "rail": "Marvell's data center chip revenue grew 75 percent to 2,650.4 million dollars",
+   "derived": [
+    "2,650.4 million, 1,517.9 million, about 1.13 billion rise: table values are in millions of dollars, 2,650.4 minus 1,517.9 is 1,132.5 million (about 1.13 billion dollars)"
+   ],
+   "event": "marvell-q3-datacenter-2026-12"
   },
   {
    "id": "google-farciennes-halt-nov29",
@@ -555,6 +1491,126 @@ window.BUBBLE = {
     }
    ],
    "short": "Google halted work on a Belgian AI data centre over a permit"
+  },
+  {
+   "id": "nov27-best-week",
+   "date": "2026-11-27",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On Friday, in a session cut short after Thanksgiving, the S&P 500 rose 1.6 percent to 7,297.49 and the Nasdaq 2.3 percent to 24,129.50. The S&P 500 gained 5.6 percent for the week, its best week since April 2025, a week after it had closed more than 10 percent below its record.",
+   "why": "Context, zero points. Prices moving up or down do not score. A bounce is listed the same way as a fall.",
+   "gains": "Said by the Associated Press from the day's closing numbers. Who gains when a sharp fall is followed by a sharp rise, and what changed in between?",
+   "use": "Treat a big week up the way you treat a big week down: look for the cause, not the mood.",
+   "sources": [
+    {
+     "name": "Associated Press (WSVN)",
+     "date": "2026-11-27",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "The S&P 500 index rose 1.6%.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "The benchmark index notched a gain of 5.6% for the week, its strongest since April of 2025.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "It also marks a sharp turnaround from last week, when the S&P 500 index slumped and finished more than 10% below its all-time high set last month.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "All told, the S&P 500 rose 114.71 points to 7,297.49. The Dow gained 591.99 points, or 1.2%, to 50,774.94, and the Nasdaq rose 543.70 points, or 2.3%, to 24,129.50.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    },
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "U.S. markets were closed on Thursday for Thanksgiving.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "kind": "bounce",
+   "short": "S&P 500 had its best week since April 2025"
+  },
+  {
+   "id": "ant-first-week-nov27",
+   "date": "2026-11-27",
+   "status": "scored",
+   "rule": "demand",
+   "size": "medium",
+   "text": "Anthropic's shares, sold at 83 dollars, closed the first full week of trading at 91.88 dollars after rising 11 percent on Friday, about 10.7 percent above the asking price and below the 115 dollar high of the first day.",
+   "why": "New AI shares still above their asking price after a full week on the open market: about 10.7 percent above, so 5 to 15 percent is medium. The buyers are not named, the price is well off its first-day high, and a hot start can also mark a top.",
+   "gains": "Said by the exchange's closing prices, as reported by the Associated Press. Who gains from a listing that holds its price: the company, its banks, its early holders? Does one week show lasting demand?",
+   "use": "Keep the 83 dollar asking price in mind. If the shares fall below it later, that is worth noting as much as this.",
+   "sources": [
+    {
+     "name": "Associated Press (WSVN)",
+     "date": "2026-11-27",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Associated Press (WSVN)",
+     "quote": "Anthropic, which is the first major frontier lab to go public, rose 11% to $91.88. It remains above its IPO price of $83 per share, though it has eased back from reaching a high of $115 on its first day of trading last week.",
+     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+    }
+   ],
+   "rail": "Anthropic's shares held above their 83 dollar asking price after a full week",
+   "derived": [
+    "about 10.7 percent above the asking price: 91.88 divided by 83 is 1.107"
+   ],
+   "event": "anthropic-listing-week-2026-11"
+  },
+  {
+   "id": "coreweave-insure-nov25",
+   "date": "2026-11-25",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The cost of insuring CoreWeave's debt for five years reached 1,314 basis points by November 25, about 13.1 percent of the amount insured each year; a separate reading put it at 1,407. CoreWeave had about 47.5 billion dollars of debt at the end of September, about 11 billion dollars of it due in 2027.",
+   "why": "Context, zero points. The cost of insuring debt is a price, not a company event. It is listed because the insurance price rose again after easing earlier in the month.",
+   "gains": "Said by TokenPost from market readings. Who sells this insurance and who buys it, and does a high price reflect worry about CoreWeave or bets placed against it?",
+   "use": "Watch the 2027 repayments. The insurance price will tell you how sure lenders are that CoreWeave can roll them over.",
+   "sources": [
+    {
+     "name": "TokenPost",
+     "date": "2026-11-26",
+     "url": "https://www.tokenpost.com/news/investing/63230"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "TokenPost",
+     "quote": "CoreWeave's five-year credit-default swap spread reached 1,314 basis points by Nov. 25",
+     "url": "https://www.tokenpost.com/news/investing/63230"
+    },
+    {
+     "source": "TokenPost",
+     "quote": "A separate market reading placed the spread at 1,407 basis points.",
+     "url": "https://www.tokenpost.com/news/investing/63230",
+     "about": "CoreWeave's five-year credit-default swap spread"
+    },
+    {
+     "source": "TokenPost",
+     "quote": "The company had about $47.5 billion in total debt as of Sept. 30, including about $11 billion in principal due in 2027.",
+     "url": "https://www.tokenpost.com/news/investing/63230",
+     "about": "CoreWeave"
+    }
+   ],
+   "derived": [
+    "about 13.1 percent a year: 100 basis points is one percentage point, so 1,314 basis points is 13.14 percentage points"
+   ],
+   "short": "CoreWeave debt insurance at 1,314 basis points by Nov 25",
+   "signal": "insure",
+   "lean": "closer"
   },
   {
    "id": "banks-sell-dc-loans-nov25",
@@ -620,100 +1676,6 @@ window.BUBBLE = {
    "lean": "closer"
   },
   {
-   "id": "nov27-best-week",
-   "date": "2026-11-27",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "On Friday, in a session cut short after Thanksgiving, the S&P 500 rose 1.6 percent to 7,297.49 and the Nasdaq 2.3 percent to 24,129.50. The S&P 500 gained 5.6 percent for the week, its best week since April 2025, a week after it had closed more than 10 percent below its record.",
-   "why": "Context, zero points. Prices moving up or down do not score. A bounce is listed the same way as a fall.",
-   "gains": "Said by the Associated Press from the day's closing numbers. Who gains when a sharp fall is followed by a sharp rise, and what changed in between?",
-   "use": "Treat a big week up the way you treat a big week down: look for the cause, not the mood.",
-   "sources": [
-    {
-     "name": "Associated Press (WSVN)",
-     "date": "2026-11-27",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "Associated Press (WSVN)",
-     "quote": "The S&P 500 index rose 1.6%.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    },
-    {
-     "source": "Associated Press (WSVN)",
-     "quote": "The benchmark index notched a gain of 5.6% for the week, its strongest since April of 2025.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    },
-    {
-     "source": "Associated Press (WSVN)",
-     "quote": "It also marks a sharp turnaround from last week, when the S&P 500 index slumped and finished more than 10% below its all-time high set last month.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    },
-    {
-     "source": "Associated Press (WSVN)",
-     "quote": "All told, the S&P 500 rose 114.71 points to 7,297.49. The Dow gained 591.99 points, or 1.2%, to 50,774.94, and the Nasdaq rose 543.70 points, or 2.3%, to 24,129.50.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    },
-    {
-     "source": "Associated Press (WSVN)",
-     "quote": "U.S. markets were closed on Thursday for Thanksgiving.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
-    }
-   ],
-   "kind": "bounce",
-   "short": "S&P 500 had its best week since April 2025"
-  },
-  {
-   "id": "spacex-chip-debt-nov19",
-   "date": "2026-11-19",
-   "status": "scored",
-   "rule": "debt",
-   "size": "medium",
-   "text": "SpaceX sold 32 billion dollars of bonds through a trust that buys Nvidia chips and leases them to the company. The largest piece, about 25.2 billion dollars, was priced to yield 8.259 percent, when high-grade company debt averaged 5.95 percent.",
-   "why": "AI spending paid for with borrowed money: 32 billion dollars, so 10 to 100 billion is medium. The trust keeps the debt off SpaceX's own books, but its lease payments are what pay the lenders back.",
-   "gains": "Said by Bloomberg, as reported by Quartz and The Motley Fool. Who earns the 8 percent, who arranged the trust, and who carries the risk if the chips lose value before the leases end?",
-   "use": "Compare what a borrower pays with the average for safe company debt. A wide gap is lenders asking to be paid for risk.",
-   "sources": [
-    {
-     "name": "The Motley Fool",
-     "date": "2026-11-20",
-     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
-    },
-    {
-     "name": "Quartz",
-     "date": "2026-11-20",
-     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "The Motley Fool",
-     "quote": "SpaceX sold $32 billion of bonds through a trust that buys Nvidia chips and leases them to the company, with the largest piece priced at a yield above 8%.",
-     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
-    },
-    {
-     "source": "The Motley Fool",
-     "quote": "The largest piece, about $25.2 billion, was priced at a yield of 8.259%. The average yield on high-grade U.S. corporate debt was 5.95% that day",
-     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
-    },
-    {
-     "source": "The Motley Fool",
-     "quote": "Functionally, however, SpaceX is still the one borrowing, and its quarterly lease payments are what pay the bondholders back.",
-     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
-    },
-    {
-     "source": "Quartz",
-     "quote": "SpaceX sold $32 billion of debt tied to Nvidia $NVDA chips on Thursday, with most of it priced at yields above 8%, according to Bloomberg.",
-     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
-    }
-   ],
-   "rail": "SpaceX borrowed 32 billion dollars to pay for Nvidia chips",
-   "event": "spacex-chip-debt-2026-11"
-  },
-  {
    "id": "sp-nvda-creditwatch-nov25",
    "date": "2026-11-25",
    "status": "scored",
@@ -768,34 +1730,123 @@ window.BUBBLE = {
    "event": "nvidia-rating-sp-2026-11"
   },
   {
-   "id": "ant-first-week-nov27",
-   "date": "2026-11-27",
-   "status": "scored",
-   "rule": "demand",
-   "size": "medium",
-   "text": "Anthropic's shares, sold at 83 dollars, closed the first full week of trading at 91.88 dollars after rising 11 percent on Friday, about 10.7 percent above the asking price and below the 115 dollar high of the first day.",
-   "why": "New AI shares still above their asking price after a full week on the open market: about 10.7 percent above, so 5 to 15 percent is medium. The buyers are not named, the price is well off its first-day high, and a hot start can also mark a top.",
-   "gains": "Said by the exchange's closing prices, as reported by the Associated Press. Who gains from a listing that holds its price: the company, its banks, its early holders? Does one week show lasting demand?",
-   "use": "Keep the 83 dollar asking price in mind. If the shares fall below it later, that is worth noting as much as this.",
+   "id": "adi-nov24-fall",
+   "date": "2026-11-24",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Analog Devices fell 17.37 percent on Tuesday to close at 312.95 dollars, its worst day since May 1998, right after a quarter that beat on revenue and earnings. It gave a cautious outlook for its next quarter and plans for a sizeable rise in capital spending.",
+   "why": "Context, zero points. Half of its sales are industrial, so it is not read as an AI stock here, and the outlook was cautious, so it is not a clean fall on good news. Prices alone do not score.",
+   "gains": "Said by a markets writer on Yahoo Finance and by Simply Wall St, from the day's closing price and the company's results. Who gains from a big one-day fall in a chipmaker that beat its numbers?",
+   "use": "When a company beats and still falls, read its outlook and spending plan: that is usually what the price is reacting to.",
    "sources": [
     {
-     "name": "Associated Press (WSVN)",
+     "name": "24/7 Wall St. (Yahoo Finance)",
+     "date": "2026-11-25",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
+    },
+    {
+     "name": "Simply Wall St",
      "date": "2026-11-27",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin"
     }
    ],
    "quotes": [
     {
-     "source": "Associated Press (WSVN)",
-     "quote": "Anthropic, which is the first major frontier lab to go public, rose 11% to $91.88. It remains above its IPO price of $83 per share, though it has eased back from reaching a high of $115 on its first day of trading last week.",
-     "url": "https://wsvn.com/news/us-world/stocks-jumped-strongest-week-ever/"
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "The stock fell 17.37% Tuesday and closed at $312.95.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "That was its worst day since May 1998 in daily price history going back to 1980",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "The gap opened right after a quarter that beat on both revenue and earnings.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "24/7 Wall St. (Yahoo Finance)",
+     "quote": "industrial makes up 50% of ADI's sales",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stock-just-had-132243496.html"
+    },
+    {
+     "source": "Simply Wall St",
+     "quote": "then issued a cautious outlook for fiscal Q1",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
+     "about": "Analog Devices"
+    },
+    {
+     "source": "Simply Wall St",
+     "quote": "plans for a sizeable increase in capital expenditures",
+     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/analog-devices-adi-shares-fell-17-in-their-steepest-drop-sin",
+     "about": "Analog Devices"
     }
    ],
-   "rail": "Anthropic's shares held above their 83 dollar asking price after a full week",
-   "derived": [
-    "about 10.7 percent above the asking price: 91.88 divided by 83 is 1.107"
+   "kind": "drop",
+   "short": "Analog Devices fell 17.37 percent, worst day since 1998"
+  },
+  {
+   "id": "core-scientific-bridge-loan-nov23",
+   "date": "2026-11-23",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "Core Scientific entered into a 1.125 billion dollar senior secured delayed-draw bridge credit agreement with lenders led by Morgan Stanley Senior Funding on November 23, drawing 925 million dollars at closing with 200.0 million dollars remaining available. The filing says proceeds may be used for data center asset development, and the loans carry term SOFR plus 3.50 percent a year.",
+   "why": "AI data center spending paid for with borrowed money, confirmed in the company's own filing: 1.125 billion dollars in total commitments and 925 million dollars drawn, both under 10 billion, so it is small.",
+   "gains": "Said by Core Scientific in its filing with the Securities and Exchange Commission. Who gains from a senior secured bridge loan: the builder keeping its sites moving, or the banks arranging the debt?",
+   "use": "Compare the 3.50 percent margin above term SOFR with what larger cloud borrowers pay, and watch whether Core Scientific replaces this bridge loan with longer-term debt.",
+   "sources": [
+    {
+     "name": "SEC filing, Core Scientific",
+     "date": "2026-11-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+    }
    ],
-   "event": "anthropic-listing-week-2026-11"
+   "quotes": [
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "On November 23, 2026 (the \"Closing Date\"), Core Scientific, Inc. (the \"Company\") entered into a Delayed-Draw Bridge Credit Agreement",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Morgan Stanley Senior Funding, Inc., as administrative agent and collateral agent",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge credit agreement"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "The Credit Agreement provides for a senior secured loan facility (the \"Term Loan Facility\") in an aggregate principal amount of $1.125 billion",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "The Borrowers borrowed $925 million of the $1.125 billion initially available under the Credit Agreement on November 23, 2026, with the remaining $200.0 million available for draw subject to the satisfaction of specified conditions",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's borrowing entities"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Loans under the Term Loan Facility bear interest at a rate equal to term SOFR (subject to a 0% floor), plus an applicable margin of 3.50% per annum.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge loan"
+    },
+    {
+     "source": "SEC filing, Core Scientific",
+     "quote": "Proceeds of loans under the Term Loan Facility may be used (a) for general corporate purposes related to the development of data center assets",
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "about": "Core Scientific's bridge loan"
+    }
+   ],
+   "rail": "Core Scientific borrowed 925 million dollars under a 1.125 billion bridge loan",
+   "event": "core-scientific-bridge-loan-2026-11"
   },
   {
    "id": "nvda-huang-back",
@@ -881,6 +1932,163 @@ window.BUBBLE = {
    ],
    "kind": "bounce",
    "short": "Nvidia rose 31.48 percent as its chief was reinstated"
+  },
+  {
+   "id": "hpe-after-results-nov23",
+   "date": "2026-11-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "HPE reported fiscal fourth-quarter revenue of 14.5 billion dollars, up 50 percent from a year earlier, with server sales up 94.7 percent to 8.8 billion, and raised its fiscal 2027 revenue outlook. Its forecast for the current quarter, 14 billion to 14.6 billion dollars, sat just under the highest analyst estimate of 14.7 billion. Its shares were down 6.90 percent after hours.",
+   "why": "Context, zero points. An after-hours price is not a close, and the results were mixed: sales and the year's outlook rose, but the forecast for this quarter came in under the most hopeful estimate. That is not a clean fall on good news. Prices alone do not score.",
+   "gains": "Said by HPE in its own results, with the after-hours price from StockTitan and the estimates from Stocktwits. StockTitan notes the release does not explain the move. Who set the highest estimate, and who gains when a forecast is measured against it?",
+   "use": "Wait for the next full day's close before reading meaning into an after-hours move.",
+   "sources": [
+    {
+     "name": "StockTitan",
+     "date": "2026-11-23",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    },
+    {
+     "name": "Stocktwits",
+     "date": "2026-11-23",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "StockTitan",
+     "quote": "HPE was down 6.90% in after-hours trading at 7:59 p.m. ET on November 23, 2026, against its 4:00 p.m. ET close.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
+    },
+    {
+     "source": "StockTitan",
+     "quote": "That evening it reported fiscal fourth-quarter revenue of $14.5 billion, up 50% from a year earlier, and raised its revenue outlook for fiscal 2027.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
+     "about": "HPE"
+    },
+    {
+     "source": "StockTitan",
+     "quote": "The release does not explain the stock move.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
+     "about": "HPE's results release"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "For the current fiscal first quarter ending in January, HPE forecast revenue between $14 billion and $14.6 billion.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "the top-line range fell just shy of the most bullish analyst projections of $14.7 billion",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
+     "about": "HPE's forecast for the current quarter"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "server revenue soared 94.7% to $8.8 billion",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
+     "about": "HPE's Cloud & AI division in the quarter"
+    }
+   ],
+   "kind": "drop",
+   "short": "HPE fell 6.90 percent after hours on its results night"
+  },
+  {
+   "id": "tsmc-nov23-bounce",
+   "date": "2026-11-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "TSMC's US-listed shares rose 44.89 dollars, or 14.08 percent, on Monday, November 23, to close at 363.60 dollars after falling 9.48 percent to 318.71 dollars on Friday, November 20. It was the shares' largest one-day percentage gain since October 28, 2008, when they rose 21.07 percent, though the close stayed about 25 percent below the October 5 record of 485.80 dollars.",
+   "why": "Context, zero points. A bounce counts the same as a fall: zero points. Listed so big rallies sit on the price-moves board beside big falls.",
+   "gains": "Said by exchange closing prices, as reported in a markets recap. Who gains from framing a single-day rally as a turning point while the shares remain about 25 percent below their October 5 record?",
+   "use": "Keep a single big up-day in context by checking the close before it and the record high above it.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-11-24",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "On Monday, November 23, 2026, the U.S.-listed shares of Taiwan Semiconductor Manufacturing ... rose $44.89, or 14.08%, and closed at $363.60.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "The gain followed a 9.48% drop to $318.71 on Friday, November 20.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Monday was the ADR's biggest one-day percentage gain since October 28, 2008, when it rose 21.07%.",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "still closed about 25% below its record close of $485.80 on October 5, 2026",
+     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
+     "about": "TSMC's US-listed shares on November 23"
+    }
+   ],
+   "kind": "bounce",
+   "short": "TSMC US shares rose 14.08 percent, best day since 2008"
+  },
+  {
+   "id": "musk-cash-shortage-warning",
+   "date": "2026-11-21",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Elon Musk wrote on X that the cash shortage will be nuts next year, and that even a few months of industry delays between paying for computing power and earning money from it will mean hundreds of billions of extra dollars just for working capital. He asked where that money will come from.",
+   "why": "Context, zero points. A warning is a reading, not an event, and a forecast is not a fact yet. It leans closer because it asks who will lend to cover the gap. IBTimes UK notes he gave no public working for the figure.",
+   "gains": "Said by Elon Musk in his own post, as quoted by Business Today and IBTimes UK. Who gains from a warning that money will be short, and who would be doing the lending?",
+   "use": "Watch the money itself: new loans and bond sales for data center builders, and the rates they pay.",
+   "sources": [
+    {
+     "name": "Business Today",
+     "date": "2026-11-22",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
+    },
+    {
+     "name": "IBTimes UK",
+     "date": "2026-11-23",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Business Today",
+     "quote": "Musk wrote on X",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
+    },
+    {
+     "source": "Business Today",
+     "quote": "The cash shortage is also going to be nuts next year. Even cumulative industry delays of a few months between paying for compute and getting it reliable enough to generate revenue will mean hundreds of billions of incremental dollars just for working capital. Where will that come from?",
+     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22",
+     "about": "Elon Musk, in his post on X"
+    },
+    {
+     "source": "IBTimes UK",
+     "quote": "The warning on Saturday, 21 November 2026",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
+     "about": "Elon Musk's post"
+    },
+    {
+     "source": "IBTimes UK",
+     "quote": "He provided no public calculations for his estimate",
+     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
+     "about": "Elon Musk"
+    }
+   ],
+   "short": "Musk warned of a cash shortage for AI builders next year",
+   "signal": "papers",
+   "lean": "closer"
   },
   {
    "id": "nvda-nov20-fall",
@@ -1131,6 +2339,81 @@ window.BUBBLE = {
    "short": "S&P 500 off 10.7 percent since Oct 6; Nvidia off 48 percent"
   },
   {
+   "id": "ant-founders-ipo-sale-nov20",
+   "date": "2026-11-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Anthropic's first insider sale filings, posted after the close on Monday, November 23, show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at the 83.00 dollar offering price, or 280,405,374 dollars each and about 560.8 million dollars together.",
+   "why": "Context, zero points. Shares sold at the 83.00 dollar offering price as part of the IPO are not open-market sales under the insiders-sell rule, and Anthropic's pricing release already disclosed shares sold by existing holders.",
+   "gains": "Said by Anthropic's insider filings, as reported in a markets recap. Who receives the proceeds when founders sell shares in a listing, and how much of their stake did they keep?",
+   "use": "Distinguish IPO offering sales by existing holders from open-market sales after trading begins, and check what share of each seller's stake was sold.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-11-24",
+     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Anthropic (NASDAQ:ANT) posted its first insider sale filings after the close on Monday, November 23, 2026. They show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at $83.00 a share. That comes to $280,405,374 each, or about $560.8 million together.",
+     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
+    }
+   ],
+   "short": "Anthropic founders sold 560.8 million of stock at IPO price",
+   "signal": "insiders",
+   "lean": "none"
+  },
+  {
+   "id": "spacex-chip-debt-nov19",
+   "date": "2026-11-19",
+   "status": "scored",
+   "rule": "debt",
+   "size": "medium",
+   "text": "SpaceX sold 32 billion dollars of bonds through a trust that buys Nvidia chips and leases them to the company. The largest piece, about 25.2 billion dollars, was priced to yield 8.259 percent, when high-grade company debt averaged 5.95 percent.",
+   "why": "AI spending paid for with borrowed money: 32 billion dollars, so 10 to 100 billion is medium. The trust keeps the debt off SpaceX's own books, but its lease payments are what pay the lenders back.",
+   "gains": "Said by Bloomberg, as reported by Quartz and The Motley Fool. Who earns the 8 percent, who arranged the trust, and who carries the risk if the chips lose value before the leases end?",
+   "use": "Compare what a borrower pays with the average for safe company debt. A wide gap is lenders asking to be paid for risk.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-11-20",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "name": "Quartz",
+     "date": "2026-11-20",
+     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "SpaceX sold $32 billion of bonds through a trust that buys Nvidia chips and leases them to the company, with the largest piece priced at a yield above 8%.",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The largest piece, about $25.2 billion, was priced at a yield of 8.259%. The average yield on high-grade U.S. corporate debt was 5.95% that day",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "Functionally, however, SpaceX is still the one borrowing, and its quarterly lease payments are what pay the bondholders back.",
+     "url": "https://www.fool.com/investing/2026/11/20/spacex-just-raised-32-billion-for-ai-chips-lenders-want-elon-musk-to-keep-them-on-earth/"
+    },
+    {
+     "source": "Quartz",
+     "quote": "SpaceX sold $32 billion of debt tied to Nvidia $NVDA chips on Thursday, with most of it priced at yields above 8%, according to Bloomberg.",
+     "url": "https://qz.com/spacex-32-billion-ai-chip-debt-yields-112026"
+    }
+   ],
+   "rail": "SpaceX borrowed 32 billion dollars to pay for Nvidia chips",
+   "event": "spacex-chip-debt-2026-11"
+  },
+  {
    "id": "nand-price-fall-forecast",
    "date": "2026-11-19",
    "status": "context",
@@ -1155,6 +2438,54 @@ window.BUBBLE = {
     }
    ],
    "date_label": "Nov 19"
+  },
+  {
+   "id": "pltr-cto-plan-sale-nov19",
+   "date": "2026-11-19",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Palantir's chief technology officer, Shyam Sankar, converted 300,000 Class B shares to Class A on November 19 and sold them on the open market. His filing says the sales ran under a trading plan entered into on August 10, 2026, the same plan as his earlier sales.",
+   "why": "Context, zero points. A sale under a plan set in advance is routine. Only an open-market sale or purchase outside a plan would score, and it would always be small.",
+   "gains": "Said by his own filing with the Securities and Exchange Commission. A plan is set before the news is known. Did the pace of selling change after the plan was set?",
+   "use": "Check the footnote for a preset plan and its date before reading meaning into an insider sale.",
+   "sources": [
+    {
+     "name": "SEC filing, Palantir",
+     "date": "2026-11-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "Officer title: Chief Technology Officer and Executive Vice President.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "undertaken on November 19, 2026 pursuant to a preexisting Rule 10b5-1 trading plan",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar's sales"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "entered into on August 10, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "the Palantir trading plan"
+    },
+    {
+     "source": "SEC filing, Palantir",
+     "quote": "The Reporting Person converted 300,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
+     "about": "Shyam Sankar"
+    }
+   ],
+   "date_label": "Nov 19",
+   "short": "Palantir's tech chief sold again under his preset plan",
+   "signal": "insiders",
+   "lean": "none"
   },
   {
    "id": "nvda-after-results",
@@ -1929,6 +3260,54 @@ window.BUBBLE = {
    ]
   },
   {
+   "id": "spacex-74b-campuses-nov12",
+   "date": "2026-11-12",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "SpaceX said it plans to invest more than 74 billion dollars in two AI computing campuses: more than 24 billion at its Starbase site in South Texas and about 50 billion in Cochise County, Arizona.",
+   "why": "Context, zero points. This is a new plan, not a raise of a spending plan SpaceX had already given, and the spending-raised rule scores only a raise. It is listed so the size of the build-out is on the record.",
+   "gains": "Said by SpaceX in its own release, as reported by StockAnalysis. SpaceX presented the plan as good for the towns near the sites. Who gains from a large headline number, and over how many years will it be spent?",
+   "use": "Set the 74 billion next to what SpaceX already spends: 16.4 billion dollars on capital projects in its third quarter.",
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "date": "2026-11-13",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "StockAnalysis",
+     "quote": "said on Thursday that it plans to invest more than $74B in two AI supercomputing campuses in Texas and Arizona.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX, on November 12"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "The company expects to spend more than $24B at its Starbase site in South Texas.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "About $50B goes to Cochise County, a rural part of Arizona east of Tucson.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "SpaceX presented the plan as good for the towns around the sites.",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
+    },
+    {
+     "source": "StockAnalysis",
+     "quote": "It spent $16.4B on capital projects in the quarter",
+     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
+     "about": "SpaceX, in its third quarter"
+    }
+   ]
+  },
+  {
    "id": "openai-q3-revenue",
    "date": "2026-11-10",
    "status": "watching",
@@ -2147,6 +3526,73 @@ window.BUBBLE = {
     }
    ],
    "date_label": "Nov 10"
+  },
+  {
+   "id": "akamai-sp-junk-nov9",
+   "date": "2026-11-09",
+   "status": "scored",
+   "rule": "downgrade",
+   "size": "big",
+   "text": "S&P cut Akamai's credit rating to BB+ from BBB-, from the lowest investment grade into junk, and Moody's cut it one notch to Baa3, the lowest investment grade, both on the same day. Both pointed to higher borrowing in 2027. Akamai was selling 2.5 billion dollars of convertible bonds to pay for its cloud build-out, which includes an 11.6 billion dollar computing deal with Anthropic, after its bank lenders agreed to let it take on the extra debt.",
+   "why": "A rating firm cut an AI borrower's rating across the line between investment grade and junk, so it is big. Moody's cut on the same day for the same borrowing, so the two cuts are one event, sized on the larger move and scored once. The bond sale and the bank waivers that came with it are part of the same event and are not scored again.",
+   "gains": "Said by S&P and Moody's, as reported by IFR and Capmad. Who gains when a borrower keeps raising money as its rating falls: the banks that sell the bonds, the buyers paid 1 percent, or the AI lab the computing is for?",
+   "use": "Find the line between investment grade and junk on a rating chart. Watch whether other AI cloud borrowers that fund build-outs with convertible bonds get the same treatment.",
+   "sources": [
+    {
+     "name": "IFR",
+     "date": "2026-11-14",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
+    },
+    {
+     "name": "Capmad",
+     "date": "2026-11-10",
+     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "IFR",
+     "quote": "S&P moved it into junk territory at BB+ from BBB",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai"
+    },
+    {
+     "source": "IFR",
+     "quote": "cut it one notch to the lowest investment-grade rating of Baa3",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Moody's, on Akamai"
+    },
+    {
+     "source": "IFR",
+     "quote": "both downgraded Akamai on Monday due to elevated leverage in 2027",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Moody's and S&P"
+    },
+    {
+     "source": "Capmad",
+     "quote": "On 9 November 2026, Moody's Ratings and S&P Global Ratings simultaneously cut Akamai Technologies' credit ratings",
+     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
+    },
+    {
+     "source": "IFR",
+     "quote": "Akamai Technologies raised US$2.5bn on Monday from the two-part sale of convertible bonds to fund the continued buildout of its cloud infrastructure business, after gaining waivers from bank lenders to take on the extra debt and despite being downgraded by two ratings agencies.",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
+    },
+    {
+     "source": "IFR",
+     "quote": "including to support an US$11.6bn compute offtake agreement signed in September with Anthropic",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai's planned capex"
+    },
+    {
+     "source": "IFR",
+     "quote": "The two-year CB launched at US$1.1bn and priced at a 1% coupon",
+     "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
+     "about": "Akamai's convertible bonds"
+    }
+   ],
+   "rail": "S&P cut Akamai's rating into junk over debt for its AI cloud build-out",
+   "event": "akamai-ratings-2026-11"
   },
   {
    "id": "coreweave-yield-16",
@@ -2496,19 +3942,9 @@ window.BUBBLE = {
      "name": "Fortune",
      "date": "2026-10-30",
      "url": "https://fortune.com/2026/10/30/why-big-tech-earnings-are-a-crucial-report-card-for-the-ai-boom-and-its-future/"
-    },
-    {
-     "name": "Trustnet",
-     "date": "2026-10-30",
-     "url": "https://www.trustnet.com/news/13487548/tech-giants-earnings-round-up-markets-disappointed-as-ai-spend-starts-to-bite"
     }
    ],
    "quotes": [
-    {
-     "source": "Trustnet",
-     "quote": "as Amazon maintained its full-year capex guidance of $220bn.",
-     "url": "https://www.trustnet.com/news/13487548/tech-giants-earnings-round-up-markets-disappointed-as-ai-spend-starts-to-bite"
-    },
     {
      "source": "Fortune",
      "quote": "On Thursday, Amazon reiterated that it expects its 2026 capital expenditures to be about $220 billion.",
@@ -4554,287 +5990,6 @@ window.BUBBLE = {
    "date_label": "Jan 8",
    "kind": "bounce",
    "short": "Zhipu AI rose in its Hong Kong debut, week not checked"
-  },
-  {
-   "id": "hpe-after-results-nov23",
-   "date": "2026-11-23",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "HPE reported fiscal fourth-quarter revenue of 14.5 billion dollars, up 50 percent from a year earlier, with server sales up 94.7 percent to 8.8 billion, and raised its fiscal 2027 revenue outlook. Its forecast for the current quarter, 14 billion to 14.6 billion dollars, sat just under the highest analyst estimate of 14.7 billion. Its shares were down 6.90 percent after hours.",
-   "why": "Context, zero points. An after-hours price is not a close, and the results were mixed: sales and the year's outlook rose, but the forecast for this quarter came in under the most hopeful estimate. That is not a clean fall on good news. Prices alone do not score.",
-   "gains": "Said by HPE in its own results, with the after-hours price from StockTitan and the estimates from Stocktwits. StockTitan notes the release does not explain the move. Who set the highest estimate, and who gains when a forecast is measured against it?",
-   "use": "Wait for the next full day's close before reading meaning into an after-hours move.",
-   "sources": [
-    {
-     "name": "StockTitan",
-     "date": "2026-11-23",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
-    },
-    {
-     "name": "Stocktwits",
-     "date": "2026-11-23",
-     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "StockTitan",
-     "quote": "HPE was down 6.90% in after-hours trading at 7:59 p.m. ET on November 23, 2026, against its 4:00 p.m. ET close.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026"
-    },
-    {
-     "source": "StockTitan",
-     "quote": "That evening it reported fiscal fourth-quarter revenue of $14.5 billion, up 50% from a year earlier, and raised its revenue outlook for fiscal 2027.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
-     "about": "HPE"
-    },
-    {
-     "source": "StockTitan",
-     "quote": "The release does not explain the stock move.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-23-2026",
-     "about": "HPE's results release"
-    },
-    {
-     "source": "Stocktwits",
-     "quote": "For the current fiscal first quarter ending in January, HPE forecast revenue between $14 billion and $14.6 billion.",
-     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA"
-    },
-    {
-     "source": "Stocktwits",
-     "quote": "the top-line range fell just shy of the most bullish analyst projections of $14.7 billion",
-     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
-     "about": "HPE's forecast for the current quarter"
-    },
-    {
-     "source": "Stocktwits",
-     "quote": "server revenue soared 94.7% to $8.8 billion",
-     "url": "https://stocktwits.com/news-articles/markets/equity/hpe-stock-drops-8-after-hours-as-q1-outlook-marginally-falls-short-of-expectations/cNbrYexR9jA",
-     "about": "HPE's Cloud & AI division in the quarter"
-    }
-   ],
-   "kind": "drop",
-   "short": "HPE fell 6.90 percent after hours on its results night"
-  },
-  {
-   "id": "musk-cash-shortage-warning",
-   "date": "2026-11-21",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "Elon Musk wrote on X that the cash shortage will be nuts next year, and that even a few months of industry delays between paying for computing power and earning money from it will mean hundreds of billions of extra dollars just for working capital. He asked where that money will come from.",
-   "why": "Context, zero points. A warning is a reading, not an event, and a forecast is not a fact yet. It leans closer because it asks who will lend to cover the gap. IBTimes UK notes he gave no public working for the figure.",
-   "gains": "Said by Elon Musk in his own post, as quoted by Business Today and IBTimes UK. Who gains from a warning that money will be short, and who would be doing the lending?",
-   "use": "Watch the money itself: new loans and bond sales for data center builders, and the rates they pay.",
-   "sources": [
-    {
-     "name": "Business Today",
-     "date": "2026-11-22",
-     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
-    },
-    {
-     "name": "IBTimes UK",
-     "date": "2026-11-23",
-     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "Business Today",
-     "quote": "Musk wrote on X",
-     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22"
-    },
-    {
-     "source": "Business Today",
-     "quote": "The cash shortage is also going to be nuts next year. Even cumulative industry delays of a few months between paying for compute and getting it reliable enough to generate revenue will mean hundreds of billions of incremental dollars just for working capital. Where will that come from?",
-     "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/elon-musk-warns-ai-industry-faces-a-massive-cash-crunch-in-2027-over-compute-delays-why-568922-2026-11-22",
-     "about": "Elon Musk, in his post on X"
-    },
-    {
-     "source": "IBTimes UK",
-     "quote": "The warning on Saturday, 21 November 2026",
-     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
-     "about": "Elon Musk's post"
-    },
-    {
-     "source": "IBTimes UK",
-     "quote": "He provided no public calculations for his estimate",
-     "url": "https://www.ibtimes.co.uk/elon-musk-warns-data-centre-delays-could-leave-ai-firms-short-cash-says-it-going-nuts-1834077",
-     "about": "Elon Musk"
-    }
-   ],
-   "short": "Musk warned of a cash shortage for AI builders next year",
-   "signal": "papers",
-   "lean": "closer"
-  },
-  {
-   "id": "spacex-74b-campuses-nov12",
-   "date": "2026-11-12",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "SpaceX said it plans to invest more than 74 billion dollars in two AI computing campuses: more than 24 billion at its Starbase site in South Texas and about 50 billion in Cochise County, Arizona.",
-   "why": "Context, zero points. This is a new plan, not a raise of a spending plan SpaceX had already given, and the spending-raised rule scores only a raise. It is listed so the size of the build-out is on the record.",
-   "gains": "Said by SpaceX in its own release, as reported by StockAnalysis. SpaceX presented the plan as good for the towns near the sites. Who gains from a large headline number, and over how many years will it be spent?",
-   "use": "Set the 74 billion next to what SpaceX already spends: 16.4 billion dollars on capital projects in its third quarter.",
-   "sources": [
-    {
-     "name": "StockAnalysis",
-     "date": "2026-11-13",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "StockAnalysis",
-     "quote": "said on Thursday that it plans to invest more than $74B in two AI supercomputing campuses in Texas and Arizona.",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
-     "about": "SpaceX, on November 12"
-    },
-    {
-     "source": "StockAnalysis",
-     "quote": "The company expects to spend more than $24B at its Starbase site in South Texas.",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
-     "about": "SpaceX"
-    },
-    {
-     "source": "StockAnalysis",
-     "quote": "About $50B goes to Cochise County, a rural part of Arizona east of Tucson.",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
-    },
-    {
-     "source": "StockAnalysis",
-     "quote": "SpaceX presented the plan as good for the towns around the sites.",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/"
-    },
-    {
-     "source": "StockAnalysis",
-     "quote": "It spent $16.4B on capital projects in the quarter",
-     "url": "https://stockanalysis.com/news/spacex-74-billion-data-centers-texas-arizona/",
-     "about": "SpaceX, in its third quarter"
-    }
-   ]
-  },
-  {
-   "id": "pltr-cto-plan-sale-nov19",
-   "date": "2026-11-19",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "Palantir's chief technology officer, Shyam Sankar, converted 300,000 Class B shares to Class A on November 19 and sold them on the open market. His filing says the sales ran under a trading plan entered into on August 10, 2026, the same plan as his earlier sales.",
-   "why": "Context, zero points. A sale under a plan set in advance is routine. Only an open-market sale or purchase outside a plan would score, and it would always be small.",
-   "gains": "Said by his own filing with the Securities and Exchange Commission. A plan is set before the news is known. Did the pace of selling change after the plan was set?",
-   "use": "Check the footnote for a preset plan and its date before reading meaning into an insider sale.",
-   "sources": [
-    {
-     "name": "SEC filing, Palantir",
-     "date": "2026-11-19",
-     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "SEC filing, Palantir",
-     "quote": "Officer title: Chief Technology Officer and Executive Vice President.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
-     "about": "Shyam Sankar"
-    },
-    {
-     "source": "SEC filing, Palantir",
-     "quote": "undertaken on November 19, 2026 pursuant to a preexisting Rule 10b5-1 trading plan",
-     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
-     "about": "Shyam Sankar's sales"
-    },
-    {
-     "source": "SEC filing, Palantir",
-     "quote": "entered into on August 10, 2026.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
-     "about": "the Palantir trading plan"
-    },
-    {
-     "source": "SEC filing, Palantir",
-     "quote": "The Reporting Person converted 300,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000019/xslF345X06/wk-form4_1795482132.xml",
-     "about": "Shyam Sankar"
-    }
-   ],
-   "date_label": "Nov 19",
-   "short": "Palantir's tech chief sold again under his preset plan",
-   "signal": "insiders",
-   "lean": "none"
-  },
-  {
-   "id": "tsmc-nov23-bounce",
-   "date": "2026-11-23",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "TSMC's US-listed shares rose 44.89 dollars, or 14.08 percent, on Monday, November 23, to close at 363.60 dollars after falling 9.48 percent to 318.71 dollars on Friday, November 20. It was the shares' largest one-day percentage gain since October 28, 2008, when they rose 21.07 percent, though the close stayed about 25 percent below the October 5 record of 485.80 dollars.",
-   "why": "Context, zero points. A bounce counts the same as a fall: zero points. Listed so big rallies sit on the price-moves board beside big falls.",
-   "gains": "Said by exchange closing prices, as reported in a markets recap. Who gains from framing a single-day rally as a turning point while the shares remain about 25 percent below their October 5 record?",
-   "use": "Keep a single big up-day in context by checking the close before it and the record high above it.",
-   "sources": [
-    {
-     "name": "24/7 Wall St.",
-     "date": "2026-11-24",
-     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "24/7 Wall St.",
-     "quote": "On Monday, November 23, 2026, the U.S.-listed shares of Taiwan Semiconductor Manufacturing ... rose $44.89, or 14.08%, and closed at $363.60.",
-     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/"
-    },
-    {
-     "source": "24/7 Wall St.",
-     "quote": "The gain followed a 9.48% drop to $318.71 on Friday, November 20.",
-     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
-     "about": "TSMC's US-listed shares"
-    },
-    {
-     "source": "24/7 Wall St.",
-     "quote": "Monday was the ADR's biggest one-day percentage gain since October 28, 2008, when it rose 21.07%.",
-     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
-     "about": "TSMC's US-listed shares"
-    },
-    {
-     "source": "24/7 Wall St.",
-     "quote": "still closed about 25% below its record close of $485.80 on October 5, 2026",
-     "url": "https://247wallst.com/investing/2026/11/24/tsmc-stock-just-had-its-best-day-since-2008/",
-     "about": "TSMC's US-listed shares on November 23"
-    }
-   ],
-   "kind": "bounce",
-   "short": "TSMC US shares rose 14.08 percent, best day since 2008"
-  },
-  {
-   "id": "ant-founders-ipo-sale-nov20",
-   "date": "2026-11-20",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "Anthropic's first insider sale filings, posted after the close on Monday, November 23, show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at the 83.00 dollar offering price, or 280,405,374 dollars each and about 560.8 million dollars together.",
-   "why": "Context, zero points. Shares sold at the 83.00 dollar offering price as part of the IPO are not open-market sales under the insiders-sell rule, and Anthropic's pricing release already disclosed shares sold by existing holders.",
-   "gains": "Said by Anthropic's insider filings, as reported in a markets recap. Who receives the proceeds when founders sell shares in a listing, and how much of their stake did they keep?",
-   "use": "Distinguish IPO offering sales by existing holders from open-market sales after trading begins, and check what share of each seller's stake was sold.",
-   "sources": [
-    {
-     "name": "24/7 Wall St.",
-     "date": "2026-11-24",
-     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "24/7 Wall St.",
-     "quote": "Anthropic (NASDAQ:ANT) posted its first insider sale filings after the close on Monday, November 23, 2026. They show chief executive Dario Amodei and president and board chair Daniela Amodei each selling 3,378,378 Class A shares on November 20 at $83.00 a share. That comes to $280,405,374 each, or about $560.8 million together.",
-     "url": "https://247wallst.com/investing/2026/11/24/dario-and-daniela-amodei-each-sold-280-million-of-anthropic-stock-in-the-ipo/"
-    }
-   ],
-   "short": "Anthropic founders sold 560.8 million of stock at IPO price",
-   "signal": "insiders",
-   "lean": "none"
   }
  ],
  "playbook": {
