@@ -275,9 +275,237 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-12-15",
- "swept": "2026-12-15",
+ "checked": "2026-12-17",
+ "swept": "2026-12-17",
  "items": [
+  {
+   "id": "micron-fy27-q1-sales-dec17",
+   "date": "2026-12-17",
+   "status": "scored",
+   "rule": "orders",
+   "size": "medium",
+   "text": "Micron Technology reported fiscal first-quarter revenue of 63.61 billion dollars for the quarter ended December 3, 2026, up from 13.64 billion dollars a year earlier as its cloud and data-center businesses expanded.",
+   "why": "A chip maker reporting sales growth in its own results for a completed quarter. The 49.97 billion dollar year-over-year rise is between 10 and 100 billion dollars, so it is medium (see the arithmetic).",
+   "gains": "Said by Micron Technology, as relayed by Unite.AI. Who gains when a chip maker's sales rise this fast in one year, and can its buyers keep paying at this pace?",
+   "use": "Read chip sales growth alongside the buyers' own borrowing to see whether the chips are paid for from customer sales or from debt.",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "date": "2026-12-17",
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Unite.AI",
+     "quote": "Micron's fiscal first-quarter revenue reached $63.61 billion, up from $13.64 billion a year earlier, as its cloud and data-center businesses expanded sharply.",
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "GAAP net income was $47.21 billion, or $41.19 per diluted share, for the quarter ended December 3, 2026; revenue and earnings per share surpassed the high ends of Micron's previous guidance ranges.",
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    }
+   ],
+   "rail": "Micron reported fiscal first-quarter sales of 63.61 billion dollars, up from 13.64 billion a year earlier",
+   "derived": [
+    "49.97 billion dollars: 63.61 billion minus 13.64 billion is 49.97 billion dollars, between 10 and 100 billion, so medium."
+   ],
+   "event": "micron-sales-2026-12"
+  },
+  {
+   "id": "nvda-dec17-bounce",
+   "date": "2026-12-17",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Nvidia shares closed up 11.90 percent at 137.95 dollars, while the Nasdaq Composite finished up 4.14 percent at 24,420.",
+   "why": "Context, zero points. Prices moving up or down do not score. A bounce is listed the same way as a fall.",
+   "gains": "Said by The Motley Fool in its end-of-day market recap. Who gains from a sharp single-day rebound in chip shares, and how durable is a one-day swing?",
+   "use": "Log big up days right beside big down days so a single session's swing is not mistaken for a lasting trend.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-12-17",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "Nvidia ... stock closed at $137.95, up 11.90%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The Nasdaq Composite ... finished at 24,420, up 4.14%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+    }
+   ],
+   "date_label": "Dec 17",
+   "kind": "bounce",
+   "short": "Nvidia rose 11.90% and the Nasdaq finished up 4.14%"
+  },
+  {
+   "id": "character-ai-sale-dec17",
+   "date": "2026-12-17",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Minnesota Attorney General Keith Ellison announced that a bipartisan coalition of 48 attorneys general reached an agreement with Smirks & Pangs, the buyer of Character.AI's platform and assets in its bankruptcy sale, setting privacy and safety rules for roughly 21 million U.S. user accounts including 2.1 million minors.",
+   "why": "Context, zero points. The release covers privacy and safety terms attached to the bankruptcy sale of an AI chatbot platform. No rule on the meter scores the terms of a sale, so it is listed at zero.",
+   "gains": "Said by Minnesota Attorney General Keith Ellison in a press release. Who gains when state officials set privacy rules on the bankruptcy sale of an AI chatbot platform, and what happens to users' private conversations when an AI company is sold?",
+   "use": "Keep the bankruptcy sale of a consumer AI chatbot platform separate from debt trouble at data center builders: they are different stories.",
+   "sources": [
+    {
+     "name": "Minnesota Attorney General's Office",
+     "date": "2026-12-17",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Minnesota Attorney General's Office",
+     "quote": "Minnesota Attorney General Keith Ellison announced today that he and a bipartisan coalition of 48 attorneys general have secured significant consumer privacy and artificial-intelligence safety protections as part of the bankruptcy sale of AI chatbot platform Character.AI.",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp"
+    },
+    {
+     "source": "Minnesota Attorney General's Office",
+     "quote": "The agreement with Smirks & Pangs, the company acquiring Character.AI's platform and assets, resolves the coalition's objection to the potential sale of sensitive personal information and private conversations associated with approximately 21 million U.S. user accounts, including 2.1 million accounts registered to minors.",
+     "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp"
+    }
+   ]
+  },
+  {
+   "id": "terawulf-notes-priced-dec16",
+   "date": "2026-12-16",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "TeraWulf subsidiary Raylan Finance LLC priced 5.25 billion dollars of 10.250 percent senior secured notes due in 2031 at an issue price of 97.500 percent to help finance its Justified Data Campus in Kentucky leased to Anthropic, with Anthropic contractually bearing part of the annual interest cost. The private offering is expected to close on December 28, 2026.",
+   "why": "AI data center construction paid for with borrowed money, confirmed as priced debt in TeraWulf's December 16, 2026 announcement (updating the earlier offering notice, which stayed at zero). 5.25 billion dollars is under 10 billion, so it is small.",
+   "gains": "Said by TeraWulf, reported by Securities.io. Who gains when a tenant contractually shares part of the annual interest cost on a landlord's data center bond, and what does the interest rate say about what lenders demanded?",
+   "use": "Compare the 10.250 percent coupon and 97.500 percent issue price with earlier data center bonds to see how borrowing costs for AI sites are moving.",
+   "sources": [
+    {
+     "name": "Securities.io",
+     "date": "2026-12-16",
+     "url": "https://www.securities.io/terawulfs-raylan-finance-prices-5-25b-senior-secured-notes/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Securities.io",
+     "quote": "TeraWulf subsidiary Raylan Finance LLC has priced $5.25 billion of senior secured notes to help finance a Kentucky data center campus leased to Anthropic, with Anthropic contractually bearing part of the annual interest cost.",
+     "url": "https://www.securities.io/terawulfs-raylan-finance-prices-5-25b-senior-secured-notes/"
+    },
+    {
+     "source": "Securities.io",
+     "quote": "The December 16, 2026 announcement sets the financing terms for the Justified Data Campus; TeraWulf expects the private offering to close on December 28, 2026, subject to market and other conditions.",
+     "url": "https://www.securities.io/terawulfs-raylan-finance-prices-5-25b-senior-secured-notes/"
+    },
+    {
+     "source": "Securities.io",
+     "quote": "The 10.250% notes are due in 2031 and were priced at an issue price of 97.500%.",
+     "url": "https://www.securities.io/terawulfs-raylan-finance-prices-5-25b-senior-secured-notes/"
+    }
+   ],
+   "rail": "TeraWulf subsidiary priced 5.25 billion dollars of 10.250% notes due 2031 for an Anthropic AI campus",
+   "event": "terawulf-notes-2026-12"
+  },
+  {
+   "id": "anthropic-17b-chip-talks-dec16",
+   "date": "2026-12-16",
+   "status": "watching",
+   "rule": "circular",
+   "size": "medium",
+   "text": "Startup Fortune, citing a December 16 Bloomberg report, reported that Goldman Sachs, Apollo Global Management and Blackstone are in talks on a financing of about 17 billion dollars for Anthropic to buy Nvidia chips.",
+   "why": "Watching, zero points. The report cites Bloomberg on talks rather than a confirmed or closed financing agreement in Anthropic's or Nvidia's own name. If confirmed at 17 billion dollars, it would sit in the 10 to 100 billion dollar medium tier.",
+   "gains": "Said by Bloomberg, summarized by Startup Fortune. Who gains when talks over about 17 billion dollars of financing for chips surface in the press before any terms are signed?",
+   "use": "Wait for a signed filing or announcement from Anthropic or the lenders before counting reported financing talks as committed debt.",
+   "sources": [
+    {
+     "name": "Startup Fortune (citing Bloomberg)",
+     "date": "2026-12-16",
+     "url": "https://startupfortune.com/anthropic-is-in-talks-to-borrow-17-billion-from-goldman-apollo-and-blackstone-for-nvidia-chips/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Startup Fortune (citing Bloomberg)",
+     "quote": "Goldman Sachs, Apollo Global Management and Blackstone are in talks on a financing of about $17 billion for Anthropic to buy Nvidia chips, according to a December 16 Bloomberg report.",
+     "url": "https://startupfortune.com/anthropic-is-in-talks-to-borrow-17-billion-from-goldman-apollo-and-blackstone-for-nvidia-chips/"
+    }
+   ]
+  },
+  {
+   "id": "nvda-china-chips-halt-dec16",
+   "date": "2026-12-16",
+   "status": "watching",
+   "rule": "chips",
+   "size": "small",
+   "text": "Silicon Republic, citing Reuters, reported that Nvidia is halting shipments to China of AI chips permitted under U.S. export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D models.",
+   "why": "Watching, zero points. The suspension was reported by Reuters without a public confirmation or dollar figure from Nvidia itself, so it waits at zero under the chip-orders rule.",
+   "gains": "Said by Reuters, summarized by Silicon Republic. Who gains when a halt in China chip shipments is reported before the company speaks to it in its own name, and how much revenue is actually affected?",
+   "use": "Wait for Nvidia's own filings or earnings disclosures to confirm whether export-compliant China chip sales were halted and what dollar impact followed.",
+   "sources": [
+    {
+     "name": "Silicon Republic (citing Reuters)",
+     "date": "2026-12-16",
+     "url": "https://www.siliconrepublic.com/business/nvidia-reportedly-halts-more-ai-chip-sales-to-china"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Silicon Republic (citing Reuters)",
+     "quote": "Nvidia is reportedly halting AI chip shipments to China that it is permitted to sell under the US' strict export controls to the country.",
+     "url": "https://www.siliconrepublic.com/business/nvidia-reportedly-halts-more-ai-chip-sales-to-china"
+    },
+    {
+     "source": "Silicon Republic (citing Reuters)",
+     "quote": "The latest suspended models include the L20, RTX Pro 5000 and RTX Pro 6000D products, according to Reuters, which was first to report the news yesterday (15 December).",
+     "url": "https://www.siliconrepublic.com/business/nvidia-reportedly-halts-more-ai-chip-sales-to-china"
+    }
+   ],
+   "date_label": "Reported Dec 16"
+  },
+  {
+   "id": "toronto-hyperscale-pause-dec16",
+   "date": "2026-12-16",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Toronto City Council voted to pause new large-scale data centers for one year, adopting an interim control bylaw barring land or building use for data processing where floor area exceeds 5,000 square meters in listed employment and industrial zones while planners rewrite rules. The motion cited power and water servicing demand, round-the-clock cooling noise and backup-generator air quality.",
+   "why": "Context, zero points. A municipal land-use pause stops local building permits rather than reflecting an AI lab or cloud company cutting its own spending plan, the same way local permit halts in Europe wait at zero.",
+   "gains": "Said by MLQ.ai, summarizing Toronto City Council's bylaw vote. Who gains when a major city pauses large data center permits for a year, and do planned AI builds simply move to neighboring jurisdictions?",
+   "use": "Separate local permitting pauses from voluntary spending cuts by AI companies, while watching whether grid and municipal limits slow build schedules.",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "date": "2026-12-16",
+     "url": "https://mlq.ai/news/toronto-pauses-new-hyperscale-ai-data-centers-for-a-year/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "MLQ.ai",
+     "quote": "Toronto City Council has voted to pause new large-scale ... data centers for one year, adopting an interim control bylaw at its Dec. 9 and 10 meeting that stops the city from issuing building permits for the facilities while planners rewrite the rules for them",
+     "url": "https://mlq.ai/news/toronto-pauses-new-hyperscale-ai-data-centers-for-a-year/"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "The bylaw bars using land or buildings for data processing where the floor area exceeds 5,000 square meters (about 53,800 sq ft) in listed employment and industrial zones, and expires one year after enactment.",
+     "url": "https://mlq.ai/news/toronto-pauses-new-hyperscale-ai-data-centers-for-a-year/"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "The motion lists power and water servicing demand, round-the-clock cooling noise and backup-generator air quality as the land-use concerns behind the pause.",
+     "url": "https://mlq.ai/news/toronto-pauses-new-hyperscale-ai-data-centers-for-a-year/",
+     "about": "Toronto City Council data center pause"
+    }
+   ],
+   "date_label": "Reported Dec 16"
+  },
   {
    "id": "oracle-supplier-loan-dec15",
    "date": "2026-12-15",
