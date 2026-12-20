@@ -275,9 +275,149 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-12-17",
- "swept": "2026-12-17",
+ "checked": "2026-12-19",
+ "swept": "2026-12-19",
  "items": [
+  {
+   "id": "micron-dec18-fall-on-beat",
+   "date": "2026-12-18",
+   "status": "scored",
+   "rule": "goodnews",
+   "size": "medium",
+   "text": "Micron Technology shares closed at 806.37 dollars on Friday, December 18, down 6.22 percent from Thursday's close, after Micron reported record fiscal first-quarter revenue of 63.61 billion dollars, up from 13.64 billion dollars a year earlier.",
+   "why": "An AI chip stock closing down right after reporting record sales fits the falls-on-good-news rule. A 6.22 percent fall is between 5 and 15 percent, so it is medium.",
+   "gains": "Said by The Motley Fool from the December 18 close, with sales from Micron's report as relayed by Unite.AI. When sales are several times larger than a year earlier and the shares still fall, who is selling and what are they watching next?",
+   "use": "Read a post-earnings fall alongside Micron's reported sales growth to see whether investors are questioning how long current memory margins can last.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-12-18",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    },
+    {
+     "name": "Unite.AI",
+     "date": "2026-12-17",
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "Micron Technology (NASDAQ: MU) shares closed Friday at $806.37, down 6.22% from Thursday's close despite recovering from an intraday decline of more than 11%.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "The company delivered record fiscal first-quarter revenue of $63.6 billion, comfortably beating expectations",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/",
+     "about": "Micron Technology"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "Micron's fiscal first-quarter revenue reached $63.61 billion, up from $13.64 billion a year earlier, as its cloud and data-center businesses expanded sharply.",
+     "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+    }
+   ],
+   "rail": "Micron shares fell 6.22 percent to 806.37 dollars after record quarterly results",
+   "derived": [
+    "December 18: the Friday of the close in The Motley Fool recap dated Dec 18, 2026"
+   ],
+   "event": "micron-goodnews-2026-12"
+  },
+  {
+   "id": "dec18-ai-market-bounce",
+   "date": "2026-12-18",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On December 18, Anthropic shares finished at 155.07 dollars after a 12.78 percent one-day jump, pushing its market value past 2 trillion dollars ahead of its December 21 entry into the Nasdaq-100.",
+   "why": "Context, zero points. Share prices moving up or down do not score. Bounces are listed beside falls so the feed tracks both directions.",
+   "gains": "Said by 24/7 Wall St. from December 18 closing prices. Who gains from a sharp rally ahead of a major index entry, and how much of the move reflects mechanical fund buying?",
+   "use": "Compare Anthropic's rally with Micron's same-day post-earnings fall to avoid reading one stock as the whole AI market.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-12-19",
+     "url": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX",
+     "url": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "On Dec. 18, the two newly public giants closed at almost the same price. Anthropic finished at $155.07 after a 12.78% one-day jump, and SpaceX closed at $154.00.",
+     "url": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "Anthropic enters the Nasdaq-100 before trading opens on Dec. 21",
+     "url": "https://247wallst.com/investing/2026/12/19/anthropic-just-surpassed-2-trillion-in-market-value-and-is-19-billion-away-from-dethroning-elon-musks-spacex-heres-which-stock-has-the-edge/"
+    }
+   ],
+   "date_label": "Dec 18",
+   "derived": [
+    "December 18: Dec. 18 in the 24/7 Wall St. quote",
+    "December 21: Dec. 21 in the 24/7 Wall St. quote"
+   ],
+   "kind": "bounce",
+   "short": "Anthropic rose 12.78% to $155.07, topping $2 trillion"
+  },
+  {
+   "id": "sharon-ai-brookfield-debt-dec18",
+   "date": "2026-12-18",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Sharon AI announced on December 18, 2026 that its Australian subsidiary entered an agreement on December 17, 2026 with funds owned or controlled by Brookfield Infrastructure Group for up to 400 million dollars in senior secured, GPU-backed debt to finance AI infrastructure, including an 8,000-GPU Nvidia B300 cluster at a Sydney data center. A Form 8-K identifies Facility A as up to 150 million dollars available for 45 days and Facility B as up to 250 million dollars available for 12 months, in each case subject to conditions precedent, with unused commitments canceled when availability periods end.",
+   "why": "Context, zero points. The filing sets conditional credit ceilings (up to 150 million and 250 million dollars) subject to conditions precedent rather than a confirmed drawn borrowing amount, so under the size rules it does not score yet. It is read on the loan-papers row, leaning closer.",
+   "gains": "Said by Sharon AI in its December 18 announcement and Form 8-K, as reported by Unite.AI. Who gains when a private lender structures GPU-backed credit in conditional tranches, and who bears the loss if chip resale values fall?",
+   "use": "Check subsequent filings to see how much of the 400 million dollar GPU-backed facility Sharon AI actually draws and on what interest terms.",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "date": "2026-12-18",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Unite.AI",
+     "quote": "Sharon AI has secured up to US$400 million in senior secured, GPU-backed debt from Brookfield to finance AI infrastructure, and says the infrastructure for its 8,000-GPU NVIDIA B300 cluster has been deployed at a Sydney data center.",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "SAI AU No. 2 Pty Ltd, an indirect wholly owned Australian subsidiary, entered the agreement on December 17, 2026 with funds owned or controlled by Brookfield Infrastructure Group.",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+     "about": "Sharon AI's Brookfield debt facility"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "A Form 8-K filed with the U.S. Securities and Exchange Commission identifies Facility A as up to US$150 million and Facility B as up to US$250 million.",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+     "about": "Sharon AI's Brookfield debt facility"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "Facility A can be drawn for 45 days from the agreement date and Facility B for 12 months, in each case subject to conditions precedent. Unused commitments are canceled when their availability periods end.",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+     "about": "Sharon AI's Brookfield debt facility"
+    },
+    {
+     "source": "Unite.AI",
+     "quote": "Brookfield is the sole lender for the company's second GPU-backed financing, announced on December 18, 2026.",
+     "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+     "about": "Sharon AI's Brookfield debt facility"
+    }
+   ],
+   "short": "Sharon AI signed up to $400M GPU-backed debt line with Brookfield",
+   "signal": "papers",
+   "lean": "closer"
+  },
   {
    "id": "micron-fy27-q1-sales-dec17",
    "date": "2026-12-17",
@@ -374,6 +514,35 @@ window.BUBBLE = {
      "quote": "The agreement with Smirks & Pangs, the company acquiring Character.AI's platform and assets, resolves the coalition's objection to the potential sale of sensitive personal information and private conversations associated with approximately 21 million U.S. user accounts, including 2.1 million accounts registered to minors.",
      "url": "https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp"
     }
+   ]
+  },
+  {
+   "id": "broadcom-fy26-concentration-dec16",
+   "date": "2026-12-16",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "In its fiscal 2026 Form 10-K filed with the Securities and Exchange Commission, Broadcom disclosed that aggregate sales through all channels to its top five end customers accounted for approximately 50 percent of revenue in fiscal 2026, up from 40 percent in fiscal 2025. Direct sales to one semiconductor solutions distributor accounted for 49 percent of revenue in fiscal 2026, up from 32 percent in fiscal 2025.",
+   "why": "Context, zero points. Customer concentration disclosed in an annual filing does not fit a scoring rule, and Broadcom's fourth-quarter AI chip sales growth is already scored separately.",
+   "gains": "Said by Broadcom in its fiscal 2026 Form 10-K filed with the Securities and Exchange Commission. Who carries more leverage when five end customers generate about 50 percent of a chip supplier's revenue?",
+   "use": "Keep customer concentration in view alongside chip revenue growth: if one or two large AI buyers slow orders, the effect on a concentrated supplier is magnified.",
+   "sources": [
+    {
+     "name": "SEC filing, Broadcom",
+     "date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "Direct sales to one semiconductor solutions customer, which is a distributor, accounted for 49% and 32% of our revenue for fiscal years 2026 and 2025, respectively. We believe aggregate sales through all channels to our top five end customers, the entity composition of which varied between periods, accounted for approximately 50% and 40% of our revenue for fiscal years 2026 and 2025, respectively.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "about": "Broadcom Inc., Form 10-K for fiscal year 2026"
+    }
+   ],
+   "derived": [
+    "Form 10-K: Broadcom's annual report for fiscal 2026 filed December 16, 2026"
    ]
   },
   {
@@ -551,6 +720,76 @@ window.BUBBLE = {
    "short": "Oracle got a supplier credit line of up to 15.7 billion",
    "signal": "vendor",
    "lean": "closer"
+  },
+  {
+   "id": "nvda-teter-plan-sale-dec14",
+   "date": "2026-12-14",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Nvidia executive vice president, general counsel and secretary Timothy S. Teter sold 30,463 shares through his family trust on December 14, 2026 across three tranches of 4,629, 16,700 and 9,134 shares at weighted average prices of 127.2796, 128.5293 and 129.1612 dollars. His Form 4 filing states the sales were made under a Rule 10b5-1 trading plan adopted on May 22, 2026.",
+   "why": "Context, zero points. An insider sale executed under a trading plan adopted months in advance is routine and does not score.",
+   "gains": "Said by Timothy S. Teter's Form 4 filing with the Securities and Exchange Commission. Because a trading plan is set months ahead of current news, did this sale reflect a new view or an automated schedule?",
+   "use": "Check the Rule 10b5-1 adoption date in Form 4 footnotes before treating an executive stock sale as a fresh market signal.",
+   "sources": [
+    {
+     "name": "SEC filing, Nvidia",
+     "date": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "Teter Timothy S.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Nvidia reporting officer"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "EVP, General Counsel and Sec",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Timothy S. Teter, Nvidia"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 22, 2026.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Timothy S. Teter's December 14 sales of Nvidia shares"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "2026-12-14 ... 4629 ... 127.2796",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "First December 14 sale tranche by Timothy S. Teter's family trust"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "2026-12-14 ... 16700 ... 128.5293",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Second December 14 sale tranche by Timothy S. Teter's family trust"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "2026-12-14 ... 9134 ... 129.1612",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Third December 14 sale tranche by Timothy S. Teter's family trust"
+    },
+    {
+     "source": "SEC filing, Nvidia",
+     "quote": "Reflects 30,463 shares transferred without consideration from the Reporting Person to The Horne Teter Family Living Trust",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+     "about": "Timothy S. Teter's December 14 Nvidia Form 4 filing"
+    }
+   ],
+   "date_label": "Dec 14",
+   "derived": [
+    "30,463 shares: 4,629 plus 16,700 plus 9,134 shares sold across three December 14 tranches",
+    "Form 4: SEC insider transaction filing for Timothy S. Teter"
+   ],
+   "short": "Nvidia general counsel sold 30,463 shares under preset 10b5-1 plan",
+   "signal": "insiders",
+   "lean": "none"
   },
   {
    "id": "oracle-q2-fy27-results-dec14",
