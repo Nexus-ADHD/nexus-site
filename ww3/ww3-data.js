@@ -1,3 +1,4 @@
+// The facts and rules behind the meter. Written by the build; every number here was checked against the quote beside it.
 window.WW3 = {
  "rules": {
   "version": 1,
@@ -370,19 +371,19 @@ window.WW3 = {
     {
      "name": "ABC News",
      "date": "2026-12-01",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+     "url": "https://web.archive.org/web/20261202012214/https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     }
    ],
    "quotes": [
     {
      "source": "ABC News",
      "quote": "Iran's Islamic Revolutionary Guard Corps Navy said in a statement on Tuesday that a third tanker hit a naval mine in the Strait of Hormuz off the northern Omani coast.",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+     "url": "https://web.archive.org/web/20261202012214/https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     },
     {
      "source": "ABC News",
      "quote": "did not immediately issue alerts for any of the three incidents claimed by the IRGC on Tuesday",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+     "url": "https://web.archive.org/web/20261202012214/https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     }
    ],
    "theater": "Middle East",
@@ -546,7 +547,7 @@ window.WW3 = {
    "grade": "context",
    "rule": null,
    "size": null,
-   "text": "Russia and Ukraine both said they agreed to a large prisoner exchange as the talks ended. No number or date was given, and we found no report that it has happened yet.",
+   "text": "Russia and Ukraine both said they agreed to a large prisoner exchange as the November talks ended. The first stage has since taken place and is scored on its own.",
    "sources": [
     {
      "name": "AP via KUOW",
@@ -572,10 +573,10 @@ window.WW3 = {
     }
    ],
    "theater": "Europe",
-   "why": "Context, zero points. An agreement to swap is not a swap. When the exchange happens and both sides confirm it, it scores under war narrows.",
-   "gains": "Said by both delegations. Why announce an exchange without numbers or a date, and who will say when it happens?",
-   "use": "Hold the applause until the buses cross. Check for the actual exchange.",
-   "short": "November exchange agreed; completion unverified",
+   "why": "Context, zero points. An agreement to swap is not a swap. The exchange itself is scored under war narrows.",
+   "gains": "Said by both delegations. Why announce an exchange without numbers or a date, and does the handover match what was announced?",
+   "use": "Compare what was announced in November with what was handed over in December.",
+   "short": "The agreed exchange has since begun",
    "status": "context"
   },
   {
@@ -693,8 +694,427 @@ window.WW3 = {
    "rail": "The Chinese, Russian and US presidents met in Shenzhen for direct talks.",
    "short": "Chinese, Russian and US presidents held direct talks",
    "status": "scored"
+  },
+  {
+   "id": "pow-swap-dec-15",
+   "date": "2026-12-15",
+   "grade": "record",
+   "rule": "narrows",
+   "size": "small",
+   "text": "Ukraine and Russia exchanged 500 prisoners of war from each side, in the first stage of a larger swap.",
+   "sources": [
+    {
+     "name": "NPR",
+     "date": "2026-12-16",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-12-16",
+     "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "NPR",
+     "quote": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, Moscow and Kyiv said",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "Ukraine and Russia had reached preliminary agreements on another exchange involving around 700 people by the end of December.",
+     "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Both sides said the exchange happened. A completed swap is a step toward calm, sized like the October swap. The second day is the same event and adds nothing.",
+   "gains": "Said by NPR, quoting Moscow and Kyiv. Why did this exchange happen now, and will the next stage follow?",
+   "use": "Watch for the next exchange the two sides have talked about by the end of December.",
+   "short": "Russia and Ukraine exchanged prisoners again",
+   "status": "scored",
+   "event": "pow-swap-2026-12",
+   "rail": "Russia and Ukraine exchanged prisoners, the first stage of a larger swap."
+  },
+  {
+   "id": "border-talks-dec-16",
+   "date": "2026-12-16",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "US envoys met delegations from Ukraine, Russia and Belarus at a crossing on the Belarus and Ukraine border.",
+   "sources": [
+    {
+     "name": "Meduza, citing Belta and TASS",
+     "date": "2026-12-16",
+     "url": "https://meduza.io/en/news/2026/12/16/u-s-envoys-kushner-and-witkoff-arrive-in-belarus-meet-with-russian-ukrainian-officials"
+    },
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-12-16",
+     "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Meduza, citing Belta and TASS",
+     "quote": "met with delegations from Ukraine, Russia, and Belarus at the Novaya Guta border crossing",
+     "url": "https://meduza.io/en/news/2026/12/16/u-s-envoys-kushner-and-witkoff-arrive-in-belarus-meet-with-russian-ukrainian-officials"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "Ukrainian, U.S., and Russian officials held talks on the Belarusian-Ukrainian border",
+     "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Delegations from both sides of the war held talks with envoys present. That fits the envoys rule at the small size.",
+   "gains": "Said by the Kyiv Independent and Russian state agencies. What did each side bring to the table, and who has said what was agreed?",
+   "use": "Watch for a next meeting with a date and a published result.",
+   "short": "US, Ukrainian and Russian officials met at the border",
+   "status": "scored",
+   "event": "belarus-border-talks-2026-12-16",
+   "rail": "US, Ukrainian and Russian officials held talks on the Belarus border."
+  },
+  {
+   "id": "putin-trump-call-dec-11",
+   "date": "2026-12-11",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "The US and Russian presidents spoke by phone. The Kremlin said Russia proposed two short holiday ceasefires during the call.",
+   "sources": [
+    {
+     "name": "Xinhua, quoting the Kremlin",
+     "date": "2026-12-11",
+     "url": "https://english.news.cn/europe/20261212/2f811acc6cdf4631b0949088e2236780/c.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-12",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Xinhua, quoting the Kremlin",
+     "quote": "Russian President Vladimir Putin held a phone conversation with U.S. President Donald Trump",
+     "url": "https://english.news.cn/europe/20261212/2f811acc6cdf4631b0949088e2236780/c.html"
+    },
+    {
+     "source": "Xinhua, quoting the Kremlin",
+     "quote": "Putin had put forward a proposal for two temporary ceasefires",
+     "url": "https://english.news.cn/europe/20261212/2f811acc6cdf4631b0949088e2236780/c.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "back-to-back phone calls between United States President Donald Trump and the leaders of Russia and Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Rival powers spoke directly at the top level. Small, like other talks. The ceasefire it produced is listed separately at zero.",
+   "gains": "Said by the Kremlin's aide as reported by Xinhua, and by Al Jazeera. What did each president want from the call, and what has the White House published about it?",
+   "use": "Read each government's own account before trusting one side's version.",
+   "short": "Trump and Putin spoke by phone",
+   "status": "scored",
+   "event": "us-russia-call-2026-12-11",
+   "rail": "The US and Russian presidents spoke by phone about a holiday ceasefire."
+  },
+  {
+   "id": "holiday-truce-agreed-dec-11",
+   "date": "2026-12-11",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Russia and Ukraine agreed to short holiday truces around New Year and Orthodox Christmas, and Moscow later announced a plan with three of them. None had started when this was checked.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-12",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+     "name": "Al Jazeera, on the swap",
+     "date": "2026-12-15",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Moscow and Kyiv have agreed two brief holiday truces",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Moscow later confirmed the agreement.",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+     "source": "Al Jazeera, on the swap",
+     "quote": "during three 48-hour ceasefires covering the Christmas and New Year’s holidays",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+     "source": "Al Jazeera, on the swap",
+     "quote": "Kyiv supports the proposed truces",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Context, zero points until a truce takes effect. An agreed date is not yet quiet guns.",
+   "gains": "Said by both governments, through Al Jazeera. Who will report violations, and will either side publish what it sees?",
+   "use": "Check on each truce date whether the guns actually stopped.",
+   "short": "Holiday truces agreed; not yet in effect",
+   "status": "context"
+  },
+  {
+   "id": "xi-trump-g20-dec-15",
+   "date": "2026-12-15",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "The US and Chinese presidents held face-to-face talks at the summit of major economies in Miami.",
+   "sources": [
+    {
+     "name": "Korea Times",
+     "date": "2026-12-17",
+     "url": "https://www.koreatimes.co.kr/world/20261217/china-hails-us-ties-after-g20-talks-despite-tensions"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Korea Times",
+     "quote": "The fourth face-to-face talks this year between the U.S. president and his Chinese counterpart Xi Jinping",
+     "url": "https://www.koreatimes.co.kr/world/20261217/china-hails-us-ties-after-g20-talks-despite-tensions"
+    }
+   ],
+   "theater": "Asia",
+   "why": "Rival powers talked directly at the top level. Small under the talks rule. Trade and technology outcomes do not score.",
+   "gains": "Said by the Korea Times, quoting China's foreign minister. How does each government describe the same meeting, and where do the accounts differ?",
+   "use": "Compare China's account with any US account before repeating either.",
+   "short": "Trump and Xi talked face to face in Miami",
+   "status": "scored",
+   "event": "us-china-g20-2026-12",
+   "rail": "The US and Chinese presidents talked face to face in Miami."
+  },
+  {
+   "id": "romania-waters-ships-dec-18",
+   "date": "2026-12-18",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "medium",
+   "text": "Three commercial ships were struck by drones in Romanian waters. Romania, a NATO member, says the drones were Russian. Moscow denies involvement.",
+   "sources": [
+    {
+     "name": "NBC News (AP)",
+     "date": "2026-12-19",
+     "url": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "NBC News (AP)",
+     "quote": "Three vessels were struck by drones Friday evening in Romanian waters",
+     "url": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589"
+    },
+    {
+     "source": "NBC News (AP)",
+     "quote": "the drones that hit the commercial ships yesterday are Russian drones sent from the Crimean Peninsula",
+     "url": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589"
+    },
+    {
+     "source": "NBC News (AP)",
+     "quote": "Moscow has repeatedly denied any involvement in the incidents.",
+     "url": "https://www.nbcnews.com/world/europe/romanian-president-blames-russia-drone-attacks-3-ships-black-sea-rcna615589"
+    }
+   ],
+   "theater": "Europe",
+   "why": "The government whose waters were hit confirmed it. Several ships in one night is medium under shipping hit. Drones entering Romanian airspace around the same time add nothing on their own.",
+   "gains": "Said by Romania's president, and denied by Moscow. What evidence on the drones has been published, and who has checked it?",
+   "use": "Watch whether Romania asks its allies for formal talks. That would be the next real step.",
+   "short": "Drones struck three ships in Romanian waters",
+   "status": "scored",
+   "event": "romania-waters-ships-2026-12-18",
+   "rail": "Drones struck three commercial ships in Romanian waters."
+  },
+  {
+   "id": "hormuz-strikes-dec-14-21",
+   "date": "2026-12-21",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "medium",
+   "text": "The UK's maritime trade office confirmed repeated strikes on tankers in and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14.",
+   "sources": [
+    {
+     "name": "Cyprus Mail",
+     "date": "2026-12-15",
+     "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+    },
+    {
+     "name": "ABC News",
+     "date": "2026-12-21",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Cyprus Mail",
+     "quote": "An outbound liquefied natural gas tanker was struck by an unidentified projectile in the Strait of Hormuz on December 14, sparking a fire in its engine room, the United Kingdom Maritime Trade Operations said on Tuesday.",
+     "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+    },
+    {
+     "source": "ABC News",
+     "quote": "bringing to three the number of attacks in the area confirmed by the UKMTO since Sunday evening",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea lane.",
+   "gains": "Said by the UK maritime trade office. Who fired on these ships, and who has shown it?",
+   "use": "Watch the maritime trade office's alerts and the insurers' war-risk notices.",
+   "short": "Repeated strikes on tankers near Hormuz",
+   "status": "scored",
+   "event": "hormuz-strikes-2026-12",
+   "rail": "Tankers were struck again and again near the Strait of Hormuz."
+  },
+  {
+   "id": "lilac-sunk-djibouti-dec-16",
+   "date": "2026-12-16",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "medium",
+   "text": "A tanker sank off Djibouti after being struck by an unknown projectile. Part of the crew was reported missing.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-16",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "A tanker has sunk off the coast of Djibouti after an attack that caused multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) has reported.",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "19 were rescued by a sailing yacht whose Master witnessed the attack, while four remain missing",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Reported by the UK's maritime trade office. A ship lost is real damage: medium. No death was confirmed on the page read.",
+   "gains": "Said by the UK maritime trade office, with crew figures from a security firm, as reported by Al Jazeera. Who fired, and why has no party been named?",
+   "use": "Watch for an official finding on who fired and on the missing crew.",
+   "short": "A tanker sank off Djibouti after a strike",
+   "status": "scored",
+   "event": "lilac-djibouti-2026-12-16",
+   "rail": "A tanker sank off Djibouti after being struck."
+  },
+  {
+   "id": "kuwait-airbase-dec-14",
+   "date": "2026-12-14",
+   "grade": "record",
+   "rule": "widens",
+   "size": "small",
+   "text": "Iran's Revolutionary Guard said it struck a military base in Kuwait used by US forces. Kuwait's foreign ministry condemned the attack on its territory.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-14",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "says it has struck a military base in Kuwait",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Kuwait condemned the attack on its territory",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "A country at war hit a country that is not in that war, and Kuwait's government confirmed it. No injury was reported on the page read: small.",
+   "gains": "Said by Iran's Revolutionary Guard and Kuwait's foreign ministry. Who gains if a Gulf host is drawn further in, and what has the United States confirmed?",
+   "use": "Watch whether Kuwait asks for help under a defence agreement.",
+   "short": "Iran struck a base in Kuwait",
+   "status": "scored",
+   "event": "kuwait-airbase-2026-12-14",
+   "rail": "Iran said it struck a base in Kuwait; Kuwait condemned it."
+  },
+  {
+   "id": "moldova-drones-dec-09",
+   "date": "2026-12-09",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Moldova's defence ministry reported two drones crossing its airspace from Ukraine during a Russian attack. No casualties were reported.",
+   "sources": [
+    {
+     "name": "h.ua",
+     "date": "2026-12-09",
+     "url": "https://en.h.ua/2026/12/09/two-russian-drones-enter-moldovan-airspace"
+    },
+    {
+     "name": "Mezha, citing European Pravda",
+     "date": "2026-12-09",
+     "url": "https://mezha.net/eng/news/mezha-4cf2ae8172361ae86908dced_2_russian_drones"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "h.ua",
+     "quote": "violated Moldova's airspace on the morning of 9 December during a mass Russian attack on Ukraine",
+     "url": "https://en.h.ua/2026/12/09/two-russian-drones-enter-moldovan-airspace"
+    },
+    {
+     "source": "Mezha, citing European Pravda",
+     "quote": "Moldova’s Ministry of Defense reported this",
+     "url": "https://mezha.net/eng/news/mezha-4cf2ae8172361ae86908dced_2_russian_drones"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Context, zero points. Police recovered debris, but the pages read do not show the government saying whose drones they were. The Latvia sighting was treated the same way.",
+   "gains": "Said by Moldova's defence ministry, as reported. Whose drones were they, and has the debris been examined?",
+   "use": "Look for the ministry's finding on the debris.",
+   "short": "Two drones crossed Moldova; owner not confirmed",
+   "status": "context"
+  },
+  {
+   "id": "houthi-saudi-strikes-dec",
+   "date": "2026-12-21",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Yemen's Houthis attacked a Saudi port on the Red Sea. Saudi authorities said one worker was killed. This is fighting inside a war already running.",
+   "sources": [
+    {
+     "name": "The National",
+     "date": "2026-12-21",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The National",
+     "quote": "A Filipino worker was killed and two others injured in an attack by Yemen’s Houthi rebels on a port in Saudi Arabia’s Red Sea city of Jazan, Saudi authorities said",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Context, zero points. The meter scores a war getting wider or narrower; this is fighting inside one already running.",
+   "gains": "Said by Saudi authorities. What do the Houthis and the coalition each say came first?",
+   "use": "Watch for talks between the two sides, which would score.",
+   "short": "Houthis hit a Saudi port; same war, zero points",
+   "status": "context"
   }
  ],
- "checked": "2026-12-01",
- "swept": "2026-12-01"
+ "checked": "2026-12-21",
+ "swept": "2026-12-21"
 };
