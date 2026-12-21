@@ -275,9 +275,101 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-12-19",
- "swept": "2026-12-19",
+ "checked": "2026-12-20",
+ "swept": "2026-12-20",
  "items": [
+  {
+   "id": "senate-ai-chip-curbs-dec20",
+   "date": "2026-12-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The U.S. Senate passed the Export Controls Modernization Act (S. 6088) by unanimous consent and sent the package to the House following hearings on the smuggling of Nvidia chips to China. Introduced by Senator Tom Cotton, the bill combines the AI OVERWATCH Act, the Chip Security Act, the MATCH Act and Senator Dave McCormick's Remote Access Security Act, including location-verification mechanisms on export-controlled chips and controls covering remote access.",
+   "why": "Context, zero points. Legislation passing the Senate is a government export-control step rather than a company-confirmed order cancellation or sales drop, so it sits at zero like earlier federal chip-export rules.",
+   "gains": "Said by SiliconANGLE, citing Senate sponsors Tom Cotton and Dave McCormick. Who gains when Congress moves to tighten AI chip export controls and require location checks, and how much foreign chip revenue could be affected if the House passes the bill?",
+   "use": "Track whether the House passes S. 6088 and watch upcoming filings from Nvidia and other chip makers for any disclosed sales impact.",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "date": "2026-12-20",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SiliconANGLE",
+     "quote": "The U.S. Senate passed a package of artificial intelligence chip export control bills by unanimous consent early today, sending the legislation to the House after weeks of hearings on the smuggling of Nvidia Corp. chips to China.",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    },
+    {
+     "source": "SiliconANGLE",
+     "quote": "Introduced by Senator Tom Cotton as S. 6088, the Export Controls Modernization Act combines three measures that had been working through Congress for months: the AI OVERWATCH Act, the Chip Security Act and the MATCH Act.",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    },
+    {
+     "source": "SiliconANGLE",
+     "quote": "According to Senator Dave McCormick, the package also carries his Remote Access Security Act, which would extend export controls to remote access of controlled technology.",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+     "about": "Export Controls Modernization Act (S. 6088)"
+    },
+    {
+     "source": "SiliconANGLE",
+     "quote": "Cotton's Chip Security Act, first introduced in May 2025, would require security mechanisms such as location verification on export-controlled chips to help detect illegal diversion.",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    }
+   ]
+  },
+  {
+   "id": "singapore-megaspeed-inspector-dec20",
+   "date": "2026-12-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Singapore Senior Minister K. Shanmugam said the government will appoint an inspector under the Companies Act to investigate Megaspeed, a Singapore-headquartered Nvidia customer facing U.S. chip-diversion scrutiny, along with related companies in the chips business. In a CBS 60 Minutes segment published on December 20, Shanmugam said the inspector will have full powers to examine records and that criminal charges could potentially arise from the findings, while Megaspeed denied wrongdoing and said it conducts legitimate and lawful business.",
+   "why": "Context, zero points. A government investigation into a chip buyer does not fit any scoring rule on the meter, so it is recorded as regulatory context at zero.",
+   "gains": "Said by Singapore Senior Minister K. Shanmugam and Megaspeed, as reported by MLQ.ai. Who gains when Singapore expands oversight of overseas Nvidia chip buyers, and could tighter checks slow regional server sales?",
+   "use": "Keep enforcement probes into individual chip resellers separate from reported chip orders, while watching for any disclosed drop in Southeast Asia revenue.",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "date": "2026-12-20",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "MLQ.ai",
+     "quote": "Singapore will appoint an inspector under the Companies Act to investigate Megaspeed, the Singapore-headquartered Nvidia customer at the center of the U.S. chip-diversion scandal, along with a group of related companies in the chips business, Senior Minister K. Shanmugam said.",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "Shanmugam also described the probe to CBS's 60 Minutes in a segment published on Dec. 20",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/",
+     "about": "Singapore's Companies Act investigation of Megaspeed"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "criminal charges could potentially arise based on the facts that have been found",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/",
+     "about": "Singapore Senior Minister K. Shanmugam on Megaspeed"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "We decided to appoint an inspector who will have full powers to go in and look at records",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/",
+     "about": "Singapore Senior Minister K. Shanmugam speaking to 60 Minutes"
+    },
+    {
+     "source": "MLQ.ai",
+     "quote": "Megaspeed, which denies wrongdoing, says it \"conducts legitimate and lawful business\".",
+     "url": "https://mlq.ai/news/singapore-to-appoint-inspector-to-investigate-megaspeed-and-related-firms/"
+    }
+   ],
+   "derived": [
+    "December 20: Dec. 20 in the MLQ.ai quote"
+   ]
+  },
   {
    "id": "micron-dec18-fall-on-beat",
    "date": "2026-12-18",
@@ -1151,6 +1243,37 @@ window.BUBBLE = {
     "remaining 18 queued projects: 252 audited minus 234 cleared equals 18"
    ],
    "event": "rowan-stampede-pause-2026-12"
+  },
+  {
+   "id": "nvda-vera-rubin-leasing-dec11",
+   "date": "2026-12-11",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "In notes prepared for a closed-door hearing before the U.S. House Intelligence Committee, Nvidia CEO Jensen Huang wrote that new compliance measures will shift Nvidia to effectively leasing rather than selling AI systems to regional cloud providers, starting with Vera Rubin. Under the model, Nvidia plans to supply complete integrated computer systems and retain ownership of them for their entire useful life.",
+   "why": "Context, zero points. A planned compliance and leasing model described in congressional testimony is not a signed financing transaction or a reported sales change, so it stays at zero.",
+   "gains": "Said by Nvidia CEO Jensen Huang in prepared congressional testimony, as reported by Tom's Hardware. Who gains if Nvidia keeps ownership of Vera Rubin systems leased to regional clouds, and who carries the depreciation risk if AI rental demand cools?",
+   "use": "Watch Nvidia's upcoming financial filings to see whether retaining hardware ownership for regional clouds shifts chip sales onto Nvidia's own balance sheet.",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "date": "2026-12-11",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Tom's Hardware",
+     "quote": "In notes prepared by embattled CEO Jensen Huang for a closed-door hearing in front of the United States House Intelligence Committee, he wrote that new compliance measures will lead to a policy that means Nvidia will effectively lease, rather than sell, AI systems to regional cloud providers, starting with Vera Rubin.",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+    },
+    {
+     "source": "Tom's Hardware",
+     "quote": "Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.",
+     "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+     "about": "Nvidia CEO Jensen Huang's prepared House Intelligence Committee remarks"
+    }
+   ]
   },
   {
    "id": "tsmc-nov-2026-sales-dec10",
@@ -6457,6 +6580,41 @@ window.BUBBLE = {
    "date_label": "Jan 8",
    "kind": "bounce",
    "short": "Zhipu AI rose in its Hong Kong debut, week not checked"
+  },
+  {
+   "id": "sk-dec-chip-exports-dec20",
+   "date": "2026-12-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Korea Customs Service figures show semiconductor exports for December 1 to 20 up 237.3% to $39.279 billion, a record for the period and 49.8% of the country's total exports of $78.858 billion.",
+   "why": "Context, zero points. A national export total is a running trade figure, not one company's reported sales, so it stays at zero.",
+   "gains": "Said by the Korea Customs Service, as reported by Seoul Economic Daily. Who gains when chips make up this much of one country's exports, and how much of the rise is price rather than volume?",
+   "use": "Watch the next export reading for whether chip shipments keep rising or turn down.",
+   "sources": [
+    {
+     "name": "Seoul Economic Daily",
+     "date": "2026-12-21",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Seoul Economic Daily",
+     "quote": "Exports from Dec. 1 to 20 totaled $78.858 billion on a customs-clearance basis, up 83.5% from a year earlier, the Korea Customs Service said on Dec. 21.",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+     "about": "South Korea's exports"
+    },
+    {
+     "source": "Seoul Economic Daily",
+     "quote": "By item, semiconductor exports jumped 237.3% to $39.279 billion, a record for the period. Their share of total exports was 49.8%, up 22.7 percentage points from a year earlier.",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+     "about": "South Korea's semiconductor exports, Korea Customs Service"
+    }
+   ],
+   "derived": [
+    "December 1 to 20: Dec. 1 to 20 in the Seoul Economic Daily quote"
+   ]
   }
  ],
  "playbook": {
