@@ -275,9 +275,51 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-12-20",
- "swept": "2026-12-20",
+ "checked": "2026-12-21",
+ "swept": "2026-12-21",
  "items": [
+  {
+   "id": "house-ai-chip-curbs-dec21",
+   "date": "2026-12-21",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The U.S. House of Representatives voted 331 to 0 on December 21, 2026 to pass the Export Controls Modernization Act of 2026 (S. 6088), completing congressional passage after the Senate passed Senator Tom Cotton's bill without amendment by unanimous consent on December 20, 2026. The roll call recorded 166 Republicans and 165 Democrats in favor, with 101 members not voting, on legislation that would tighten controls on advanced AI chips and semiconductor-manufacturing equipment, cover remote access to computing power, require chip-security mechanisms and increase civil penalties.",
+   "why": "Context, zero points. Congressional passage of export-control legislation is a government policy step rather than a company-confirmed order cancellation or sales drop, so it sits at zero beside the earlier Senate vote.",
+   "gains": "Said by Securities.io, citing the congressional action record. Who gains when Congress moves to tighten AI chip and remote-compute export controls, and what share of chip-maker revenue could be affected if the bill is enacted?",
+   "use": "Watch whether the bill is signed into law and check upcoming chip-maker filings for any disclosed impact on foreign sales or compliance costs.",
+   "sources": [
+    {
+     "name": "Securities.io",
+     "date": "2026-12-21",
+     "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Securities.io",
+     "quote": "The U.S. House voted 331-0 on December 21, 2026, to pass the Export Controls Modernization Act of 2026, completing congressional passage of legislation that would tighten controls on advanced AI chips and semiconductor-manufacturing equipment.",
+     "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/"
+    },
+    {
+     "source": "Securities.io",
+     "quote": "If enacted, the measure would also cover remote access to computing power, require chip-security mechanisms and increase civil penalties for export-control violations.",
+     "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/",
+     "about": "Export Controls Modernization Act of 2026 (S. 6088)"
+    },
+    {
+     "source": "Securities.io",
+     "quote": "The roll call recorded 166 Republicans and 165 Democrats in favor, with 101 members not voting.",
+     "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/",
+     "about": "House vote on the Export Controls Modernization Act of 2026"
+    },
+    {
+     "source": "Securities.io",
+     "quote": "Senator Tom Cotton sponsored S. 6088, which the Senate introduced and passed without amendment by unanimous consent on December 20, 2026, according to the congressional action record.",
+     "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/"
+    }
+   ]
+  },
   {
    "id": "senate-ai-chip-curbs-dec20",
    "date": "2026-12-20",
@@ -509,6 +551,52 @@ window.BUBBLE = {
    "short": "Sharon AI signed up to $400M GPU-backed debt line with Brookfield",
    "signal": "papers",
    "lean": "closer"
+  },
+  {
+   "id": "pltr-glazer-plan-sale-dec17",
+   "date": "2026-12-17",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Palantir Technologies Chief Financial Officer and Treasurer David A. Glazer exercised 9,000 vested Class A stock options at 4.72 dollars per share on December 17, 2026 and immediately sold all 9,000 shares on the open market at 187.12 dollars per share. His Form 4 submitted on December 21, 2026 states the transactions were carried out under a preexisting Rule 10b5-1 trading plan entered into on September 16, 2026.",
+   "why": "Context, zero points. An insider sale executed under a preset trading plan adopted months earlier is routine and does not score.",
+   "gains": "Said by David A. Glazer's Form 4 filing, as reported by Kalkine Media. Because a Rule 10b5-1 plan is set months before current market news, does this scheduled sale signal a new view on Palantir or routine option monetization?",
+   "use": "Check the Rule 10b5-1 plan adoption date in insider filings before treating a scheduled executive sale as a fresh directional signal.",
+   "sources": [
+    {
+     "name": "Kalkine Media",
+     "date": "2026-12-21",
+     "url": "https://kalkinemedia.com/news/world-news/palantir-cfo-david-glazer-executes-and-sells-9000-stock-options-on-december-17-2026"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Kalkine Media",
+     "quote": "On December 21, 2026, David A. Glazer, Chief Financial Officer and Treasurer of Palantir Technologies Inc., submitted a Form 4 disclosing the exercise of 9,000 employee stock options and the immediate sale of the resulting Class A Common Stock shares on December 17, 2026.",
+     "url": "https://kalkinemedia.com/news/world-news/palantir-cfo-david-glazer-executes-and-sells-9000-stock-options-on-december-17-2026"
+    },
+    {
+     "source": "Kalkine Media",
+     "quote": "Glazer exercised 9,000 vested Class A Common Stock options at a $4.72 exercise price per share on December 17, 2026",
+     "url": "https://kalkinemedia.com/news/world-news/palantir-cfo-david-glazer-executes-and-sells-9000-stock-options-on-december-17-2026"
+    },
+    {
+     "source": "Kalkine Media",
+     "quote": "All 9,000 shares obtained were sold immediately at $187.12 per share on the same day.",
+     "url": "https://kalkinemedia.com/news/world-news/palantir-cfo-david-glazer-executes-and-sells-9000-stock-options-on-december-17-2026",
+     "about": "David A. Glazer's December 17 sale of Palantir shares"
+    },
+    {
+     "source": "Kalkine Media",
+     "quote": "The filing clarifies that these transactions were \"part of a related series of transactions undertaken on December 17, 2026 pursuant to a preexisting Rule 10b5-1 trading plan,\" which was \"entered into on September 16, 2026\"",
+     "url": "https://kalkinemedia.com/news/world-news/palantir-cfo-david-glazer-executes-and-sells-9000-stock-options-on-december-17-2026",
+     "about": "David A. Glazer's December 17 Palantir Form 4 filing"
+    }
+   ],
+   "date_label": "Dec 17",
+   "short": "Palantir CFO sold 9,000 shares under preset 10b5-1 plan",
+   "signal": "insiders",
+   "lean": "none"
   },
   {
    "id": "micron-fy27-q1-sales-dec17",
@@ -4125,18 +4213,13 @@ window.BUBBLE = {
    "size": "big",
    "text": "S&P cut Akamai's credit rating to BB+ from BBB-, from the lowest investment grade into junk, and Moody's cut it one notch to Baa3, the lowest investment grade, both on the same day. Both pointed to higher borrowing in 2027. Akamai was selling 2.5 billion dollars of convertible bonds to pay for its cloud build-out, which includes an 11.6 billion dollar computing deal with Anthropic, after its bank lenders agreed to let it take on the extra debt.",
    "why": "A rating firm cut an AI borrower's rating across the line between investment grade and junk, so it is big. Moody's cut on the same day for the same borrowing, so the two cuts are one event, sized on the larger move and scored once. The bond sale and the bank waivers that came with it are part of the same event and are not scored again.",
-   "gains": "Said by S&P and Moody's, as reported by IFR and Capmad. Who gains when a borrower keeps raising money as its rating falls: the banks that sell the bonds, the buyers paid 1 percent, or the AI lab the computing is for?",
+   "gains": "Said by S&P and Moody's, as reported by IFR. Who gains when a borrower keeps raising money as its rating falls: the banks that sell the bonds, the buyers paid 1 percent, or the AI lab the computing is for?",
    "use": "Find the line between investment grade and junk on a rating chart. Watch whether other AI cloud borrowers that fund build-outs with convertible bonds get the same treatment.",
    "sources": [
     {
      "name": "IFR",
      "date": "2026-11-14",
      "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit"
-    },
-    {
-     "name": "Capmad",
-     "date": "2026-11-10",
-     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
     }
    ],
    "quotes": [
@@ -4157,11 +4240,6 @@ window.BUBBLE = {
      "quote": "both downgraded Akamai on Monday due to elevated leverage in 2027",
      "url": "https://www.ifre.com/equities/2512575/akamais-convertible-addiction-leads-to-another-us2.5bn-hit",
      "about": "Moody's and S&P"
-    },
-    {
-     "source": "Capmad",
-     "quote": "On 9 November 2026, Moody's Ratings and S&P Global Ratings simultaneously cut Akamai Technologies' credit ratings",
-     "url": "https://www.capmad.com/post/moodys-and-sp-punish-akamais-ai-debt-and-reopen-the-debate-on-rating-risk"
     },
     {
      "source": "IFR",
