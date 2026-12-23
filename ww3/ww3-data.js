@@ -940,11 +940,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on tankers in and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -952,9 +952,9 @@ window.WW3 = {
      "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
     },
     {
-     "name": "ABC News",
-     "date": "2026-12-21",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+     "name": "gCaptain",
+     "date": "2026-12-22",
+     "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
     }
    ],
    "quotes": [
@@ -964,9 +964,14 @@ window.WW3 = {
      "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
     },
     {
-     "source": "ABC News",
-     "quote": "bringing to three the number of attacks in the area confirmed by the UKMTO since Sunday evening",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+     "source": "gCaptain",
+     "quote": "an LNG tanker and a cargo ship were struck in separate incidents off Khor Fakkan, UAE, on Tuesday",
+     "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+    },
+    {
+     "source": "gCaptain",
+     "quote": "UK Maritime Trade Operations (UKMTO) issued four new attack warnings Tuesday",
+     "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
     }
    ],
    "theater": "Middle East",
@@ -1113,8 +1118,362 @@ window.WW3 = {
    "use": "Watch for talks between the two sides, which would score.",
    "short": "Houthis hit a Saudi port; same war, zero points",
    "status": "context"
+  },
+  {
+   "id": "kuwait-patriot-site-dec-22",
+   "date": "2026-12-22",
+   "grade": "record",
+   "rule": "widens",
+   "size": "small",
+   "text": "Iran's Revolutionary Guard said it fired missiles at a US air defence site on a base in Kuwait. Kuwait's foreign ministry condemned Iranian attacks on its territory, and its military said its air defences responded.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-22",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "The IRGC said it fired surface-to-surface missiles at the Patriot site at Ali Al Salem airbase",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "strongest condemnation and denunciation of the repeated, illicit Iranian aggressions against the country",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "its air defences confronted",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Kuwait is not in that war, and its government confirmed the attack. It is a separate attack from the one on December 14. No injury was reported on the page read: small.",
+   "derived": [
+    "December 14 is the date of the earlier Kuwait fact on this meter"
+   ],
+   "gains": "Said by Iran's Revolutionary Guard and Kuwait's foreign ministry. Who gains if a Gulf host is drawn further in, and what has the United States confirmed?",
+   "use": "Watch whether Kuwait asks for help under a defence agreement, or whether mediators get a pause.",
+   "short": "Iran struck a base in Kuwait again",
+   "status": "scored",
+   "event": "kuwait-airbase-2026-12-22",
+   "rail": "Iran said it fired on a base in Kuwait; Kuwait condemned it."
+  },
+  {
+   "id": "kuwait-italians-nov-26",
+   "date": "2026-11-26",
+   "grade": "record",
+   "rule": "widens",
+   "size": "big",
+   "text": "Two Italian technicians were killed in a drone attack on a military site in Kuwait. Kuwait and Italy blamed Iran. Iran denied any part in it and offered a joint investigation.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-11-27",
+     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Two Italian technicians were killed in a drone attack on a military site in Kuwait on Thursday",
+     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Iran has denied any involvement.",
+     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "offered to mount a joint investigation",
+     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Kuwait and Italy blamed Iran.",
+     "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Kuwait is not in that war, and its government confirmed the attack and blamed Iran. People were killed: big. Iran's denial is listed beside it. Added late, on the December 22 check.",
+   "derived": [
+    "December 22 is the date this meter was checked"
+   ],
+   "gains": "Said by Kuwait and Italy, and denied by Iran. Who launched the drones, and will the joint investigation Iran offered take place?",
+   "use": "Look for published findings on the drones before settling on who sent them.",
+   "short": "Two Italians killed in a drone attack in Kuwait",
+   "status": "scored",
+   "event": "kuwait-drones-2026-11-26",
+   "rail": "A drone attack in Kuwait killed two Italians. Kuwait blamed Iran; Iran denied it."
+  },
+  {
+   "id": "red-sea-ships-dec-19-20",
+   "date": "2026-12-20",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "medium",
+   "text": "Ships were hit on both sides of the Red Sea fight. The Saudi-led coalition said it targeted three vessels bound for a Houthi-held port. A day later a tanker reported being struck at a Saudi oil terminal, the UK's maritime trade office said.",
+   "sources": [
+    {
+     "name": "The National",
+     "date": "2026-12-21",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    },
+    {
+     "name": "The Jerusalem Post (Reuters)",
+     "date": "2026-12-22",
+     "url": "https://www.jpost.com/middle-east/article-918959"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The National",
+     "quote": "On Saturday the coalition targeted three vessels it accused of",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    },
+    {
+     "source": "The Jerusalem Post (Reuters)",
+     "quote": "A tanker also reported being struck on Sunday by an unknown projectile while alongside the Saudi Jazan oil terminal, UKMTO said",
+     "url": "https://www.jpost.com/middle-east/article-918959"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "The coalition confirmed its own strikes, and the UK's maritime trade office reported the tanker. Repeated incidents on one sea lane count once: medium. The attack on the port itself is listed at zero.",
+   "gains": "Said by the Saudi-led coalition and the UK's maritime trade office. What were the three ships carrying, and who fired on the tanker?",
+   "use": "Watch whether shipping companies pull their vessels from Red Sea ports.",
+   "short": "Ships hit on both sides of the Red Sea fight",
+   "status": "scored",
+   "event": "red-sea-ships-2026-12",
+   "rail": "Ships were hit at a Houthi-held port and at a Saudi oil terminal on the Red Sea."
+  },
+  {
+   "id": "moscow-envoys-putin-nov-12",
+   "date": "2026-11-12",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "text": "Two US envoys travelled on from the Abu Dhabi talks and met Russia's president in Moscow.",
+   "sources": [
+    {
+     "name": "Ukrainska Pravda, citing the Kremlin press service",
+     "date": "2026-11-12",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/12/8062524/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Ukrainska Pravda, citing the Kremlin press service",
+     "quote": "has begun at the Kremlin",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/12/8062524/"
+    },
+    {
+     "source": "Ukrainska Pravda, citing the Kremlin press service",
+     "quote": "The US negotiators travelled to Moscow from Abu Dhabi",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/12/8062524/"
+    },
+    {
+     "source": "Ukrainska Pravda, citing the Kremlin press service",
+     "quote": "Putin said he was glad to see Kushner and Witkoff in Moscow",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/12/8062524/"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Rival powers talked directly, a leader with the other leader's named envoys. Small under the talks rule. Added late, on the December 22 check.",
+   "derived": [
+    "December 22 is the date this meter was checked"
+   ],
+   "gains": "Said by the Kremlin's press service. What did each side leave willing to change?",
+   "use": "Watch for the next meeting date, and whether a European representative is in the room.",
+   "short": "US envoys met Russia's president in Moscow",
+   "status": "scored",
+   "event": "us-russia-moscow-2026-11-12",
+   "rail": "US envoys met Russia's president in Moscow after the Abu Dhabi talks."
+  },
+  {
+   "id": "iraq-highway-drone-dec-21",
+   "date": "2026-12-21",
+   "grade": "claim",
+   "rule": "widens",
+   "size": "big",
+   "text": "A drone strike in southern Iraq killed four people, three of them Iranian. Iran blames the United States. Iraq called it a violation of its sovereignty and ordered an investigation. The US military declined to comment.",
+   "sources": [
+    {
+     "name": "Al Jazeera, December 21",
+     "date": "2026-12-21",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+    },
+    {
+     "name": "Al Jazeera, December 22",
+     "date": "2026-12-22",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera, December 21",
+     "quote": "Four people have been killed in a drone attack targeting a civilian vehicle in Iraq",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+    },
+    {
+     "source": "Al Jazeera, December 21",
+     "quote": "to establish the circumstances and determine responsibility",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+    },
+    {
+     "source": "Al Jazeera, December 22",
+     "quote": "No one has officially claimed responsibility, but Iran has blamed the United States.",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+     "source": "Al Jazeera, December 22",
+     "quote": "declined a request from Al Jazeera for comment",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Zero points for now. Iraq confirms the strike but has not said whose drone it was. If Iraq or the United States says so on the record, it would be big under war spills over.",
+   "gains": "Said by Iran, which blames the United States. What will Iraq's investigation find, and will Washington say anything on the record?",
+   "use": "Watch for the result of Iraq's investigation. That is what would move this off zero.",
+   "short": "Drone strike in Iraq; Iraq has not said whose",
+   "status": "watching"
+  },
+  {
+   "id": "us-blockade-ship-dec-22",
+   "date": "2026-12-22",
+   "grade": "context",
+   "text": "The US military said it disabled a Panama-flagged cargo ship in the Gulf of Oman that was trying to get past its blockade of Iran. It said the crew was unharmed.",
+   "sources": [
+    {
+     "name": "gCaptain",
+     "date": "2026-12-22",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "gCaptain",
+     "quote": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+    },
+    {
+     "source": "gCaptain",
+     "quote": "without harming its crew",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Context, zero points. The ship was hit on the approaches to Hormuz, and strikes on that sea lane already count once.",
+   "gains": "Said by the US military. What was the ship carrying, and what do its owner and flag country say?",
+   "use": "Count ships hit by every side, not only one.",
+   "short": "US military disabled a cargo ship near Hormuz",
+   "status": "context",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "hormuz-un-mechanism-dec-22",
+   "date": "2026-12-22",
+   "grade": "context",
+   "text": "The United Nations reported progress in talks with Iran on a system for letting fertilizer shipments pass safely through the Strait of Hormuz. There is no agreement yet.",
+   "sources": [
+    {
+     "name": "Anadolu Agency, on A News",
+     "date": "2026-12-22",
+     "url": "https://www.anews.com.tr/world/2026/12/22/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Anadolu Agency, on A News",
+     "quote": "clear progress on the discussions",
+     "url": "https://www.anews.com.tr/world/2026/12/22/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism"
+    },
+    {
+     "source": "Anadolu Agency, on A News",
+     "quote": "Once a political agreement is reached, the UN is ready to quickly operationalize it",
+     "url": "https://www.anews.com.tr/world/2026/12/22/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism"
+    },
+    {
+     "source": "Anadolu Agency, on A News",
+     "quote": "shipping agents would submit requests for fertilizer shipments through the strategic waterway",
+     "url": "https://www.anews.com.tr/world/2026/12/22/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Context, zero points. It points toward calm, but progress in talks is not yet ships moving safely.",
+   "gains": "Said by a UN spokesperson. What still has to be agreed, and by whom?",
+   "use": "Watch for the first approved shipment. That is the step that could score.",
+   "short": "UN reports progress on safe passage at Hormuz",
+   "status": "context",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "nigeria-niger-crossings-dec-21",
+   "date": "2026-12-21",
+   "grade": "context",
+   "text": "Nigeria ordered some border crossings with Niger closed after thousands of people expelled by Niger arrived. Its interior minister cited warnings that armed groups could use the movement.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "date": "2026-12-22",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Anadolu Agency",
+     "quote": "Nigeria has ordered the closure of selected border crossings with neighboring Niger",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    }
+   ],
+   "theater": "Africa",
+   "why": "Context, zero points. The rule covers closures aimed at a rival country. This one answers an arrival of expelled families, and the two governments are talking.",
+   "gains": "Said by Nigeria's interior minister. Where will the expelled families be able to live?",
+   "use": "Look for what Niger and Chad agree to, and for aid groups working in the area.",
+   "short": "Nigeria shut some crossings with Niger",
+   "status": "context",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "north-korea-nuclear-words-dec-22",
+   "date": "2026-12-22",
+   "grade": "context",
+   "text": "North Korea's leader said his country had taken more measures to strengthen its nuclear forces. He gave no details.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "date": "2026-12-22",
+     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Euronews",
+     "quote": "We have taken additional decisive measures for intensifying the national nuclear posture",
+     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+    },
+    {
+     "source": "Euronews",
+     "quote": "without elaborating",
+     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+    }
+   ],
+   "theater": "Asia",
+   "why": "Context, zero points. Words alone do not count under the nuclear rule. A test, a new deployment or a changed doctrine would.",
+   "gains": "Said by North Korea's state media. Why now, at the yearly party meeting, and what has any outside monitor seen?",
+   "use": "Wait for something that can be seen and checked, not a speech.",
+   "short": "North Korea spoke of nuclear steps, no details",
+   "status": "context",
+   "rule": null,
+   "size": null
   }
  ],
- "checked": "2026-12-21",
- "swept": "2026-12-21"
+ "checked": "2026-12-22",
+ "swept": "2026-12-22"
 };
