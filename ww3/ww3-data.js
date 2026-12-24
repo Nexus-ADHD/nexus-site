@@ -267,9 +267,9 @@ window.WW3 = {
      "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
     },
     {
-     "name": "Polish prime minister",
+     "name": "Bangkok Post, quoting the Polish prime minister",
      "date": "2026-11-20",
-     "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident"
+     "url": "https://www.bangkokpost.com/world/3358389/warsaw-says-russian-missiles-hit-poland"
     }
    ],
    "quotes": [
@@ -289,9 +289,9 @@ window.WW3 = {
      "url": "https://www.pbs.org/newshour/world/nato-calls-russian-missiles-landing-in-poland-a-grave-violation-of-airspace"
     },
     {
-     "source": "Polish prime minister",
-     "quote": "Russian objects violated Polish airspace and fell on Polish soil. There is no damage and there are no casualties",
-     "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident"
+     "source": "Bangkok Post, quoting the Polish prime minister",
+     "quote": "Three Russian objects violated Polish airspace. They fell on Polish land. One exploded. There is no destruction, no casualties",
+     "url": "https://www.bangkokpost.com/world/3358389/warsaw-says-russian-missiles-hit-poland"
     }
    ],
    "theater": "Europe",
@@ -826,7 +826,7 @@ window.WW3 = {
    "grade": "context",
    "rule": null,
    "size": null,
-   "text": "Russia and Ukraine agreed to short holiday truces around New Year and Orthodox Christmas, and Moscow later announced a plan with three of them. None had started when this was checked.",
+   "text": "Russia and Ukraine agreed to short holiday truces around New Year and Orthodox Christmas, and Moscow later announced a plan with three of them. The first has since begun and is scored on its own.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -862,10 +862,10 @@ window.WW3 = {
     }
    ],
    "theater": "Europe",
-   "why": "Context, zero points until a truce takes effect. An agreed date is not yet quiet guns.",
+   "why": "Context, zero points. An agreed date is not yet quiet guns. The truce that began is scored under war narrows.",
    "gains": "Said by both governments, through Al Jazeera. Who will report violations, and will either side publish what it sees?",
    "use": "Check on each truce date whether the guns actually stopped.",
-   "short": "Holiday truces agreed; not yet in effect",
+   "short": "Holiday truces agreed; the first has begun",
    "status": "context"
   },
   {
@@ -940,11 +940,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -955,6 +955,16 @@ window.WW3 = {
      "name": "gCaptain",
      "date": "2026-12-22",
      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+    },
+    {
+     "name": "Hatha Alyoum",
+     "date": "2026-12-23",
+     "url": "https://en.hathalyoum.net/articles/312999"
+    },
+    {
+     "name": "The Peninsula Qatar",
+     "date": "2026-12-23",
+     "url": "https://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal"
     }
    ],
    "quotes": [
@@ -972,11 +982,21 @@ window.WW3 = {
      "source": "gCaptain",
      "quote": "UK Maritime Trade Operations (UKMTO) issued four new attack warnings Tuesday",
      "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+    },
+    {
+     "source": "Hatha Alyoum",
+     "quote": "it received a report of a tanker being struck by an “unknown projectile” south of Basra in Iraq",
+     "url": "https://en.hathalyoum.net/articles/312999"
+    },
+    {
+     "source": "The Peninsula Qatar",
+     "quote": "condemned in the strongest terms the Islamic Republic of Iran's targeting of the liquefied natural gas (LNG) carrier Al Shamal, jointly owned by Qatar Gas Transport Company Limited (Nakilat)",
+     "url": "https://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal"
     }
    ],
    "theater": "Middle East",
-   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea lane.",
-   "gains": "Said by the UK maritime trade office. Who fired on these ships, and who has shown it?",
+   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea route, from the Gulf out through Hormuz.",
+   "gains": "Said by the UK maritime trade office, and by Qatar, which blames Iran for one strike. Who fired on the others, and who has shown it?",
    "use": "Watch the maritime trade office's alerts and the insurers' war-risk notices.",
    "short": "Repeated strikes on tankers near Hormuz",
    "status": "scored",
@@ -1472,8 +1492,262 @@ window.WW3 = {
    "status": "context",
    "rule": null,
    "size": null
+  },
+  {
+   "id": "christmas-truce-begins-dec-23",
+   "date": "2026-12-23",
+   "grade": "record",
+   "rule": "narrows",
+   "size": "medium",
+   "text": "A 48-hour Christmas truce between Russia and Ukraine took effect late on December 23, the first of three planned. Russia said it ordered its troops to hold fire along the whole front line. Ukraine said it would keep to the agreement and answer any violation. A heavy Russian attack came just before it.",
+   "sources": [
+    {
+     "name": "Xinhua, quoting the Russian Defense Ministry",
+     "date": "2026-12-24",
+     "url": "https://english.news.cn/europe/20261224/f2b75925ef664461befe01ea10c042e6/c.html"
+    },
+    {
+     "name": "Ukrinform, quoting Ukraine's president",
+     "date": "2026-12-23",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
+    },
+    {
+     "name": "Daily Prabhat (ANI)",
+     "date": "2026-12-24",
+     "url": "https://www.dailyprabhat.com/russia-ukraine-christmas-ceasefire-takes-effect-till-december-26-trump-hails-it-as-longest-holiday-pause/"
+    },
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-12-23",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Xinhua, quoting the Russian Defense Ministry",
+     "quote": "A ceasefire has been introduced in the zone of the special military operation in Ukraine from 00:01 Moscow time on December 24 to 00:01 Moscow time on December 26, 2026",
+     "url": "https://english.news.cn/europe/20261224/f2b75925ef664461befe01ea10c042e6/c.html"
+    },
+    {
+     "source": "Xinhua, quoting the Russian Defense Ministry",
+     "quote": "it had instructed troops to observe a full ceasefire along the entire line of contact in Ukraine",
+     "url": "https://english.news.cn/europe/20261224/f2b75925ef664461befe01ea10c042e6/c.html"
+    },
+    {
+     "source": "Ukrinform, quoting Ukraine's president",
+     "quote": "Ukraine is prepared to take all necessary steps to ensure a ceasefire, but will respond in kind if Russia violates it",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
+    },
+    {
+     "source": "Ukrinform, quoting Ukraine's president",
+     "quote": "the first phase of the ceasefire is due to begin: 48 hours of silence over Christmas",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
+    },
+    {
+     "source": "Ukrinform, quoting Ukraine's president",
+     "quote": "That makes three periods of 48 hours each",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
+    },
+    {
+     "source": "Daily Prabhat (ANI)",
+     "quote": "The Christmas ceasefire between Russia and Ukraine has officially taken effect",
+     "url": "https://www.dailyprabhat.com/russia-ukraine-christmas-ceasefire-takes-effect-till-december-26-trump-hails-it-as-longest-holiday-pause/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "set to begin at 11:01 p.m. Kyiv time on Dec. 23 and last for 48 hours",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "Russia continues its mass missile and drone attack across Ukraine",
+     "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    }
+   ],
+   "theater": "Europe",
+   "event": "christmas-truce-2026-12",
+   "why": "Both sides agreed to the truce, and its start was reported. Medium, because it covers a whole front line but lasts two days. Whether it held was not yet known when this was checked.",
+   "gains": "Said by both governments. Will the guns stay quiet for the full two days, and who will publish what they see?",
+   "use": "Check when it ends whether both sides say it held, and whether the New Year truce starts on time.",
+   "short": "Christmas truce begins in Ukraine",
+   "status": "scored",
+   "rail": "A two-day Christmas truce between Russia and Ukraine has begun."
+  },
+  {
+   "id": "finland-shootdown-dec-23",
+   "date": "2026-12-23",
+   "grade": "claim",
+   "rule": "widens",
+   "size": "small",
+   "text": "Finland's fighter jets shot down a suspected drone or missile over central Finland. The air force said it flew in from Russia. Finland has not said whether Russia or Ukraine launched it, and is still investigating.",
+   "sources": [
+    {
+     "name": "NBC News (AP)",
+     "date": "2026-12-23",
+     "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
+    },
+    {
+     "name": "Yle News",
+     "date": "2026-12-23",
+     "url": "https://yle.fi/a/74-20263893"
+    },
+    {
+     "name": "Xinhua, citing the Finnish Defense Forces",
+     "date": "2026-12-23",
+     "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "NBC News (AP)",
+     "quote": "shot down a suspected drone or missile in Finland’s airspace on Wednesday after it flew in from Russia",
+     "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
+    },
+    {
+     "source": "NBC News (AP)",
+     "quote": "Officials didn’t say whether the object was deployed by Russia or Ukraine",
+     "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
+    },
+    {
+     "source": "Yle News",
+     "quote": "an investigation is ongoing into its exact origins",
+     "url": "https://yle.fi/a/74-20263893"
+    },
+    {
+     "source": "Xinhua, citing the Finnish Defense Forces",
+     "quote": "there was no direct military threat to Finland or its citizens",
+     "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
+    }
+   ],
+   "theater": "Europe",
+   "why": "Zero points for now. Finland confirms the object and the direction it came from, but not what it was or who launched it. If the investigation ties it to the war, it would be small under war spills over.",
+   "gains": "Said by the Finnish air force. Whose was it, and was it off course or sent there?",
+   "use": "Wait for the wreckage and the border guard investigation before believing any claim about who sent it.",
+   "short": "Finland shot down an object that flew in from Russia",
+   "status": "watching"
+  },
+  {
+   "id": "bahrain-strikes-nov-21",
+   "date": "2026-11-21",
+   "grade": "record",
+   "rule": "widens",
+   "size": "medium",
+   "text": "Bahrain said two people were injured in Iranian attacks and a civilian industrial site caught fire. Iran's Revolutionary Guard said it targeted US radars at two air bases there. Bahrain's foreign ministry condemned the attacks.",
+   "sources": [
+    {
+     "name": "Telangana Today (Xinhua)",
+     "date": "2026-11-22",
+     "url": "https://telanganatoday.com/bahrain-says-two-hurt-in-iranian-strikes-condemns-8c1afdb8"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Telangana Today (Xinhua)",
+     "quote": "Bahrain said on Sunday that a Bahraini citizen and a Pakistani resident were injured in Iranian attacks on the kingdom on Saturday.",
+     "url": "https://telanganatoday.com/bahrain-says-two-hurt-in-iranian-strikes-condemns-8c1afdb8"
+    },
+    {
+     "source": "Telangana Today (Xinhua)",
+     "quote": "a civilian industrial facility was targeted, causing a fire at the site",
+     "url": "https://telanganatoday.com/bahrain-says-two-hurt-in-iranian-strikes-condemns-8c1afdb8"
+    },
+    {
+     "source": "Telangana Today (Xinhua)",
+     "quote": "its aerospace force targeted US radars at two air bases in Bahrain in retaliatory missile and drone strikes",
+     "url": "https://telanganatoday.com/bahrain-says-two-hurt-in-iranian-strikes-condemns-8c1afdb8"
+    }
+   ],
+   "theater": "Middle East",
+   "event": "bahrain-strikes-2026-11",
+   "why": "Both Bahrain and Iran's Revolutionary Guard said it happened. We missed this one earlier and added it late. Medium: people hurt and real damage. The other November attacks on Bahrain are the same run and add nothing.",
+   "gains": "Said by Bahrain and by the Revolutionary Guard. What was actually hit, and who has shown it?",
+   "use": "Compare what each side says it aimed at with what was damaged, and look for pictures or an outside monitor.",
+   "short": "Iranian attacks on Bahrain injured two people",
+   "status": "scored",
+   "rail": "Bahrain and Iran both confirmed November attacks on Bahrain. Two people were injured."
+  },
+  {
+   "id": "pakistan-afghanistan-strikes-dec-23",
+   "date": "2026-12-23",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Pakistan struck two sites in eastern Afghanistan and said it killed 19 fighters. The Taliban government said at least 12 people were killed, and that most of the casualties were women and children. The UN mission counted at least 8 civilians killed.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-23",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Pakistani air strikes have killed at least 12 people in Afghanistan",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "killing 19 fighters, including wanted commanders",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "the strikes killed at least 8 civilians and wounded 19 others, including children",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Most of the casualties were women and children",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "the military had carried out targeted attacks at two locations in Afghanistan’s Paktika province",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "In recent months, Pakistan has carried out repeated strikes in Afghanistan",
+     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    }
+   ],
+   "theater": "Asia",
+   "why": "Context, zero points. Pakistan has carried out repeated strikes there in recent months, so this is fighting already running, not a new country joining.",
+   "gains": "Said by both governments and the UN, with different counts. Who was in those houses?",
+   "use": "When the counts differ, put the UN figure beside both sides and note who had people on the ground.",
+   "short": "Pakistan struck eastern Afghanistan again",
+   "status": "context"
+  },
+  {
+   "id": "gulf-iran-direct-talks-dec",
+   "date": "2026-12-18",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Saudi Arabia, Qatar, the United Arab Emirates and Oman are reported to be holding direct talks with Iran. The report rests on people familiar with the talks, not on a government statement.",
+   "sources": [
+    {
+     "name": "Aaj English",
+     "date": "2026-12-18",
+     "url": "https://english.aaj.tv/news/330485420/gulf-states-hold-direct-talks-with-iran-as-us-deal-stalls"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Aaj English",
+     "quote": "Saudi Arabia, Qatar, the United Arab Emirates (UAE) and Oman engaging Iranian officials, according to people familiar with the discussions",
+     "url": "https://english.aaj.tv/news/330485420/gulf-states-hold-direct-talks-with-iran-as-us-deal-stalls"
+    }
+   ],
+   "theater": "Middle East",
+   "why": "Context, zero points. It points toward calm, but no government has put a meeting on the record.",
+   "gains": "Said by unnamed people familiar with the talks. Will any of these governments confirm a meeting?",
+   "use": "Watch for a named minister and a date. That is the step that turns a report into a record.",
+   "short": "Gulf states reported in direct talks with Iran",
+   "status": "context"
   }
  ],
- "checked": "2026-12-22",
- "swept": "2026-12-22"
+ "checked": "2026-12-23",
+ "swept": "2026-12-23"
 };
