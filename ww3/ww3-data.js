@@ -940,11 +940,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -965,6 +965,16 @@ window.WW3 = {
      "name": "The Peninsula Qatar",
      "date": "2026-12-23",
      "url": "https://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal"
+    },
+    {
+     "name": "gCaptain (Reuters), December 24",
+     "date": "2026-12-24",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-24",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
     }
    ],
    "quotes": [
@@ -992,6 +1002,41 @@ window.WW3 = {
      "source": "The Peninsula Qatar",
      "quote": "condemned in the strongest terms the Islamic Republic of Iran's targeting of the liquefied natural gas (LNG) carrier Al Shamal, jointly owned by Qatar Gas Transport Company Limited (Nakilat)",
      "url": "https://thepeninsulaqatar.com/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal"
+    },
+    {
+     "source": "gCaptain (Reuters), December 24",
+     "quote": "Dec 24 (Reuters)",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+     "source": "gCaptain (Reuters), December 24",
+     "quote": "a tanker struck by an unknown projectile while at anchor 22 nautical miles north of Oman’s Sohar",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+     "source": "gCaptain (Reuters), December 24",
+     "quote": "multiple casualties were reported",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "at least two people are missing and three others have been injured",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "an oil tanker carrying 13 Indian crew members came under attack near Oman",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "at least eight Indian crew members had been rescued safely",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "India says at least two people are missing",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
     }
    ],
    "theater": "Middle East",
@@ -1319,7 +1364,7 @@ window.WW3 = {
    "grade": "claim",
    "rule": "widens",
    "size": "big",
-   "text": "A drone strike in southern Iraq killed four people, three of them Iranian. Iran blames the United States. Iraq called it a violation of its sovereignty and ordered an investigation. The US military declined to comment.",
+   "text": "A drone strike in southern Iraq killed four people, three of them Iranian. Iran blames the United States. An unnamed US official told The Jerusalem Post that Washington carried it out, but the US has not confirmed it publicly. Iraq called it a violation of its sovereignty and ordered an investigation.",
    "sources": [
     {
      "name": "Al Jazeera, December 21",
@@ -1330,6 +1375,21 @@ window.WW3 = {
      "name": "Al Jazeera, December 22",
      "date": "2026-12-22",
      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "date": "2026-12-24",
+     "url": "https://www.jpost.com/middle-east/article-919326"
+    },
+    {
+     "name": "Gulf News",
+     "date": "2026-12-24",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "date": "2026-12-22",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
     }
    ],
    "quotes": [
@@ -1352,11 +1412,36 @@ window.WW3 = {
      "source": "Al Jazeera, December 22",
      "quote": "declined a request from Al Jazeera for comment",
      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "quote": "A US official told The Jerusalem Post that Washington carried out the strike",
+     "url": "https://www.jpost.com/middle-east/article-919326"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "the US has not publicly confirmed responsibility",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "quote": "killing a Kataib Hezbollah commander and three Iranians",
+     "url": "https://www.jpost.com/middle-east/article-919326"
+    },
+    {
+     "source": "PBS NewsHour (AP)",
+     "quote": "criminal attack that violated Iraqi sovereignty",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "Tehran blamed Washington for that attack",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
     }
    ],
    "theater": "Middle East",
-   "why": "Zero points for now. Iraq confirms the strike but has not said whose drone it was. If Iraq or the United States says so on the record, it would be big under war spills over.",
-   "gains": "Said by Iran, which blames the United States. What will Iraq's investigation find, and will Washington say anything on the record?",
+   "why": "Zero points for now. Iraq confirms the strike but has not said whose drone it was, and an unnamed official is not on the record. If Iraq or the United States says so by name, it would be big under war spills over.",
+   "gains": "Said by Iran, which blames the United States, and by one unnamed US official. What will Iraq's investigation find, and will Washington say it by name?",
    "use": "Watch for the result of Iraq's investigation. That is what would move this off zero.",
    "short": "Drone strike in Iraq; Iraq has not said whose",
    "status": "watching"
@@ -1467,21 +1552,31 @@ window.WW3 = {
    "text": "North Korea's leader said his country had taken more measures to strengthen its nuclear forces. He gave no details.",
    "sources": [
     {
-     "name": "Euronews",
+     "name": "Al Jazeera",
      "date": "2026-12-22",
-     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
     }
    ],
    "quotes": [
     {
-     "source": "Euronews",
+     "source": "Al Jazeera",
      "quote": "We have taken additional decisive measures for intensifying the national nuclear posture",
-     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
     },
     {
-     "source": "Euronews",
-     "quote": "without elaborating",
-     "url": "https://euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+     "source": "Al Jazeera",
+     "quote": "Kim did not elaborate on the measures",
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "an annual year-end event at which Kim sets the policy direction",
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "The party meeting concluded its four-day run",
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
     }
    ],
    "theater": "Asia",
@@ -1499,7 +1594,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "medium",
-   "text": "A 48-hour Christmas truce between Russia and Ukraine took effect late on December 23, the first of three planned. Russia said it ordered its troops to hold fire along the whole front line. Ukraine said it would keep to the agreement and answer any violation. A heavy Russian attack came just before it.",
+   "text": "A 48-hour Christmas truce between Russia and Ukraine took effect late on December 23, the first of three planned. A day in, both presidents said it was mostly holding. Each side also accuses the other of violations, and Ukraine's president said people were killed and injured near the front. It runs to the end of December 25.",
    "sources": [
     {
      "name": "Xinhua, quoting the Russian Defense Ministry",
@@ -1520,6 +1615,16 @@ window.WW3 = {
      "name": "Kyiv Independent",
      "date": "2026-12-23",
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    },
+    {
+     "name": "BBC News",
+     "date": "2026-12-24",
+     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-24",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
     }
    ],
    "quotes": [
@@ -1562,24 +1667,64 @@ window.WW3 = {
      "source": "Kyiv Independent",
      "quote": "Russia continues its mass missile and drone attack across Ukraine",
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+    },
+    {
+     "source": "BBC News",
+     "quote": "the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations",
+     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+    },
+    {
+     "source": "BBC News",
+     "quote": "there were \"dead and injured\" from smaller drone attacks, shelling and gunfire",
+     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "will run until the end of Friday, December 25",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "both sides have accused the other of committing violations",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "source": "BBC News",
+     "quote": "The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding",
+     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Virtually all the violations have occurred in front-line communities and along the line of contact",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "the ceasefire was largely holding",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "source": "BBC News",
+     "quote": "Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks",
+     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
     }
    ],
    "theater": "Europe",
    "event": "christmas-truce-2026-12",
-   "why": "Both sides agreed to the truce, and its start was reported. Medium, because it covers a whole front line but lasts two days. Whether it held was not yet known when this was checked.",
-   "gains": "Said by both governments. Will the guns stay quiet for the full two days, and who will publish what they see?",
-   "use": "Check when it ends whether both sides say it held, and whether the New Year truce starts on time.",
-   "short": "Christmas truce begins in Ukraine",
+   "why": "Both sides agreed to the truce and both say it is mostly holding. Medium, because it covers a whole front line but lasts two days. It was still running when this was checked.",
+   "gains": "Said by both governments, each counting the other's violations. Who outside the two armies can check those counts?",
+   "use": "Check after it ends whether both sides say it held, and whether the New Year truce starts on time.",
+   "short": "Christmas truce in Ukraine mostly holding, both say",
    "status": "scored",
-   "rail": "A two-day Christmas truce between Russia and Ukraine has begun."
+   "rail": "Both sides say the two-day Christmas truce in Ukraine is mostly holding."
   },
   {
    "id": "finland-shootdown-dec-23",
    "date": "2026-12-23",
-   "grade": "claim",
-   "rule": "widens",
-   "size": "small",
-   "text": "Finland's fighter jets shot down a suspected drone or missile over central Finland. The air force said it flew in from Russia. Finland has not said whether Russia or Ukraine launched it, and is still investigating.",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "text": "Finland's fighter jets shot down a suspected drone or missile over central Finland. The air force said it flew in from Russia. The wreckage has been found. Media reports suggest it was Ukrainian, but Finland has not confirmed that, and its defence minister says no party can be ruled out yet.",
    "sources": [
     {
      "name": "NBC News (AP)",
@@ -1595,6 +1740,11 @@ window.WW3 = {
      "name": "Xinhua, citing the Finnish Defense Forces",
      "date": "2026-12-23",
      "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
+    },
+    {
+     "name": "Ukrainska Pravda, citing Yle",
+     "date": "2026-12-24",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
     }
    ],
    "quotes": [
@@ -1617,14 +1767,29 @@ window.WW3 = {
      "source": "Xinhua, citing the Finnish Defense Forces",
      "quote": "there was no direct military threat to Finland or its citizens",
      "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
+    },
+    {
+     "source": "Ukrainska Pravda, citing Yle",
+     "quote": "has been found in the Finnish town of Pyhäjärvi",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
+    },
+    {
+     "source": "Ukrainska Pravda, citing Yle",
+     "quote": "no party can yet be ruled out",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
+    },
+    {
+     "source": "Ukrainska Pravda, citing Yle",
+     "quote": "the investigation suggests that the object shot down in Finland on 23 December was Ukrainian",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
     }
    ],
    "theater": "Europe",
-   "why": "Zero points for now. Finland confirms the object and the direction it came from, but not what it was or who launched it. If the investigation ties it to the war, it would be small under war spills over.",
-   "gains": "Said by the Finnish air force. Whose was it, and was it off course or sent there?",
-   "use": "Wait for the wreckage and the border guard investigation before believing any claim about who sent it.",
+   "why": "Context, zero points. Finland confirms the object and the direction it came from, but not what it was or who launched it. If the investigation ties it to the war, it can score under war spills over.",
+   "gains": "Said by the Finnish air force and defence minister, with media reports pointing to Ukraine. Whose was it, and was it off course or sent there?",
+   "use": "Wait for the border guard investigation before believing any claim about who sent it.",
    "short": "Finland shot down an object that flew in from Russia",
-   "status": "watching"
+   "status": "context"
   },
   {
    "id": "bahrain-strikes-nov-21",
@@ -1668,55 +1833,65 @@ window.WW3 = {
   },
   {
    "id": "pakistan-afghanistan-strikes-dec-23",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "grade": "context",
    "rule": null,
    "size": null,
-   "text": "Pakistan struck two sites in eastern Afghanistan and said it killed 19 fighters. The Taliban government said at least 12 people were killed, and that most of the casualties were women and children. The UN mission counted at least 8 civilians killed.",
+   "text": "Pakistan struck two sites in eastern Afghanistan and said it killed 19 fighters. The Taliban government said at least 12 people were killed, most of them women and children. The UN mission counted at least eight civilians killed. Afghanistan then said it hit a site inside Pakistan. Pakistan called that claim baseless.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+     "name": "ABC News (AP)",
+     "date": "2026-12-24",
+     "url": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769"
     }
    ],
    "quotes": [
     {
      "source": "Al Jazeera",
-     "quote": "Pakistani air strikes have killed at least 12 people in Afghanistan",
+     "quote": "Pakistani strikes that Afghan officials said killed at least 12 people, most of them women and children",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
     },
     {
      "source": "Al Jazeera",
-     "quote": "killing 19 fighters, including wanted commanders",
+     "quote": "at least eight civilians had been killed and 19 others wounded, including children",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
     },
     {
      "source": "Al Jazeera",
-     "quote": "the strikes killed at least 8 civilians and wounded 19 others, including children",
+     "quote": "it had killed 19 fighters, including wanted commanders, at two locations in Paktika",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
     },
     {
      "source": "Al Jazeera",
-     "quote": "Most of the casualties were women and children",
+     "quote": "Pakistan has attacked Afghanistan repeatedly in recent months",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
     },
     {
-     "source": "Al Jazeera",
-     "quote": "the military had carried out targeted attacks at two locations in Afghanistan’s Paktika province",
-     "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+     "source": "ABC News (AP)",
+     "quote": "it carried out overnight strikes targeting what it described as a Pakistani intelligence facility in northwestern Pakistan",
+     "url": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769"
+    },
+    {
+     "source": "ABC News (AP)",
+     "quote": "dismissed Afghanistan's claim Thursday as “baseless” and “frivolous.”",
+     "url": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769"
     },
     {
      "source": "Al Jazeera",
-     "quote": "In recent months, Pakistan has carried out repeated strikes in Afghanistan",
+     "quote": "The United Nations mission in Afghanistan said",
      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
     }
    ],
    "theater": "Asia",
-   "why": "Context, zero points. Pakistan has carried out repeated strikes there in recent months, so this is fighting already running, not a new country joining.",
-   "gains": "Said by both governments and the UN, with different counts. Who was in those houses?",
+   "why": "Context, zero points. Pakistan has struck there repeatedly in recent months, so this is fighting already running, not a new country joining.",
+   "gains": "Said by both governments and the UN, with different counts. Who was at the sites that were hit?",
    "use": "When the counts differ, put the UN figure beside both sides and note who had people on the ground.",
-   "short": "Pakistan struck eastern Afghanistan again",
+   "short": "Pakistan and Afghanistan trade strike claims",
    "status": "context"
   },
   {
@@ -1746,8 +1921,446 @@ window.WW3 = {
    "use": "Watch for a named minister and a date. That is the step that turns a report into a record.",
    "short": "Gulf states reported in direct talks with Iran",
    "status": "context"
+  },
+  {
+   "id": "stubb-store-putin-call-oct-27",
+   "date": "2026-10-27",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "theater": "Europe",
+   "event": "stubb-store-putin-call-2026-10-27",
+   "status": "scored",
+   "text": "The leaders of Finland and Norway, two NATO members that border Russia, phoned Russia's president to press for talks on ending the war in Ukraine.",
+   "sources": [
+    {
+     "name": "Office of Finland's president",
+     "date": "2026-10-27",
+     "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-10-27",
+     "url": "https://www.aljazeera.com/news/2026/10/27/russia-targets-kyiv-as-finnish-norwegian-leaders-hold-rare-call-with-putin"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Office of Finland's president",
+     "quote": "made a phone call with President of Russia Vladimir Putin on Tuesday 27 October in Helsinki",
+     "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/"
+    },
+    {
+     "source": "Office of Finland's president",
+     "quote": "Finland and Norway border Russia",
+     "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "held a rare direct phone call with Russian President Vladimir Putin on Tuesday",
+     "url": "https://www.aljazeera.com/news/2026/10/27/russia-targets-kyiv-as-finnish-norwegian-leaders-hold-rare-call-with-putin"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "the Kremlin’s readout of the exchange",
+     "url": "https://www.aljazeera.com/news/2026/10/27/russia-targets-kyiv-as-finnish-norwegian-leaders-hold-rare-call-with-putin"
+    },
+    {
+     "source": "Office of Finland's president",
+     "quote": "They also emphasized that the war must end and negotiations resume",
+     "url": "https://www.presidentti.fi/en/president-stubb-and-prime-minister-store-held-a-phone-call-with-president-putin/"
+    }
+   ],
+   "why": "Leaders of two NATO countries spoke directly with Russia's president, and both sides confirmed it. Small under the talks rule. Added late, so it already counts at half.",
+   "gains": "Said by Finland's president's office and the Kremlin. Did the call change anything at the talks that followed?",
+   "use": "When leaders call, read both sides' notes and compare what each one left out.",
+   "short": "Finland and Norway phoned Russia's president",
+   "rail": "The leaders of Finland and Norway spoke with Russia's president by phone."
+  },
+  {
+   "id": "kuwait-drones-dec-24",
+   "date": "2026-12-24",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Kuwait's army said its air defences were intercepting hostile drones. It did not say who sent them, and gave no details of damage or casualties.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "date": "2026-12-24",
+     "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Anadolu Agency",
+     "quote": "The statement did not identify the source of the drones or provide details on casualties or damage",
+     "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
+    },
+    {
+     "source": "Anadolu Agency",
+     "quote": "any explosions heard were caused by air defense systems intercepting incoming threats",
+     "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
+    }
+   ],
+   "why": "Context, zero points. Kuwait confirms the drones but not who launched them, so it is treated like the other drones with no named owner. If Kuwait names a country at war, it can score under war spills over.",
+   "gains": "Said by Kuwait's army. Who launched the drones, and will Kuwait name them as it did earlier in the week?",
+   "use": "Look for a statement from Kuwait's foreign ministry. That is where it named Iran before.",
+   "short": "Kuwait intercepted drones; sender not named"
+  },
+  {
+   "id": "romania-drone-dec-19",
+   "date": "2026-12-19",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "Romanian fighter jets shot down a drone that entered the country's airspace over the Black Sea, a day after ships were hit in Romanian waters. The defence ministry did not say whose drone it was.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-12-19",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Kyiv Independent",
+     "quote": "Our pilots shot down a drone that entered Romanian airspace today!",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "the ministry did not identify the origin of the intercepted drone",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "shot down a drone over the Black Sea on Dec. 19",
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    }
+   ],
+   "why": "Context, zero points. Romania confirms the drone but the page read does not say who launched it. The ship strikes a day earlier are scored on their own.",
+   "gains": "Said by Romania's defence ministry. Whose drone was it, and what did the debris show?",
+   "use": "Keep the two events apart: Romania blamed Russia for the ship strikes, not for this drone.",
+   "short": "Romania shot down a drone; owner not named"
+  },
+  {
+   "id": "sudan-ethiopia-drones-dec-24",
+   "date": "2026-12-24",
+   "grade": "claim",
+   "rule": "widens",
+   "size": "medium",
+   "theater": "Africa",
+   "status": "watching",
+   "text": "Sudan's army says drones crossed from Ethiopia and fired missiles at two border areas on December 22 and 23. Ethiopia's prime minister says no attacks on Sudan will be launched from its territory, and that the paramilitary force fighting Sudan's army has been told to stay clear of the border.",
+   "sources": [
+    {
+     "name": "Mereja",
+     "date": "2026-12-24",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-24",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Mereja",
+     "quote": "a hostile drone crossed the international border from the direction of Ethiopia at 5 p.m. on Tuesday, December 22",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Mereja",
+     "quote": "On Wednesday, December 23, a “strategic” drone crossed from inside Ethiopia",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Mereja",
+     "quote": "has not been independently verified",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Ethiopia would not allow attacks on Sudan from its territory",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Sudan seeks no war with Ethiopia or any other country",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
+    {
+     "source": "Mereja",
+     "quote": "The drone fired four missiles at military and civilian sites in the border town of Basunda",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Mereja",
+     "quote": "fired three missiles toward civilian sites in the Doka border area",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Mereja",
+     "quote": "elements present along the Ethiopian-Sudanese border have been informed to stay clear",
+     "url": "https://mereja.com/index/840772"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "fighting the Sudanese army, to stay away from its borders",
+     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    }
+   ],
+   "why": "Zero points for now. This is one side's account and nobody independent has confirmed it. It could score under war spills over only if it is confirmed that another country's forces took part.",
+   "gains": "Said by Sudan's army and foreign ministry, against Ethiopia's statement. Who flew the drones, and from where?",
+   "use": "Put both statements side by side. An adviser to Sudan's army chief also said Sudan seeks no war with Ethiopia.",
+   "short": "Sudan says drones came from Ethiopia"
+  },
+  {
+   "id": "sudan-ethiopia-border-dec-23",
+   "date": "2026-12-23",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Africa",
+   "status": "context",
+   "text": "Sudan's army is reported to have closed a stretch of about 265 kilometers of its border with Ethiopia and sent reinforcements. We did not find a government statement announcing it.",
+   "sources": [
+    {
+     "name": "SEE News",
+     "date": "2026-12-23",
+     "url": "https://see.news/sudanese-army-seals-265-km-of-ethiopia-border-amid-escalation-fears"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEE News",
+     "quote": "closing a roughly 265-kilometer stretch of the border",
+     "url": "https://see.news/sudanese-army-seals-265-km-of-ethiopia-border-amid-escalation-fears"
+    },
+    {
+     "source": "SEE News",
+     "quote": "deploying military reinforcements",
+     "url": "https://see.news/sudanese-army-seals-265-km-of-ethiopia-border-amid-escalation-fears"
+    },
+    {
+     "source": "SEE News",
+     "quote": "to secure its eastern border with Ethiopia",
+     "url": "https://see.news/sudanese-army-seals-265-km-of-ethiopia-border-amid-escalation-fears"
+    }
+   ],
+   "why": "Context, zero points. The report names no official, no order and no crossing. A closure to a rival for security reasons, announced by Sudan's government, could score under border shut.",
+   "gains": "Said by news reports, with no named official on the page we read. Is there an order, and which crossings does it cover?",
+   "use": "Look for the order itself, and for whether people can still cross at the main road.",
+   "short": "Sudan reported to have shut part of a border"
+  },
+  {
+   "id": "moldova-warhead-dec-23",
+   "date": "2026-12-23",
+   "grade": "context",
+   "theater": "Europe",
+   "status": "context",
+   "text": "Moldovan police found drone wreckage in a field and, about 200 meters away, a warhead of about 90 kilograms. Specialists destroyed it safely. The police statement, as reported, does not say whose drone it was.",
+   "sources": [
+    {
+     "name": "Ukrainska Pravda, quoting Moldovan police",
+     "date": "2026-12-24",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069279/"
+    },
+    {
+     "name": "LIGA.net",
+     "date": "2026-12-24",
+     "url": "https://news.liga.net/en/war/news/thermobaric-warhead-found-near-drone-wreckage-in-moldova---photos"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Ukrainska Pravda, quoting Moldovan police",
+     "quote": "at a distance of approximately 200 m from where the object was found, an explosive element with a total mass of about 90 kg",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069279/"
+    },
+    {
+     "source": "LIGA.net",
+     "quote": "successfully carried out a controlled detonation of an explosive device",
+     "url": "https://news.liga.net/en/war/news/thermobaric-warhead-found-near-drone-wreckage-in-moldova---photos"
+    },
+    {
+     "source": "Ukrainska Pravda, quoting Moldovan police",
+     "quote": "several pieces of an unmanned aerial vehicle were discovered in a ploughed field",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069279/"
+    },
+    {
+     "source": "LIGA.net",
+     "quote": "a thermobaric warhead weighing approximately 90 kg was found about 200 meters from the site",
+     "url": "https://news.liga.net/en/war/news/thermobaric-warhead-found-near-drone-wreckage-in-moldova---photos"
+    },
+    {
+     "source": "LIGA.net",
+     "quote": "The police urged citizens not to approach the area",
+     "url": "https://news.liga.net/en/war/news/thermobaric-warhead-found-near-drone-wreckage-in-moldova---photos"
+    },
+    {
+     "source": "LIGA.net",
+     "quote": "to follow the authorities' instructions",
+     "url": "https://news.liga.net/en/war/news/thermobaric-warhead-found-near-drone-wreckage-in-moldova---photos"
+    }
+   ],
+   "why": "Context, zero points. The pages read do not show the government saying whose drone it was. The December drone sighting in Moldova was treated the same way.",
+   "gains": "Said by Moldovan police. Whose drone was it, and will the government say so by name?",
+   "use": "If you ever see wreckage like this, do not touch it, keep away and follow the authorities' instructions. That is what the police asked.",
+   "short": "Drone wreckage and a warhead found in Moldova",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "armenia-turkey-roadmap-dec-17",
+   "date": "2026-12-17",
+   "grade": "context",
+   "theater": "Europe",
+   "status": "context",
+   "text": "Armenia's prime minister said Armenia and Turkey have agreed on a roadmap for opening their closed border. He gave no date.",
+   "sources": [
+    {
+     "name": "MassisPost",
+     "date": "2026-12-18",
+     "url": "https://massispost.com/2026/12/armenia-and-turkey-have-agreed-on-roadmap-for-border-opening-pashinyan-says/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "MassisPost",
+     "quote": "have already agreed on a roadmap and framework for opening their shared border",
+     "url": "https://massispost.com/2026/12/armenia-and-turkey-have-agreed-on-roadmap-for-border-opening-pashinyan-says/"
+    },
+    {
+     "source": "MassisPost",
+     "quote": "without specifying a timeframe",
+     "url": "https://massispost.com/2026/12/armenia-and-turkey-have-agreed-on-roadmap-for-border-opening-pashinyan-says/"
+    }
+   ],
+   "why": "Context, zero points. It points toward calm, but the border has not opened yet, so there is nothing to score.",
+   "gains": "Said by Armenia's prime minister. What does Turkey say, and when would the first crossing open?",
+   "use": "Watch for people and goods actually crossing. A plan or a date is not yet an open border.",
+   "short": "Armenia and Turkey agree a border roadmap",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "ukraine-bodies-returned-dec-23",
+   "date": "2026-12-23",
+   "grade": "context",
+   "theater": "Europe",
+   "status": "context",
+   "text": "Ukraine received 251 bodies that Russia says are those of Ukrainian soldiers. Ukraine's president discussed preparations for a new prisoner exchange of up to 700 people.",
+   "sources": [
+    {
+     "name": "UNITED24 Media",
+     "date": "2026-12-23",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "UNITED24 Media",
+     "quote": "recovered the bodies of 251 deceased individuals",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    },
+    {
+     "source": "UNITED24 Media",
+     "quote": "the Russian side claims that the repatriated bodies belong to Ukrainian military personnel",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    },
+    {
+     "source": "UNITED24 Media",
+     "quote": "a new prisoner exchange between Ukraine and Russia involving up to 700 people",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    },
+    {
+     "source": "UNITED24 Media",
+     "quote": "to discuss preparations for a new prisoner exchange",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    },
+    {
+     "source": "UNITED24 Media",
+     "quote": "Ukrainian President Volodymyr Zelenskyy held a phone conversation with Pope Leo XIV",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-brings-home-251-fallen-defenders-in-latest-repatriation-operation-25533"
+    }
+   ],
+   "why": "Context, zero points. Returning the dead is not a prisoner exchange, and the next exchange has not happened yet.",
+   "gains": "Said by Ukraine's prisoner of war office. When will the next exchange take place?",
+   "use": "Watch for both sides confirming the same numbers on the same day.",
+   "short": "Ukraine received 251 bodies; next swap discussed",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "iraq-militia-vehicles-dec-24",
+   "date": "2026-12-24",
+   "grade": "unproven",
+   "theater": "Middle East",
+   "status": "context",
+   "claim": "An outlet linked to Iran's Revolutionary Guard says a US drone hit two militia vehicles in Iraq.",
+   "text": "At least five people were reported killed when two vehicles of an Iran-backed militia burned south of Baghdad. A US official denied a US strike. Iraqi security authorities found no evidence of an airstrike.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "date": "2026-12-24",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Gulf News",
+     "quote": "at least five people were killed on Thursday in an attack on two vehicles",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "American forces were not responsible",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "two vehicles caught fire near an oil pipeline but found no evidence that an airstrike had taken place",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "an outlet linked to Iran's Islamic Revolutionary Guard Corps (IRGC) Quds Force, which blamed a US drone for the incident",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "the cause of the incident had not been established",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "belonging to Iraq's Iran-backed Kataib Hezbollah in Jurf al-Sakhar",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "Gulf News",
+     "quote": "south of Baghdad",
+     "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    }
+   ],
+   "why": "Unproven, zero points. The accounts conflict and the cause has not been established.",
+   "gains": "Said by an outlet linked to Iran's Revolutionary Guard, against a US official and Iraqi authorities. What caused the fire?",
+   "use": "Wait for Iraq's finding before sharing any version. Keep this apart from the strike on December 21.",
+   "derived": [
+    "December 21 is the date of the earlier Iraq fact on this meter"
+   ],
+   "short": "Militia vehicles burned in Iraq; cause not known",
+   "rule": null,
+   "size": null
   }
  ],
- "checked": "2026-12-23",
- "swept": "2026-12-23"
+ "checked": "2026-12-24",
+ "swept": "2026-12-24"
 };
