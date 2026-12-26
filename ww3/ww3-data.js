@@ -940,11 +940,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -975,6 +975,16 @@ window.WW3 = {
      "name": "Al Jazeera",
      "date": "2026-12-24",
      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "name": "Yahoo News (Investing.com)",
+     "date": "2026-12-25",
+     "url": "https://www.yahoo.com/news/world/articles/projectile-strikes-tanker-off-saudi-170402853.html"
+    },
+    {
+     "name": "Shafaq News",
+     "date": "2026-12-25",
+     "url": "https://shafaq.com/en/World/UKMTO-Tanker-hit-off-Saudi-Arabia-s-Jubail"
     }
    ],
    "quotes": [
@@ -1037,6 +1047,21 @@ window.WW3 = {
      "source": "Al Jazeera",
      "quote": "India says at least two people are missing",
      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "source": "Yahoo News (Investing.com)",
+     "quote": "A projectile struck a tanker 66 nautical miles off Al Jubail, Saudi Arabia, on Friday, causing a fire that was later extinguished",
+     "url": "https://www.yahoo.com/news/world/articles/projectile-strikes-tanker-off-saudi-170402853.html"
+    },
+    {
+     "source": "Yahoo News (Investing.com)",
+     "quote": "All crew members were safe",
+     "url": "https://www.yahoo.com/news/world/articles/projectile-strikes-tanker-off-saudi-170402853.html"
+    },
+    {
+     "source": "Shafaq News",
+     "quote": "20261225-UKMTO_WARNING_270_26",
+     "url": "https://shafaq.com/en/World/UKMTO-Tanker-hit-off-Saudi-Arabia-s-Jubail"
     }
    ],
    "theater": "Middle East",
@@ -1046,7 +1071,10 @@ window.WW3 = {
    "short": "Repeated strikes on tankers near Hormuz",
    "status": "scored",
    "event": "hormuz-strikes-2026-12",
-   "rail": "Tankers were struck again and again near the Strait of Hormuz."
+   "rail": "Tankers were struck again and again near the Strait of Hormuz.",
+   "derived": [
+    "December 25 is the Friday on the maritime office's warning"
+   ]
   },
   {
    "id": "lilac-sunk-djibouti-dec-16",
@@ -1364,7 +1392,7 @@ window.WW3 = {
    "grade": "claim",
    "rule": "widens",
    "size": "big",
-   "text": "A drone strike in southern Iraq killed four people, three of them Iranian. Iran blames the United States. An unnamed US official told The Jerusalem Post that Washington carried it out, but the US has not confirmed it publicly. Iraq called it a violation of its sovereignty and ordered an investigation.",
+   "text": "A drone strike in southern Iraq killed four people, three of them Iranian. Iran blames the United States. An unnamed US official told The Jerusalem Post that Washington carried it out, and Axios reported the same from a US official, but the US has not confirmed it publicly. Iraq called it a violation of its sovereignty and ordered an investigation.",
    "sources": [
     {
      "name": "Al Jazeera, December 21",
@@ -1390,6 +1418,11 @@ window.WW3 = {
      "name": "PBS NewsHour (AP)",
      "date": "2026-12-22",
      "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+    },
+    {
+     "name": "The Spokesman-Review (Reuters)",
+     "date": "2026-12-25",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
     }
    ],
    "quotes": [
@@ -1437,11 +1470,16 @@ window.WW3 = {
      "source": "Gulf News",
      "quote": "Tehran blamed Washington for that attack",
      "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "Axios cited a US official as saying the US carried out a strike on Monday in southern Iraq",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
     }
    ],
    "theater": "Middle East",
    "why": "Zero points for now. Iraq confirms the strike but has not said whose drone it was, and an unnamed official is not on the record. If Iraq or the United States says so by name, it would be big under war spills over.",
-   "gains": "Said by Iran, which blames the United States, and by one unnamed US official. What will Iraq's investigation find, and will Washington say it by name?",
+   "gains": "Said by Iran, which blames the United States, and by two news outlets that each cite an unnamed US official. What will Iraq's investigation find, and will Washington say it by name?",
    "use": "Watch for the result of Iraq's investigation. That is what would move this off zero.",
    "short": "Drone strike in Iraq; Iraq has not said whose",
    "status": "watching"
@@ -1594,7 +1632,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "medium",
-   "text": "A 48-hour Christmas truce between Russia and Ukraine took effect late on December 23, the first of three planned. A day in, both presidents said it was mostly holding. Each side also accuses the other of violations, and Ukraine's president said people were killed and injured near the front. It runs to the end of December 25.",
+   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and missiles were fired at Kyiv about an hour after it ended. Two more truces are planned, for New Year and Orthodox Christmas.",
    "sources": [
     {
      "name": "Xinhua, quoting the Russian Defense Ministry",
@@ -1607,24 +1645,24 @@ window.WW3 = {
      "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
     },
     {
-     "name": "Daily Prabhat (ANI)",
-     "date": "2026-12-24",
-     "url": "https://www.dailyprabhat.com/russia-ukraine-christmas-ceasefire-takes-effect-till-december-26-trump-hails-it-as-longest-holiday-pause/"
-    },
-    {
      "name": "Kyiv Independent",
      "date": "2026-12-23",
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
     },
     {
-     "name": "BBC News",
-     "date": "2026-12-24",
-     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+     "name": "RTÉ News",
+     "date": "2026-12-25",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
     },
     {
-     "name": "Al Jazeera",
-     "date": "2026-12-24",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     "name": "NBC News",
+     "date": "2026-12-25",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+    },
+    {
+     "name": "CBS News",
+     "date": "2026-12-25",
+     "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     }
    ],
    "quotes": [
@@ -1654,11 +1692,6 @@ window.WW3 = {
      "url": "https://www.ukrinform.net/rubric-polytics/4198393-ukraine-ready-for-ceasefire-will-respond-in-kind-to-any-russian-violations-zelensky.html"
     },
     {
-     "source": "Daily Prabhat (ANI)",
-     "quote": "The Christmas ceasefire between Russia and Ukraine has officially taken effect",
-     "url": "https://www.dailyprabhat.com/russia-ukraine-christmas-ceasefire-takes-effect-till-december-26-trump-hails-it-as-longest-holiday-pause/"
-    },
-    {
      "source": "Kyiv Independent",
      "quote": "set to begin at 11:01 p.m. Kyiv time on Dec. 23 and last for 48 hours",
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
@@ -1669,62 +1702,62 @@ window.WW3 = {
      "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
     },
     {
-     "source": "BBC News",
-     "quote": "the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations",
-     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+     "source": "RTÉ News",
+     "quote": "A 48-hour Christmas truce between Russia and Ukraine has ended",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
     },
     {
-     "source": "BBC News",
-     "quote": "there were \"dead and injured\" from smaller drone attacks, shelling and gunfire",
-     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+     "source": "RTÉ News",
+     "quote": "with Russia rejecting Ukrainian and European calls for it to be extended",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
     },
     {
-     "source": "Al Jazeera",
-     "quote": "will run until the end of Friday, December 25",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     "source": "RTÉ News",
+     "quote": "with the second and third scheduled for New Year's Eve and Orthodox Christmas in January",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
     },
     {
-     "source": "Al Jazeera",
-     "quote": "both sides have accused the other of committing violations",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     "source": "RTÉ News",
+     "quote": "Russian strikes had killed two people in the frontline Donetsk region",
+     "url": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
     },
     {
-     "source": "BBC News",
-     "quote": "The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding",
-     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+     "source": "NBC News",
+     "quote": "Ukraine and Russia said the Christmas truce largely held, with no reports of major assaults, despite both sides accusing the other of violating the two-day ceasefire",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     },
     {
-     "source": "Al Jazeera",
-     "quote": "Virtually all the violations have occurred in front-line communities and along the line of contact",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     "source": "NBC News",
+     "quote": "Dec. 25, 2026",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     },
     {
-     "source": "Al Jazeera",
-     "quote": "the ceasefire was largely holding",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+     "source": "CBS News",
+     "quote": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire",
+     "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     },
     {
-     "source": "BBC News",
-     "quote": "Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks",
-     "url": "https://www.bbc.com/news/articles/cmvggevxrdzno"
+     "source": "CBS News",
+     "quote": "about an hour after the 48-hour truce had finished",
+     "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     }
    ],
    "theater": "Europe",
    "event": "christmas-truce-2026-12",
-   "why": "Both sides agreed to the truce and both say it is mostly holding. Medium, because it covers a whole front line but lasts two days. It was still running when this was checked.",
-   "gains": "Said by both governments, each counting the other's violations. Who outside the two armies can check those counts?",
-   "use": "Check after it ends whether both sides say it held, and whether the New Year truce starts on time.",
-   "short": "Christmas truce in Ukraine mostly holding, both say",
+   "why": "Both sides agreed to the truce and both said it largely held. Medium, because it covered a whole front line but lasted two days. It has now ended. The strikes that followed are fighting inside a war already running, so they are not scored.",
+   "gains": "Said by both governments, each counting the other's violations. Who outside the two armies can check those counts, and why was it not extended?",
+   "use": "Watch whether the New Year truce starts on time. That is the next test of the same agreement.",
+   "short": "Christmas truce in Ukraine largely held, then ended",
    "status": "scored",
-   "rail": "Both sides say the two-day Christmas truce in Ukraine is mostly holding."
+   "rail": "The two-day Christmas truce in Ukraine largely held, both sides said. It has now ended."
   },
   {
    "id": "finland-shootdown-dec-23",
    "date": "2026-12-23",
-   "grade": "context",
-   "rule": null,
-   "size": null,
-   "text": "Finland's fighter jets shot down a suspected drone or missile over central Finland. The air force said it flew in from Russia. The wreckage has been found. Media reports suggest it was Ukrainian, but Finland has not confirmed that, and its defence minister says no party can be ruled out yet.",
+   "grade": "record",
+   "rule": "widens",
+   "size": "small",
+   "text": "Finland's president said the object its fighter jets shot down on December 23 was highly likely a Russian cruise missile carrying explosives. It had flown in from Russia. He said there was no reason to believe it was a deliberate act against Finland. Russia's spokesperson said he would not comment before a proper investigation.",
    "sources": [
     {
      "name": "NBC News (AP)",
@@ -1732,19 +1765,19 @@ window.WW3 = {
      "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
     },
     {
-     "name": "Yle News",
-     "date": "2026-12-23",
-     "url": "https://yle.fi/a/74-20263893"
-    },
-    {
-     "name": "Xinhua, citing the Finnish Defense Forces",
-     "date": "2026-12-23",
-     "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
-    },
-    {
      "name": "Ukrainska Pravda, citing Yle",
      "date": "2026-12-24",
      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
+    },
+    {
+     "name": "Yahoo News (Reuters)",
+     "date": "2026-12-25",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "name": "RTÉ News",
+     "date": "2026-12-25",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
     }
    ],
    "quotes": [
@@ -1754,42 +1787,49 @@ window.WW3 = {
      "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
     },
     {
-     "source": "NBC News (AP)",
-     "quote": "Officials didn’t say whether the object was deployed by Russia or Ukraine",
-     "url": "https://www.nbcnews.com/world/europe/finnish-fighter-jets-shoot-suspected-drone-missile-countrys-airspace-rcna616188"
-    },
-    {
-     "source": "Yle News",
-     "quote": "an investigation is ongoing into its exact origins",
-     "url": "https://yle.fi/a/74-20263893"
-    },
-    {
-     "source": "Xinhua, citing the Finnish Defense Forces",
-     "quote": "there was no direct military threat to Finland or its citizens",
-     "url": "https://english.news.cn/20261224/c6c14340ada24187ba9934932b398768/c.html"
-    },
-    {
-     "source": "Ukrainska Pravda, citing Yle",
-     "quote": "has been found in the Finnish town of Pyhäjärvi",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
-    },
-    {
-     "source": "Ukrainska Pravda, citing Yle",
-     "quote": "no party can yet be ruled out",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
-    },
-    {
      "source": "Ukrainska Pravda, citing Yle",
      "quote": "the investigation suggests that the object shot down in Finland on 23 December was Ukrainian",
      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "an object it shot down in its airspace two days ago was \"highly likely\" to have been a Russian cruise missile",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "There was no immediate comment from Moscow",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "was highly likely a Russian Kh-101 cruise missile and it contained explosives",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "no reason to believe that this was a deliberate directed act against Finland",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "that occurred on 23 December",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "Kremlin spokesperson Dmitry Peskov said yesterday he would not comment \"until a proper investigation has been conducted\"",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
     }
    ],
    "theater": "Europe",
-   "why": "Context, zero points. Finland confirms the object and the direction it came from, but not what it was or who launched it. If the investigation ties it to the war, it can score under war spills over.",
-   "gains": "Said by the Finnish air force and defence minister, with media reports pointing to Ukraine. Whose was it, and was it off course or sent there?",
-   "use": "Wait for the border guard investigation before believing any claim about who sent it.",
-   "short": "Finland shot down an object that flew in from Russia",
-   "status": "context"
+   "why": "Finland is not in that war, and its president put the finding on the record, worded as highly likely. No one was reported hurt on the pages read: small. Earlier media reports had pointed to Ukraine, so this item waited at zero until Finland spoke.",
+   "gains": "Said by Finland's president and air force. Russia has not given its own account. How did the missile come to fly over Finland, and what will the investigation publish?",
+   "use": "Keep both halves of what Finland said: highly likely a Russian missile, and no reason to believe it was deliberate.",
+   "short": "Finland: downed object highly likely a Russian missile",
+   "status": "scored",
+   "event": "finland-missile-2026-12-23",
+   "rail": "Finland says the object it shot down was highly likely a Russian missile; no sign it was deliberate."
   },
   {
    "id": "bahrain-strikes-nov-21",
@@ -1985,30 +2025,68 @@ window.WW3 = {
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "Kuwait's army said its air defences were intercepting hostile drones. It did not say who sent them, and gave no details of damage or casualties.",
+   "text": "Kuwait's foreign ministry said the December 24 drone attacks on its territory were launched from Iraq by armed groups. An Iran-backed Iraqi militia, Kataib Hezbollah, then said it had targeted a US base in Kuwait. Kuwait's army said it was intercepting the drones.",
    "sources": [
     {
      "name": "Anadolu Agency",
      "date": "2026-12-24",
      "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
+    },
+    {
+     "name": "The Spokesman-Review (Reuters)",
+     "date": "2026-12-25",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "name": "CP24 (AP)",
+     "date": "2026-12-25",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
     }
    ],
    "quotes": [
     {
      "source": "Anadolu Agency",
-     "quote": "The statement did not identify the source of the drones or provide details on casualties or damage",
+     "quote": "any explosions heard were caused by air defense systems intercepting incoming threats",
      "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
     },
     {
-     "source": "Anadolu Agency",
-     "quote": "any explosions heard were caused by air defense systems intercepting incoming threats",
-     "url": "https://www.aa.com.tr/en/middle-east/kuwait-s-air-defenses-engage-hostile-drones-army/4170277"
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "drone attacks on the Gulf state had been launched from Iraqi territory by armed groups and militias",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "said on Friday it attacked a US base in Kuwait on Thursday",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "urged the Iraqi government to take measures to halt such attacks",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "he set a deadline ordering Kataib Hezbollah fighters to withdraw from their stronghold in Jurf al-Sakhar...disarm and disband",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "source": "The Spokesman-Review (Reuters)",
+     "quote": "Tehran-backed Iraqi militias have claimed responsibility for attacks on several US bases in the region in solidarity with Iran since the war began",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/iran-backed-iraq-militia-says-it-attacked-us-base-/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "giving no details on location or any damage or casualties",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
     }
    ],
-   "why": "Context, zero points. Kuwait confirms the drones but not who launched them, so it is treated like the other drones with no named owner. If Kuwait names a country at war, it can score under war spills over.",
-   "gains": "Said by Kuwait's army. Who launched the drones, and will Kuwait name them as it did earlier in the week?",
-   "use": "Look for a statement from Kuwait's foreign ministry. That is where it named Iran before.",
-   "short": "Kuwait intercepted drones; sender not named"
+   "why": "Context, zero points. The rule asks for a drone from a country at war. Kuwait named armed groups in Iraq, not Iraq's government, and Iraq is not one of the countries fighting this war. No damage or injury was reported on the pages read.",
+   "gains": "Said by Kuwait's foreign ministry and by the militia itself. Can Iraq's government, which set the group a deadline to disarm, stop attacks from its territory?",
+   "use": "Watch what Iraq's government does next, since Kuwait has asked it to stop the launches.",
+   "short": "Kuwait: drones came from Iraq; a militia claims it",
+   "derived": [
+    "December 24 is the Thursday the attack took place, the evening before Kuwait's Friday statement"
+   ]
   },
   {
    "id": "romania-drone-dec-19",
@@ -2305,12 +2383,17 @@ window.WW3 = {
    "theater": "Middle East",
    "status": "context",
    "claim": "An outlet linked to Iran's Revolutionary Guard says a US drone hit two militia vehicles in Iraq.",
-   "text": "At least five people were reported killed when two vehicles of an Iran-backed militia burned south of Baghdad. A US official denied a US strike. Iraqi security authorities found no evidence of an airstrike.",
+   "text": "At least five people were reported killed when two vehicles of an Iran-backed militia burned south of Baghdad. A US official denied a US strike. Iraqi security authorities found no evidence of an airstrike. Two militia officials told AP it was a strike.",
    "sources": [
     {
      "name": "Gulf News",
      "date": "2026-12-24",
      "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "name": "CP24 (AP)",
+     "date": "2026-12-25",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
     }
    ],
    "quotes": [
@@ -2348,6 +2431,16 @@ window.WW3 = {
      "source": "Gulf News",
      "quote": "south of Baghdad",
      "url": "https://gulfnews.com/world/mena/us-denies-striking-iran-backed-militia-vehicles-in-iraq-as-five-die-1.500795630"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "A strike in Iraq on Thursday targeted vehicles belonging to Kataib Hezbollah southwest of Baghdad",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "two Iraqi militia officials told The Associated Press",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
     }
    ],
    "why": "Unproven, zero points. The accounts conflict and the cause has not been established.",
@@ -2359,8 +2452,217 @@ window.WW3 = {
    "short": "Militia vehicles burned in Iraq; cause not known",
    "rule": null,
    "size": null
+  },
+  {
+   "id": "finland-aircraft-dec-25",
+   "date": "2026-12-25",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "Finland's defence ministry said a Russian military aircraft is suspected of entering its airspace over the Gulf of Finland. An investigation has started.",
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters)",
+     "date": "2026-12-25",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "name": "RTÉ News",
+     "date": "2026-12-25",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "a Russian military aircraft was suspected of violating Finnish airspace on Friday evening, one of several such incidents in recent years",
+     "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "The intrusion, over the Gulf of Finland, off Porvoo near Helsinki",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "RTÉ News",
+     "quote": "We take the suspected territorial violation seriously and an investigation has been initiated immediately",
+     "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    }
+   ],
+   "why": "Context, zero points. The aircraft is suspected, not confirmed, and the pages read report nothing landing or being hit. It is a separate event from the missile shot down two days earlier.",
+   "gains": "Said by Finland's defence minister. What will the investigation show, and what does Russia say?",
+   "use": "Treat suspected as suspected. Look for Finland's finding on the aircraft and how long it was inside.",
+   "short": "Finland suspects a Russian aircraft entered its airspace"
+  },
+  {
+   "id": "ras-issa-port-dec-25",
+   "date": "2026-12-25",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Yemen's Houthis said a strike on the Ras Issa oil port killed two people and wounded 10, and blamed Saudi Arabia. There was no immediate Saudi comment. AP could not verify the claims.",
+   "sources": [
+    {
+     "name": "CP24 (AP)",
+     "date": "2026-12-25",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CP24 (AP)",
+     "quote": "The Houthi-run Al-Masirah TV said",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "spokesperson for the Houthi-run Health Ministry",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "two people were killed and 10 others wounded",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "He blamed Saudi Arabia for the attack. There was no immediate Saudi comment.",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "could not independently verify the claims",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "Ras Issa port, an oil terminal on the Red Sea",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    },
+    {
+     "source": "CP24 (AP)",
+     "quote": "who have been fighting the Saudi-backed coalition",
+     "url": "https://www.cp24.com/news/world/2026/12/25/an-iran-backed-militia-in-iraq-claims-it-targeted-a-us-base-in-kuwait-and-other-mideast-news/"
+    }
+   ],
+   "why": "Context, zero points. This is fighting inside a war already running, and one side's account. Red Sea ship strikes are already counted once on this meter.",
+   "gains": "Said by the Houthi-run health ministry and television. Does the Saudi-led coalition confirm any part in it?",
+   "use": "Wait for the coalition's account or an outside monitor before settling on who was hit.",
+   "short": "Houthis say a strike on an oil port killed two"
+  },
+  {
+   "id": "rubio-wang-call-nov-11",
+   "date": "2026-11-11",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "theater": "Asia",
+   "status": "scored",
+   "event": "rubio-wang-call-2026-11-11",
+   "text": "The US secretary of state and China's foreign minister spoke by phone on November 11 about the two presidents' coming visits. The US said they agreed on the importance of leader-level talks on peace and denuclearization. China's own account did not mention denuclearization.",
+   "sources": [
+    {
+     "name": "Yahoo News Canada (Reuters)",
+     "date": "2026-11-11",
+     "url": "https://ca.news.yahoo.com/chinas-foreign-minister-holds-call-152849963.html"
+    },
+    {
+     "name": "China Daily Asia",
+     "date": "2026-11-11",
+     "url": "https://www.chinadailyasia.com/hk/article/642588"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News Canada (Reuters)",
+     "quote": "Nov 11 (Reuters) - US Secretary of State Marco Rubio and Chinese Foreign Minister Wang Yi agreed on Wednesday on the importance of leader-level talks to advance peace and denuclearization",
+     "url": "https://ca.news.yahoo.com/chinas-foreign-minister-holds-call-152849963.html"
+    },
+    {
+     "source": "Yahoo News Canada (Reuters)",
+     "quote": "Rubio spoke in a call with Wang Yi to discuss US President Donald Trump's travel to the APEC summit in China next week and Chinese President Xi Jinping's visit to Florida",
+     "url": "https://ca.news.yahoo.com/chinas-foreign-minister-holds-call-152849963.html"
+    },
+    {
+     "source": "Yahoo News Canada (Reuters)",
+     "quote": "made no mention of talks on denuclearization",
+     "url": "https://ca.news.yahoo.com/chinas-foreign-minister-holds-call-152849963.html"
+    },
+    {
+     "source": "China Daily Asia",
+     "quote": "Wang made the remarks during a phone conversation with US Secretary of State Marco Rubio",
+     "url": "https://www.chinadailyasia.com/hk/article/642588"
+    },
+    {
+     "source": "China Daily Asia",
+     "quote": "The call was positive and constructive, said the statement",
+     "url": "https://www.chinadailyasia.com/hk/article/642588"
+    }
+   ],
+   "why": "Ministers of two rival powers talked directly, and both governments published an account: small. We missed this one earlier and added it late.",
+   "gains": "Said by the US State Department and China's foreign ministry, in accounts that differ. Why does only one side mention denuclearization?",
+   "use": "When two governments describe the same call, read both accounts and note what only one of them says.",
+   "short": "US and Chinese foreign ministers spoke by phone",
+   "rail": "The US and Chinese foreign ministers spoke by phone. Both sides published an account."
+  },
+  {
+   "id": "lithuania-border-troops-dec-01",
+   "date": "2026-12-01",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "Lithuania added soldiers along its border with Russia's Kaliningrad region toward the end of November, then ended that mission on December 1. Its president said the same week that more units would be sent. Its defence minister said the soldiers can return at any time.",
+   "sources": [
+    {
+     "name": "REFORM.news",
+     "date": "2026-12-04",
+     "url": "https://reform.news/en/lithuania-withdraws-troops-from-border-with-russia/amp/"
+    },
+    {
+     "name": "Meduza",
+     "date": "2026-12-02",
+     "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "REFORM.news",
+     "quote": "ended the deployment of military personnel near the border with Russia's Kaliningrad Region on 1 December",
+     "url": "https://reform.news/en/lithuania-withdraws-troops-from-border-with-russia/amp/"
+    },
+    {
+     "source": "REFORM.news",
+     "quote": "Towards the end of November, the troop deployment was reinforced, so to speak, along the Kaliningrad border",
+     "url": "https://reform.news/en/lithuania-withdraws-troops-from-border-with-russia/amp/"
+    },
+    {
+     "source": "REFORM.news",
+     "quote": "The soldiers can be brought back at any time when necessary",
+     "url": "https://reform.news/en/lithuania-withdraws-troops-from-border-with-russia/amp/"
+    },
+    {
+     "source": "Meduza",
+     "quote": "Lithuania will send more forces to its border with Russia's Kaliningrad region",
+     "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats"
+    },
+    {
+     "source": "Meduza",
+     "quote": "We're moving immediately to step up border security and deploy the necessary military units to the region",
+     "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats"
+    }
+   ],
+   "why": "Context, zero points. The move up to the border is dated only to late November and the end of the mission to December 1, so the two cannot be scored fairly side by side. Scoring only the pullback would tell half of it.",
+   "gains": "Said by Lithuania's president and its defence minister. Are extra soldiers at that border now, or not?",
+   "use": "Look for the defence ministry's current orders. A move and its reversal should be read together.",
+   "short": "Lithuania sent troops to a border, then ended it"
   }
  ],
- "checked": "2026-12-24",
- "swept": "2026-12-24"
+ "checked": "2026-12-25",
+ "swept": "2026-12-25"
 };
