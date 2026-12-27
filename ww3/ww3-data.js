@@ -701,7 +701,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "small",
-   "text": "Ukraine and Russia exchanged 500 prisoners of war from each side, in the first stage of a larger swap.",
+   "text": "Ukraine and Russia exchanged prisoners of war over two days, December 15 and 16. Ukraine brought back 1,002 people. Another 700 from each side were planned to follow by the end of the year.",
    "sources": [
     {
      "name": "NPR",
@@ -712,6 +712,11 @@ window.WW3 = {
      "name": "Kyiv Independent",
      "date": "2026-12-16",
      "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    },
+    {
+     "name": "Yahoo News, December 23",
+     "date": "2026-12-23",
+     "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
     }
    ],
    "quotes": [
@@ -724,6 +729,21 @@ window.WW3 = {
      "source": "Kyiv Independent",
      "quote": "Ukraine and Russia had reached preliminary agreements on another exchange involving around 700 people by the end of December.",
      "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
+    },
+    {
+     "source": "Yahoo News, December 23",
+     "quote": "On 15-16 December, two stages of a large-scale prisoner swap between Ukraine and Russia took place",
+     "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
+    },
+    {
+     "source": "Yahoo News, December 23",
+     "quote": "Ukraine brought back 1,002 defenders (500 on the first day and 502 on the second)",
+     "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
+    },
+    {
+     "source": "Yahoo News, December 23",
+     "quote": "another 700 prisoners of war from each side were planned to be exchanged by the end of 2026",
+     "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
     }
    ],
    "theater": "Europe",
@@ -733,7 +753,7 @@ window.WW3 = {
    "short": "Russia and Ukraine exchanged prisoners again",
    "status": "scored",
    "event": "pow-swap-2026-12",
-   "rail": "Russia and Ukraine exchanged prisoners, the first stage of a larger swap."
+   "rail": "Russia and Ukraine exchanged prisoners of war over two days in December."
   },
   {
    "id": "border-talks-dec-16",
@@ -1632,7 +1652,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "medium",
-   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and missiles were fired at Kyiv about an hour after it ended. Two more truces are planned, for New Year and Orthodox Christmas.",
+   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and missiles hit Kyiv shortly after it ended. Ukraine said one person was killed there. Two more truces are planned, for New Year and Orthodox Christmas.",
    "sources": [
     {
      "name": "Xinhua, quoting the Russian Defense Ministry",
@@ -1656,12 +1676,12 @@ window.WW3 = {
     },
     {
      "name": "NBC News",
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     },
     {
      "name": "CBS News",
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     }
    ],
@@ -1723,22 +1743,22 @@ window.WW3 = {
     },
     {
      "source": "NBC News",
-     "quote": "Ukraine and Russia said the Christmas truce largely held, with no reports of major assaults, despite both sides accusing the other of violating the two-day ceasefire",
-     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
-    },
-    {
-     "source": "NBC News",
      "quote": "Dec. 25, 2026",
      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     },
     {
+     "source": "NBC News",
+     "quote": "Ukraine and Russia said the Christmas truce largely held despite both sides accusing the other of violating the two-day ceasefire",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+    },
+    {
      "source": "CBS News",
-     "quote": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire",
+     "quote": "which killed one person, injured 13 others and left parts of the city without water, shortly after the expiration of a brief two-day Christmas ceasefire",
      "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     },
     {
      "source": "CBS News",
-     "quote": "about an hour after the 48-hour truce had finished",
+     "quote": "Ukraine's emergency services said the strikes on Kyiv killed one person",
      "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
     }
    ],
@@ -2461,7 +2481,7 @@ window.WW3 = {
    "size": null,
    "theater": "Europe",
    "status": "context",
-   "text": "Finland's defence ministry said a Russian military aircraft is suspected of entering its airspace over the Gulf of Finland. An investigation has started.",
+   "text": "Finland's defence ministry said a Russian military aircraft is suspected of entering its airspace over the Gulf of Finland on December 25. The Border Guard said it was a transport plane and that the suspected violation lasted about two minutes. An investigation has started.",
    "sources": [
     {
      "name": "Yahoo News (Reuters)",
@@ -2472,6 +2492,11 @@ window.WW3 = {
      "name": "RTÉ News",
      "date": "2026-12-25",
      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "name": "The Defense Post",
+     "date": "2026-12-26",
+     "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
     }
    ],
    "quotes": [
@@ -2489,12 +2514,30 @@ window.WW3 = {
      "source": "RTÉ News",
      "quote": "We take the suspected territorial violation seriously and an investigation has been initiated immediately",
      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "The Defense Ministry said the aircraft belonged to the Russian armed forces and was suspected of violating Finnish airspace over the Gulf of Finland on Friday evening",
+     "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "the Border Guard said",
+     "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "the aircraft was a Russian armed forces An-124 transport plane, that the suspected violation lasted about two minutes",
+     "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
     }
    ],
    "why": "Context, zero points. The aircraft is suspected, not confirmed, and the pages read report nothing landing or being hit. It is a separate event from the missile shot down two days earlier.",
-   "gains": "Said by Finland's defence minister. What will the investigation show, and what does Russia say?",
-   "use": "Treat suspected as suspected. Look for Finland's finding on the aircraft and how long it was inside.",
-   "short": "Finland suspects a Russian aircraft entered its airspace"
+   "gains": "Said by Finland's defence ministry and Border Guard. What will the investigation show, and what does Russia say?",
+   "use": "Treat suspected as suspected. Look for what Finland finds about whether it entered Finnish airspace.",
+   "short": "Finland suspects a Russian aircraft entered its airspace",
+   "derived": [
+    "December 25 is the Friday on the page"
+   ]
   },
   {
    "id": "ras-issa-port-dec-25",
@@ -2661,8 +2704,521 @@ window.WW3 = {
    "gains": "Said by Lithuania's president and its defence minister. Are extra soldiers at that border now, or not?",
    "use": "Look for the defence ministry's current orders. A move and its reversal should be read together.",
    "short": "Lithuania sent troops to a border, then ended it"
+  },
+  {
+   "id": "poland-drone-dec-26",
+   "date": "2026-12-26",
+   "grade": "record",
+   "rule": "widens",
+   "size": "small",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "poland-drone-2026-12-26",
+   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. The prime minister called it probably Russian. The military said it most likely strayed in because of Ukrainian electronic warfare measures and was likely unintentional. No injuries or infrastructure damage were reported.",
+   "sources": [
+    {
+     "name": "Yahoo News, quoting the Polish command",
+     "date": "2026-12-26",
+     "url": "https://www.yahoo.com/news/world/articles/russian-drone-found-polish-airspace-214827191.html"
+    },
+    {
+     "name": "Washington Examiner",
+     "date": "2026-12-26",
+     "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News, quoting the Polish command",
+     "quote": "A Russian drone entered the airspace of NATO member Poland on Saturday evening",
+     "url": "https://www.yahoo.com/news/world/articles/russian-drone-found-polish-airspace-214827191.html"
+    },
+    {
+     "source": "Yahoo News, quoting the Polish command",
+     "quote": "the airspace violation was likely unintentional",
+     "url": "https://www.yahoo.com/news/world/articles/russian-drone-found-polish-airspace-214827191.html"
+    },
+    {
+     "source": "Yahoo News, quoting the Polish command",
+     "quote": "the object most likely entered Polish airspace as a result of Ukrainian electronic warfare measures",
+     "url": "https://www.yahoo.com/news/world/articles/russian-drone-found-polish-airspace-214827191.html"
+    },
+    {
+     "source": "Yahoo News, quoting the Polish command",
+     "quote": "had been found 13 kilometres south of the town of Hrubieszów",
+     "url": "https://www.yahoo.com/news/world/articles/russian-drone-found-polish-airspace-214827191.html"
+    },
+    {
+     "source": "Washington Examiner",
+     "quote": "A drone, probably Russian, violated Polish airspace near Hrubieszow",
+     "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+    },
+    {
+     "source": "Washington Examiner",
+     "quote": "covering around 20 km before crashing",
+     "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+    },
+    {
+     "source": "Washington Examiner",
+     "quote": "No injuries or damage to infrastructure were reported",
+     "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+    }
+   ],
+   "why": "Poland is not in that war, and its military put the crossing on the record. One drone, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
+   "gains": "Said by Poland's military command and prime minister. Russia's account is not on the pages we read. What will the examination of the wreckage show?",
+   "use": "Keep both halves of what Poland said: a Russian drone came down there, and it was likely not on purpose.",
+   "short": "Poland: Russian drone came down, likely unintentional",
+   "rail": "Poland says a Russian drone came down in its southeast; likely unintentional, no one hurt.",
+   "derived": [
+    "December 26 is the Saturday on the page"
+   ]
+  },
+  {
+   "id": "gallabat-crossing-shut-dec-25",
+   "date": "2026-12-25",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Africa",
+   "status": "context",
+   "text": "Sudanese authorities closed the Gallabat border crossing with Ethiopia until further notice on December 25, after fighting there. The paramilitary force fighting Sudan's army says its alliance took the crossing. The report says neither side's account has been independently verified.",
+   "sources": [
+    {
+     "name": "Daily Sabah (AFP)",
+     "date": "2026-12-26",
+     "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    },
+    {
+     "name": "Yahoo News (IntelliNews)",
+     "date": "2026-12-26",
+     "url": "https://www.yahoo.com/news/world/articles/sudan-says-rsf-attacked-gallabat-132116640.html"
+    },
+    {
+     "name": "Horseed Media",
+     "date": "2026-12-26",
+     "url": "https://horseedmedia.net/en/sudan-closes-gallabat-crossing-after-attack-it-says-rsf-launched-from-ethiopia/429304/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Daily Sabah (AFP)",
+     "quote": "Sudanese authorities said the Gallabat border crossing with Ethiopia had been closed",
+     "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    },
+    {
+     "source": "Yahoo News (IntelliNews)",
+     "quote": "the state security committee has closed the crossing until further notice",
+     "url": "https://www.yahoo.com/news/world/articles/sudan-says-rsf-attacked-gallabat-132116640.html"
+    },
+    {
+     "source": "Yahoo News (IntelliNews)",
+     "quote": "The RSF said its Tasis alliance had taken the crossing and was still advancing",
+     "url": "https://www.yahoo.com/news/world/articles/sudan-says-rsf-attacked-gallabat-132116640.html"
+    },
+    {
+     "source": "Yahoo News (IntelliNews)",
+     "quote": "Neither side's account has been independently verified",
+     "url": "https://www.yahoo.com/news/world/articles/sudan-says-rsf-attacked-gallabat-132116640.html"
+    },
+    {
+     "source": "Horseed Media",
+     "quote": "was closed until further notice on Friday",
+     "url": "https://horseedmedia.net/en/sudan-closes-gallabat-crossing-after-attack-it-says-rsf-launched-from-ethiopia/429304/"
+    }
+   ],
+   "why": "Context, zero points. A state security committee shut the crossing during a battle, and who holds it is disputed. It could score under border shut if Sudan's government orders its border closed to Ethiopia as a rival.",
+   "gains": "Said by Sudanese authorities. The two sides fighting there give opposite accounts of who holds the crossing. Who controls it now, and what would reopen it?",
+   "use": "Watch whether people and trade can cross again, and whether Sudan's national government announces a wider closure.",
+   "short": "Sudan shut a main crossing with Ethiopia",
+   "derived": [
+    "December 25 is the Friday on the page"
+   ]
+  },
+  {
+   "id": "sudan-rsf-from-ethiopia-dec-25",
+   "date": "2026-12-25",
+   "grade": "claim",
+   "rule": "widens",
+   "size": "big",
+   "theater": "Africa",
+   "status": "watching",
+   "text": "Sudan's army says paramilitary fighters crossed from Ethiopia and attacked its positions on December 25. Sudan's foreign minister called it Ethiopian aggression and a declaration of war. Ethiopia rejects the claim that the attacks came from its territory. The reports do not describe the two countries' own armies fighting each other.",
+   "sources": [
+    {
+     "name": "Yahoo News (Al Jazeera)",
+     "date": "2026-12-26",
+     "url": "https://www.yahoo.com/news/world/articles/happening-along-sudan-ethiopia-border-094832634.html"
+    },
+    {
+     "name": "Daily Sabah (AFP)",
+     "date": "2026-12-26",
+     "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (Al Jazeera)",
+     "quote": "the Ethiopian aggression against our territory using terrorist militias is a declaration of war on Sudan",
+     "url": "https://www.yahoo.com/news/world/articles/happening-along-sudan-ethiopia-border-094832634.html"
+    },
+    {
+     "source": "Yahoo News (Al Jazeera)",
+     "quote": "crossed the border from Ethiopia to attack their positions in Gadarif since dawn on Friday",
+     "url": "https://www.yahoo.com/news/world/articles/happening-along-sudan-ethiopia-border-094832634.html"
+    },
+    {
+     "source": "Yahoo News (Al Jazeera)",
+     "quote": "rejected claims that recent attacks came from within the country's borders",
+     "url": "https://www.yahoo.com/news/world/articles/happening-along-sudan-ethiopia-border-094832634.html"
+    },
+    {
+     "source": "Yahoo News (Al Jazeera)",
+     "quote": "do not indicate direct confrontations between the two countries' armies",
+     "url": "https://www.yahoo.com/news/world/articles/happening-along-sudan-ethiopia-border-094832634.html"
+    },
+    {
+     "source": "Daily Sabah (AFP)",
+     "quote": "The competing battlefield claims could not be independently verified",
+     "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    }
+   ],
+   "why": "Zero points for now. Sudan says it and Ethiopia denies it. It could score under war spills over if someone independent confirms that Ethiopia's forces took part.",
+   "gains": "Said by Sudan's army and foreign minister, and denied by Ethiopia. Who can check where the fighters set out from?",
+   "use": "Separate the strong words from the event: no report we read shows the two countries' armies fighting each other.",
+   "short": "Sudan says attackers came from Ethiopia",
+   "derived": [
+    "December 25 is the Friday on the page"
+   ]
+  },
+  {
+   "id": "cuba-warship-dec-24",
+   "date": "2026-12-24",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Americas",
+   "status": "context",
+   "text": "A US Navy ship was filmed off Cuba's north coast on December 24. The US military would not confirm its location and called such movements a routine part of military readiness. The US president said he would decide in the next couple of weeks whether military action against Cuba is necessary. Cuba says it has raised its readiness.",
+   "sources": [
+    {
+     "name": "NBC News",
+     "date": "2026-12-26",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "NBC News",
+     "quote": "Drills near a U.S. naval base at Guantanamo Bay in Cuba have raised fears of possible American military action",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "A United States naval warship has been spotted off Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "Videos shot by passengers on a cruise ship",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "on the north coast of eastern Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "source": "NBC News",
+     "quote": "the warship passed alongside the Voldendam cruise ship on Dec. 24",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "source": "NBC News",
+     "quote": "they could not confirm or deny a vessel’s location",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "source": "NBC News",
+     "quote": "is a routine part of maintaining military readiness",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "has updated its defence plans and stepped up military preparations for possible US attacks",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    }
+   ],
+   "why": "Context, zero points. There is no fighting, and no order moving forces against Cuba is on the record. Words alone do not score.",
+   "gains": "Said by a cruise passenger's video, ship tracking data, a Pentagon official and both governments. Why is the ship there now, and what were its orders?",
+   "use": "Watch for a formal order or a vote in Congress. A ship seen at sea is not either one.",
+   "short": "US Navy ship filmed off Cuba's north coast"
+  },
+  {
+   "id": "riyadh-debris-dec-26",
+   "date": "2026-12-26",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Saudi authorities said debris from an intercepted missile killed two women and injured 24 people in Riyadh, and blamed Yemen's Houthis. The Houthis said they attacked two power stations there. The Saudi-led coalition said it took action against four ships it accuses of supplying the Houthis.",
+   "sources": [
+    {
+     "name": "Yahoo News, December 26",
+     "date": "2026-12-26",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "blaming Yemen's Iran-aligned Houthis for the attack",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    },
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "The Saudi-led coalition, a military alliance supporting Yemen's government, said",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    },
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "The Houthis said separately on Saturday",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    },
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "Debris from an intercepted missile has killed two women and injured 24 people in the Saudi capital, Riyadh, authorities said",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    },
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "said separately on Saturday that they had attacked two power stations in Riyadh",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    },
+    {
+     "source": "Yahoo News, December 26",
+     "quote": "had taken action against four vessels it accused of supplying the Houthis",
+     "url": "https://www.yahoo.com/news/world/articles/missile-debris-kills-two-women-175447101.html"
+    }
+   ],
+   "why": "Context, zero points. This is fighting inside a war already running between the Houthis and the Saudi-led coalition.",
+   "gains": "Said by Saudi authorities and the Houthis, each about the other. What did the coalition do to the four ships?",
+   "use": "Two people died here and it still scores zero. The meter counts a war getting wider, not how heavy it is.",
+   "short": "Missile debris killed two in Riyadh"
+  },
+  {
+   "id": "beirut-strike-dec-26",
+   "date": "2026-12-26",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Israel said it targeted Hezbollah's chief of staff south of Beirut. It was the closest strike to the Lebanese capital since a ceasefire took effect in June. An Israeli military official said the results were not yet known.",
+   "sources": [
+    {
+     "name": "Yahoo News (CNN)",
+     "date": "2026-12-27",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "the target of the strike was the terror group's chief of staff",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "the IDF said on Saturday",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "targeted a senior commander of the Iran-backed militant group Hezbollah in an area south of Beirut in Lebanon",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "the closest to the Lebanese capital since a US-brokered ceasefire took effect in June",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "We don't know the results of the attack yet",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    }
+   ],
+   "why": "Context, zero points. This is fighting inside a conflict already running. It bears on whether the June ceasefire holds, and that is outside the rules unless a new country joins.",
+   "gains": "Said by the Israeli military. What do Lebanon's government and Hezbollah say happened, and does either side call the ceasefire over?",
+   "use": "Look for statements on the ceasefire itself from both sides, not only on the target.",
+   "short": "Israel struck near Beirut despite a ceasefire"
+  },
+  {
+   "id": "chad-lake-attack-dec-24",
+   "date": "2026-12-24",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Africa",
+   "status": "context",
+   "text": "Chad's army said an attack by Boko Haram killed 56 soldiers and wounded 145 near Lake Chad. Chad's president said the attackers came from Niger and fled back there.",
+   "sources": [
+    {
+     "name": "Yahoo News, on Chad",
+     "date": "2026-12-26",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "An attack by Boko Haram militants on a Chadian military patrol",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    },
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "Chadian soldiers are frequently targeted by Boko Haram in the Lake Chad region",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    },
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "Chadian President Mahamat Idriss Déby",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    },
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "killed 56 soldiers and wounded 145 in the Lake Chad region",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    },
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "We know they came from Niger and fled back to Niger",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    },
+    {
+     "source": "Yahoo News, on Chad",
+     "quote": "the country's army said late on Friday, a day after the attack",
+     "url": "https://www.yahoo.com/news/articles/boko-haram-attack-killed-56-131211085.html"
+    }
+   ],
+   "why": "Context, zero points. Boko Haram is an armed group, not a country at war, and it often attacks Chad's soldiers around Lake Chad.",
+   "gains": "Said by Chad's army and president. Does Niger agree that the attackers came from its side?",
+   "use": "Notice what the meter leaves out: a deadly attack can matter a great deal and still not mean a war between countries is widening.",
+   "short": "56 soldiers killed in an attack in Chad"
+  },
+  {
+   "id": "iran-no-serious-talks-dec-26",
+   "date": "2026-12-26",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Iran's foreign minister said there are no serious ceasefire talks with the United States. Iran's foreign ministry said earlier this month that the two still pass messages through go-betweens.",
+   "sources": [
+    {
+     "name": "Shafaq News",
+     "date": "2026-12-26",
+     "url": "https://shafaq.com/en/Iran/Iran-s-Araghchi-No-serious-ceasefire-talks-with-US"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Shafaq News",
+     "quote": "In an interview with Russia’s TASS news agency",
+     "url": "https://shafaq.com/en/Iran/Iran-s-Araghchi-No-serious-ceasefire-talks-with-US"
+    },
+    {
+     "source": "Shafaq News",
+     "quote": "Iranian Foreign Ministry spokesperson Esmaeil Baqaei confirmed earlier this month",
+     "url": "https://shafaq.com/en/Iran/Iran-s-Araghchi-No-serious-ceasefire-talks-with-US"
+    },
+    {
+     "source": "Shafaq News",
+     "quote": "Iran is not engaged in serious ceasefire negotiations with the United States, Foreign Minister Abbas Araghchi said on Saturday",
+     "url": "https://shafaq.com/en/Iran/Iran-s-Araghchi-No-serious-ceasefire-talks-with-US"
+    },
+    {
+     "source": "Shafaq News",
+     "quote": "were still exchanging messages through intermediaries, despite the absence of formal negotiations",
+     "url": "https://shafaq.com/en/Iran/Iran-s-Araghchi-No-serious-ceasefire-talks-with-US"
+    }
+   ],
+   "why": "Context, zero points. The rule scores direct talks that happen. Talks that are not happening do not move the needle either way.",
+   "gains": "Said by Iran's foreign minister to a Russian news agency. What does Washington say about the same messages?",
+   "use": "If a direct meeting is announced, look for both governments confirming it.",
+   "short": "Iran says no serious talks with the US"
+  },
+  {
+   "id": "russia-draft-2027-dec-25",
+   "date": "2026-12-25",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "Russia's president set the 2027 military draft at 286,000 people, up 25,000 from this year and below the 295,000 of 2025. Russia's defence ministry says it does not send conscripts to the war, though a conscript who signs a contract can be sent.",
+   "sources": [
+    {
+     "name": "AOL, on the decree",
+     "date": "2026-12-26",
+     "url": "https://www.aol.com/articles/putin-orders-conscription-another-286-123900000.html"
+    },
+    {
+     "name": "UAWire",
+     "date": "2026-12-26",
+     "url": "https://uawire.org/putin-raises-russia-s-2027-military-draft-target-to-286-000"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "AOL, on the decree",
+     "quote": "has ordered 286,000 Russians to be drafted into the military next year",
+     "url": "https://www.aol.com/articles/putin-orders-conscription-another-286-123900000.html"
+    },
+    {
+     "source": "AOL, on the decree",
+     "quote": "representing an increase of 25,000 compared with this year's figure",
+     "url": "https://www.aol.com/articles/putin-orders-conscription-another-286-123900000.html"
+    },
+    {
+     "source": "AOL, on the decree",
+     "quote": "signed a decree on Christmas Day setting the target for 2027",
+     "url": "https://www.aol.com/articles/putin-orders-conscription-another-286-123900000.html"
+    },
+    {
+     "source": "AOL, on the decree",
+     "quote": "with 295,000 Russians called up in 2025",
+     "url": "https://www.aol.com/articles/putin-orders-conscription-another-286-123900000.html"
+    },
+    {
+     "source": "UAWire",
+     "quote": "The Defense Ministry says it does not send conscripts to the war",
+     "url": "https://uawire.org/putin-raises-russia-s-2027-military-draft-target-to-286-000"
+    },
+    {
+     "source": "UAWire",
+     "quote": "But a conscript can sign a contract, after which the ban no longer applies",
+     "url": "https://uawire.org/putin-raises-russia-s-2027-military-draft-target-to-286-000"
+    }
+   ],
+   "why": "Context, zero points. This is Russia's yearly draft. It is larger than this year's, but the rule counts call-ups beyond the routine intake.",
+   "gains": "Said by a Russian presidential decree. Why is the number going up, and how many conscripts sign contracts?",
+   "use": "Compare the number with earlier years before deciding how big a change it is.",
+   "short": "Russia set a larger yearly draft for 2027"
   }
  ],
- "checked": "2026-12-25",
- "swept": "2026-12-25"
+ "checked": "2026-12-26",
+ "swept": "2026-12-26"
 };
