@@ -960,11 +960,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. Qatar blamed Iran for a strike on a gas carrier it partly owns.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1005,6 +1005,11 @@ window.WW3 = {
      "name": "Shafaq News",
      "date": "2026-12-25",
      "url": "https://shafaq.com/en/World/UKMTO-Tanker-hit-off-Saudi-Arabia-s-Jubail"
+    },
+    {
+     "name": "Middle East Eye",
+     "date": "2026-12-27",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
     }
    ],
    "quotes": [
@@ -1082,6 +1087,21 @@ window.WW3 = {
      "source": "Shafaq News",
      "quote": "20261225-UKMTO_WARNING_270_26",
      "url": "https://shafaq.com/en/World/UKMTO-Tanker-hit-off-Saudi-Arabia-s-Jubail"
+    },
+    {
+     "source": "Middle East Eye",
+     "quote": "A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    },
+    {
+     "source": "Middle East Eye",
+     "quote": "27 December 2026",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    },
+    {
+     "source": "Middle East Eye",
+     "quote": "It said all crew were reported safe",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
     }
    ],
    "theater": "Middle East",
@@ -1652,7 +1672,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "medium",
-   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and missiles hit Kyiv shortly after it ended. Ukraine said one person was killed there. Two more truces are planned, for New Year and Orthodox Christmas.",
+   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and strikes hit Kyiv shortly after it ended. Ukraine said one person was killed there. Two more truces are planned, for New Year and Orthodox Christmas.",
    "sources": [
     {
      "name": "Xinhua, quoting the Russian Defense Ministry",
@@ -1748,7 +1768,7 @@ window.WW3 = {
     },
     {
      "source": "NBC News",
-     "quote": "Ukraine and Russia said the Christmas truce largely held despite both sides accusing the other of violating the two-day ceasefire",
+     "quote": "Ukraine and Russia said the Christmas truce largely held despite each side accusing the other of violating the two-day ceasefire",
      "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     },
     {
@@ -1760,6 +1780,11 @@ window.WW3 = {
      "source": "CBS News",
      "quote": "Ukraine's emergency services said the strikes on Kyiv killed one person",
      "url": "https://cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks"
+    },
+    {
+     "source": "NBC News",
+     "quote": "Russian attacks on Christmas Eve killed two people and wounded six more in the eastern Donetsk region, The Associated Press reported, citing Ukrainian police",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
     }
    ],
    "theater": "Europe",
@@ -1777,7 +1802,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "widens",
    "size": "small",
-   "text": "Finland's president said the object its fighter jets shot down on December 23 was highly likely a Russian cruise missile carrying explosives. It had flown in from Russia. He said there was no reason to believe it was a deliberate act against Finland. Russia's spokesperson said he would not comment before a proper investigation.",
+   "text": "Finnish police confirmed on December 27 that the object its fighter jets shot down on December 23 was a Russian cruise missile. It had flown in from Russia. Finland's president had said there was no reason to believe it was a deliberate act against Finland. Russia's spokesperson said earlier that he would not comment before a proper investigation.",
    "sources": [
     {
      "name": "NBC News (AP)",
@@ -1798,6 +1823,11 @@ window.WW3 = {
      "name": "RTÉ News",
      "date": "2026-12-25",
      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "name": "Kyiv Independent, quoting Finnish police",
+     "date": "2026-12-27",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
     }
    ],
    "quotes": [
@@ -1840,16 +1870,26 @@ window.WW3 = {
      "source": "RTÉ News",
      "quote": "Kremlin spokesperson Dmitry Peskov said yesterday he would not comment \"until a proper investigation has been conducted\"",
      "url": "https://www.rte.ie/news/world/2026/1225/1604036-finland-russia/"
+    },
+    {
+     "source": "Kyiv Independent, quoting Finnish police",
+     "quote": "it can be confirmed at this stage that the missile which entered Finnish airspace on 23 December 2026 was a Russian Kh-101 cruise missile",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "source": "Kyiv Independent, quoting Finnish police",
+     "quote": "Finnish police reported on Dec. 27",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
     }
    ],
    "theater": "Europe",
-   "why": "Finland is not in that war, and its president put the finding on the record, worded as highly likely. No one was reported hurt on the pages read: small. Earlier media reports had pointed to Ukraine, so this item waited at zero until Finland spoke.",
-   "gains": "Said by Finland's president and air force. Russia has not given its own account. How did the missile come to fly over Finland, and what will the investigation publish?",
-   "use": "Keep both halves of what Finland said: highly likely a Russian missile, and no reason to believe it was deliberate.",
-   "short": "Finland: downed object highly likely a Russian missile",
+   "why": "Finland is not in that war, and its police have now confirmed what the object was. No one was reported hurt on the pages read: small. Points are unchanged from when its president called it highly likely.",
+   "gains": "Said by Finland's police and president. Russia has not given its own account on the pages we read. How did the missile come to fly over Finland, and what will the full investigation publish?",
+   "use": "Keep both halves of what Finland said: a Russian missile, and no reason to believe it was deliberate.",
+   "short": "Finland confirms it shot down a Russian missile",
    "status": "scored",
    "event": "finland-missile-2026-12-23",
-   "rail": "Finland says the object it shot down was highly likely a Russian missile; no sign it was deliberate."
+   "rail": "Finland confirms the object it shot down was a Russian missile; no sign it was deliberate."
   },
   {
    "id": "bahrain-strikes-nov-21",
@@ -2714,7 +2754,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "poland-drone-2026-12-26",
-   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. The prime minister called it probably Russian. The military said it most likely strayed in because of Ukrainian electronic warfare measures and was likely unintentional. No injuries or infrastructure damage were reported.",
+   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt.",
    "sources": [
     {
      "name": "Yahoo News, quoting the Polish command",
@@ -2725,6 +2765,11 @@ window.WW3 = {
      "name": "Washington Examiner",
      "date": "2026-12-26",
      "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+    },
+    {
+     "name": "TVN24, quoting prosecutors (Polish)",
+     "date": "2026-12-27",
+     "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
     }
    ],
    "quotes": [
@@ -2759,18 +2804,35 @@ window.WW3 = {
      "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
     },
     {
-     "source": "Washington Examiner",
-     "quote": "No injuries or damage to infrastructure were reported",
-     "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/"
+     "source": "TVN24, quoting prosecutors (Polish)",
+     "quote": "mamy do czynienia z dronem, który był wyposażony w głowicę bojową",
+     "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
+    },
+    {
+     "source": "TVN24, quoting prosecutors (Polish)",
+     "quote": "uszkodzone zostały trzy gospodarstwa rolne - siła eksplozji wybiła w budynkach szyby",
+     "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
+    },
+    {
+     "source": "TVN24, quoting prosecutors (Polish)",
+     "quote": "Żaden z mieszkańców nie odniósł obrażeń",
+     "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
+    },
+    {
+     "source": "TVN24, quoting prosecutors (Polish)",
+     "quote": "W niedzielę rzecznik Prokuratury Okręgowej w Lublinie Marcin Kozak poinformował",
+     "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
     }
    ],
-   "why": "Poland is not in that war, and its military put the crossing on the record. One drone, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
-   "gains": "Said by Poland's military command and prime minister. Russia's account is not on the pages we read. What will the examination of the wreckage show?",
+   "why": "Poland is not in that war, and its military put the crossing on the record. One drone, broken windows, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
+   "gains": "Said by Poland's military command and prosecutors. Russia's account is not on the pages we read. What will the tests on the wreckage show?",
    "use": "Keep both halves of what Poland said: a Russian drone came down there, and it was likely not on purpose.",
    "short": "Poland: Russian drone came down, likely unintentional",
    "rail": "Poland says a Russian drone came down in its southeast; likely unintentional, no one hurt.",
    "derived": [
-    "December 26 is the Saturday on the page"
+    "December 26 is the Saturday on the page",
+    "December 27 is the Sunday (niedziela) on the Polish page",
+    "three farms is trzy gospodarstwa rolne on the Polish page"
    ]
   },
   {
@@ -2842,7 +2904,7 @@ window.WW3 = {
    "size": "big",
    "theater": "Africa",
    "status": "watching",
-   "text": "Sudan's army says paramilitary fighters crossed from Ethiopia and attacked its positions on December 25. Sudan's foreign minister called it Ethiopian aggression and a declaration of war. Ethiopia rejects the claim that the attacks came from its territory. The reports do not describe the two countries' own armies fighting each other.",
+   "text": "Sudan's army says paramilitary fighters crossed from Ethiopia and attacked its positions on December 25. On December 27 Sudan's security council declared Ethiopia an aggressor state. An adviser to Ethiopia's prime minister says the attack was not launched from its territory. Six countries, among them Saudi Arabia and Egypt, voiced concern about fighters crossing from Ethiopia. An earlier report did not describe the two countries' own armies fighting each other.",
    "sources": [
     {
      "name": "Yahoo News (Al Jazeera)",
@@ -2853,6 +2915,11 @@ window.WW3 = {
      "name": "Daily Sabah (AFP)",
      "date": "2026-12-26",
      "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    },
+    {
+     "name": "Al Jazeera, December 27",
+     "date": "2026-12-27",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ],
    "quotes": [
@@ -2880,10 +2947,45 @@ window.WW3 = {
      "source": "Daily Sabah (AFP)",
      "quote": "The competing battlefield claims could not be independently verified",
      "url": "https://www.dailysabah.com/world/africa/drone-strikes-kill-3-in-sudan-as-army-reports-rsf-incursion-from-ethiopia"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "declared Ethiopia an aggressor state on Sunday",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "Saudi Arabia, Egypt, Qatar and Turkiye were among six countries that expressed concern on Sunday about RSF fighters crossing into Sudan from Ethiopia",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "the RSF had not launched the attack from Ethiopian territory",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "Published On 27 Dec 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "Sudan’s Security and Defence Council declared",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "an adviser to Ethiopia’s Prime Minister Abiy Ahmed",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+    },
+    {
+     "source": "Al Jazeera, December 27",
+     "quote": "urged the United Nations Security Council and the African Union to act",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     }
    ],
    "why": "Zero points for now. Sudan says it and Ethiopia denies it. It could score under war spills over if someone independent confirms that Ethiopia's forces took part.",
-   "gains": "Said by Sudan's army and foreign minister, and denied by Ethiopia. Who can check where the fighters set out from?",
+   "gains": "Said by Sudan's army and its security council, and denied by Ethiopia. Who can check where the fighters set out from, and what will the UN Security Council hear?",
    "use": "Separate the strong words from the event: no report we read shows the two countries' armies fighting each other.",
    "short": "Sudan says attackers came from Ethiopia",
    "derived": [
@@ -2934,12 +3036,12 @@ window.WW3 = {
     },
     {
      "source": "NBC News",
-     "quote": "the warship passed alongside the Voldendam cruise ship on Dec. 24",
+     "quote": "the warship passed alongside the Volendam cruise ship on Dec. 24",
      "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
     },
     {
      "source": "NBC News",
-     "quote": "they could not confirm or deny a vessel’s location",
+     "quote": "it could not confirm or deny a vessel’s location",
      "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
     },
     {
@@ -2956,9 +3058,14 @@ window.WW3 = {
      "source": "Al Jazeera",
      "quote": "has updated its defence plans and stepped up military preparations for possible US attacks",
      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    },
+    {
+     "source": "NBC News",
+     "quote": "Ship tracking data showed the warship",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
     }
    ],
-   "why": "Context, zero points. There is no fighting, and no order moving forces against Cuba is on the record. Words alone do not score.",
+   "why": "Context, zero points. These reports describe no fighting, and no order moving forces against Cuba is on the record. Words alone do not score.",
    "gains": "Said by a cruise passenger's video, ship tracking data, a Pentagon official and both governments. Why is the ship there now, and what were its orders?",
    "use": "Watch for a formal order or a vote in Congress. A ship seen at sea is not either one.",
    "short": "US Navy ship filmed off Cuba's north coast"
@@ -3024,7 +3131,7 @@ window.WW3 = {
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "Israel said it targeted Hezbollah's chief of staff south of Beirut. It was the closest strike to the Lebanese capital since a ceasefire took effect in June. An Israeli military official said the results were not yet known.",
+   "text": "Israel struck south of Beirut on December 26, and Hezbollah confirmed that its military chief was killed. Lebanon's health ministry said two other people were killed. It was the closest strike to the Lebanese capital since a ceasefire took effect in June. Israel carried out more strikes in Lebanon the next day and said it remained committed to the ceasefire. Lebanon's president called the strikes a flagrant violation of its sovereignty.",
    "sources": [
     {
      "name": "Yahoo News (CNN)",
@@ -3035,34 +3142,54 @@ window.WW3 = {
    "quotes": [
     {
      "source": "Yahoo News (CNN)",
-     "quote": "the target of the strike was the terror group's chief of staff",
+     "quote": "carried out despite the ceasefire on December 26, 2026",
      "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     },
     {
      "source": "Yahoo News (CNN)",
-     "quote": "the IDF said on Saturday",
+     "quote": "Israel carried out further airstrikes in Lebanon on Sunday, a day after an Israeli strike near Beirut killed Hezbollah's military commander",
      "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     },
     {
      "source": "Yahoo News (CNN)",
-     "quote": "targeted a senior commander of the Iran-backed militant group Hezbollah in an area south of Beirut in Lebanon",
+     "quote": "Hezbollah acknowledged on Sunday that he was killed",
      "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     },
     {
      "source": "Yahoo News (CNN)",
-     "quote": "the closest to the Lebanese capital since a US-brokered ceasefire took effect in June",
+     "quote": "Two other people were killed in the strike, according to the Lebanese Health ministry",
      "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     },
     {
      "source": "Yahoo News (CNN)",
-     "quote": "We don't know the results of the attack yet",
+     "quote": "closest to the Lebanese capital since a US-brokered ceasefire took effect in June",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "it remained committed to the ceasefire agreement",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "a flagrant violation of Lebanon's sovereignty and territorial integrity",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "which is just south of the capital Beirut",
+     "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
+    },
+    {
+     "source": "Yahoo News (CNN)",
+     "quote": "Lebanese president Joseph Aoun said",
      "url": "https://www.yahoo.com/news/world/articles/israel-says-targeted-hezbollah-military-222838544.html"
     }
    ],
    "why": "Context, zero points. This is fighting inside a conflict already running. It bears on whether the June ceasefire holds, and that is outside the rules unless a new country joins.",
-   "gains": "Said by the Israeli military. What do Lebanon's government and Hezbollah say happened, and does either side call the ceasefire over?",
+   "gains": "Said by Israel's military, Hezbollah, and Lebanon's president and health ministry. Does either side call the ceasefire over?",
    "use": "Look for statements on the ceasefire itself from both sides, not only on the target.",
-   "short": "Israel struck near Beirut despite a ceasefire"
+   "short": "Israel killed Hezbollah's military chief near Beirut"
   },
   {
    "id": "chad-lake-attack-dec-24",
@@ -3217,8 +3344,516 @@ window.WW3 = {
    "gains": "Said by a Russian presidential decree. Why is the number going up, and how many conscripts sign contracts?",
    "use": "Compare the number with earlier years before deciding how big a change it is.",
    "short": "Russia set a larger yearly draft for 2027"
+  },
+  {
+   "id": "benghazi-warship-nov-22",
+   "date": "2026-11-22",
+   "grade": "record",
+   "rule": "widens",
+   "size": "medium",
+   "theater": "Africa",
+   "status": "scored",
+   "event": "benghazi-2026-11-22",
+   "text": "Ukraine's president said his forces sank a Russian warship docked at Benghazi in Libya on November 22 and damaged a cargo ship. Ten Russian and Libyan crew members were reported injured. Libya's Tripoli-based government condemned the attack, and its eastern-based government said it is not a party to the war.",
+   "sources": [
+    {
+     "name": "RFE/RL",
+     "date": "2026-11-23",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "name": "CNN",
+     "date": "2026-11-23",
+     "url": "https://www.cnn.com/2026/11/22/africa/russian-vessel-libya-suspected-drone-attack-intl"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "RFE/RL",
+     "quote": "Ukrainian special forces attacked and sank a Russian warship off the coast of Libya, and damaged a military cargo ship, President Volodymyr Zelenskyy said",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "source": "RFE/RL",
+     "quote": "had been docked at a base at Benghazi, appeared to have been hit by a maritime drone in the November 22 attack",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "source": "RFE/RL",
+     "quote": "A total of 10 Russian and Libyan crew members were injured",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "source": "RFE/RL",
+     "quote": "The foreign ministry from the Tripoli-based government condemned the Ukrainian attack",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "source": "RFE/RL",
+     "quote": "claimed both vessels were legitimate military targets",
+     "url": "https://www.rferl.org/a/benghazi-libya-russian-ship-sunk-drone-ukraine/33903623.html"
+    },
+    {
+     "source": "CNN",
+     "quote": "said it is not a party to the Russia-Ukraine war",
+     "url": "https://www.cnn.com/2026/11/22/africa/russian-vessel-libya-suspected-drone-attack-intl"
+    },
+    {
+     "source": "CNN",
+     "quote": "it has launched a joint investigation with Russia into the incident",
+     "url": "https://www.cnn.com/2026/11/22/africa/russian-vessel-libya-suspected-drone-attack-intl"
+    },
+    {
+     "source": "CNN",
+     "quote": "The GNS, which controls eastern Libya, said it has launched a joint investigation with Russia",
+     "url": "https://www.cnn.com/2026/11/22/africa/russian-vessel-libya-suspected-drone-attack-intl"
+    }
+   ],
+   "why": "Ukraine said it did this, and the Tripoli-based government condemned it on the record. Libya is not in that war. Medium, because a ship was sunk in port and people were hurt. We found it late, so it already counts half.",
+   "gains": "Said by Ukraine's president and by both of Libya's rival governments. Ukraine calls both ships legitimate military targets. What did the investigation find?",
+   "use": "Notice that spillover runs both ways: this meter counts Russian drones in Poland and Ukrainian drones in Libya under the same rule.",
+   "short": "Ukraine says it sank a Russian warship in Libya",
+   "rail": "Ukraine said it sank a Russian warship docked in Libya, a country not in the war."
+  },
+  {
+   "id": "sparta-ii-baltic-nov-21",
+   "date": "2026-11-21",
+   "grade": "record",
+   "rule": "shiphit",
+   "size": "medium",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "sparta-ii-2026-11-21",
+   "text": "A Russian cargo ship with links to the military was hit by drones and caught fire in the Baltic Sea on November 21. Finland's armed forces confirmed where it was damaged and said Ukraine was likely behind it. The 16 crew members left the ship in lifeboats.",
+   "sources": [
+    {
+     "name": "CNBC (Reuters)",
+     "date": "2026-11-21",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "A Russian cargo ship with links to the military was hit by drones and caught fire in the Baltic Sea on Saturday in what Finland said was likely an attack by Ukraine",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "The 16-member crew of the Sparta II evacuated onto lifeboats",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "was damaged in international waters west of Russia's Gogland island, Finland's Defence Forces said",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "a drone strike has hit a Russian merchant vessel",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "Nov. 21, 2026",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "Ukraine's Foreign Ministry did not immediately respond to a request for comment",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "corroborating an earlier account by Russian officials",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "The Sparta II is a 121-meter (397-foot) Russian-flagged cargo vessel",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "a cargo vessel had been attacked by two drones in international waters",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    },
+    {
+     "source": "CNBC (Reuters)",
+     "quote": "Finnish Prime Minister Petteri Orpo said on X",
+     "url": "https://www.cnbc.com/2026/11/21/russian-cargo-ship-hit-by-drones-in-baltic-finland-tightens-security.html"
+    }
+   ],
+   "why": "Finland's military and officials in Russia, the ship's flag country, both said it was hit, and Finland's prime minister called it a merchant vessel. A ship set on fire is real damage: medium. We found it late, so it already counts half.",
+   "gains": "Said by Finland's military and prime minister. Ukraine had not commented on the page we read. What was the ship carrying?",
+   "use": "Check who confirmed a strike and who only assessed it. Finland confirmed the damage; who did it was given as likely.",
+   "short": "Russian cargo ship hit by drones in the Baltic",
+   "rail": "Finland confirmed a Russian cargo ship was hit by drones in the Baltic; it said Ukraine was likely behind it."
+  },
+  {
+   "id": "syria-jordan-crossing-oct-28",
+   "date": "2026-10-28",
+   "grade": "record",
+   "rule": "reopen",
+   "size": "small",
+   "theater": "Middle East",
+   "status": "scored",
+   "event": "nasib-jaber-2026-10",
+   "text": "Syria and Jordan reopened the Nasib-Jaber border crossing on October 28. It had closed the day before, following Jordanian airstrikes in southern Syria. The two governments moved to address the strikes through a joint security committee.",
+   "sources": [
+    {
+     "name": "SRN News (The Media Line)",
+     "date": "2026-10-28",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "Syria and Jordan reopened the Nasib-Jaber border crossing Wednesday",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    },
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "temporarily closed following Jordanian airstrikes in southern Syria",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    },
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "Traffic through the crossing returned to normal after Tuesday’s closure, according to Syria",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    },
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "moved to address the strikes through a joint security committee",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    },
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "Wed, Oct 28, 2026",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    },
+    {
+     "source": "SRN News (The Media Line)",
+     "quote": "Syrian authorities disputed Jordan’s account of the coordination",
+     "url": "https://srnnews.com/the-media-line-syria-jordan-reopen-sole-border-crossing-after-strikes-agree-to-joint-investigation/"
+    }
+   ],
+   "why": "A crossing shut after strikes was reopened, and Syria put it on the record. Small, because the closure was brief. We found it late: it counts half today and stops counting tomorrow.",
+   "gains": "Said by Syria's authorities, as reported by The Media Line. The two governments gave different accounts of whether the strikes were coordinated. What has the joint committee done since?",
+   "use": "Look for reversals too. A border that reopens counts on this meter just as one that shuts does.",
+   "short": "Syria and Jordan reopened their border crossing",
+   "rail": "Syria and Jordan reopened their border crossing a day after it shut."
+  },
+  {
+   "id": "moldova-drone-crash-dec-27",
+   "date": "2026-12-27",
+   "grade": "claim",
+   "rule": "widens",
+   "size": "small",
+   "theater": "Europe",
+   "status": "watching",
+   "text": "Moldova said three drones entered its airspace on December 27. One came down and exploded in a field in the north, about 250 meters from the nearest home. Police said it resembled a Geran-type drone, which Russia has used often. Neither the police nor the defence ministry said whose it was. The foreign ministry called on Russia to respect Moldova's sovereignty.",
+   "sources": [
+    {
+     "name": "WCVB (AP)",
+     "date": "2026-12-27",
+     "url": "https://www.wcvb.com/article/russia-drone-crash-southeastern-poland/74797767"
+    },
+    {
+     "name": "Ukrainska Pravda, quoting the Moldovan ministry",
+     "date": "2026-12-27",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069604/"
+    },
+    {
+     "name": "Kyiv Independent, on Moldova",
+     "date": "2026-12-27",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "WCVB (AP)",
+     "quote": "a drone had crashed in the village of Mihaileni in the country’s north",
+     "url": "https://www.wcvb.com/article/russia-drone-crash-southeastern-poland/74797767"
+    },
+    {
+     "source": "WCVB (AP)",
+     "quote": "resembled a Geran-type drone, which Russia has used frequently",
+     "url": "https://www.wcvb.com/article/russia-drone-crash-southeastern-poland/74797767"
+    },
+    {
+     "source": "WCVB (AP)",
+     "quote": "three drones had violated Moldova's airspace",
+     "url": "https://www.wcvb.com/article/russia-drone-crash-southeastern-poland/74797767"
+    },
+    {
+     "source": "WCVB (AP)",
+     "quote": "Neither the police nor the Defense Ministry said who was responsible",
+     "url": "https://www.wcvb.com/article/russia-drone-crash-southeastern-poland/74797767"
+    },
+    {
+     "source": "Ukrainska Pravda, quoting the Moldovan ministry",
+     "quote": "called on Russia to immediately end its military aggression against Ukraine and respect Moldova's sovereignty",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069604/"
+    },
+    {
+     "source": "Kyiv Independent, on Moldova",
+     "quote": "just 250 meters (820 feet) from the nearest home",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+    },
+    {
+     "source": "Kyiv Independent, on Moldova",
+     "quote": "Moldovan police reported on Dec. 27",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+    },
+    {
+     "source": "Kyiv Independent, on Moldova",
+     "quote": "crashed and exploded in northern Moldova",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+    },
+    {
+     "source": "Kyiv Independent, on Moldova",
+     "quote": "The drone crashed in a field outside the village of Mihaileni",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+    }
+   ],
+   "why": "Zero points for now. The landing is on the record, but Moldova has not named whose drone it was. If it does, this scores small under war spills over. Finland's missile waited the same way.",
+   "gains": "Said by Moldova's police and two ministries. Whose drone was it, and will the government say so by name?",
+   "use": "Notice the word resembled. It describes how the wreckage looks, not a finished finding.",
+   "short": "A drone came down and exploded in Moldova"
+  },
+  {
+   "id": "odesa-cargo-ship-dec-27",
+   "date": "2026-12-27",
+   "grade": "claim",
+   "rule": "shiphit",
+   "size": "small",
+   "theater": "Europe",
+   "status": "watching",
+   "text": "Russia's defence ministry said on December 27 that it hit a cargo ship in the Black Sea near Odesa. It said the ship was carrying military cargo to Ukraine. Reuters could not verify the claim.",
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters), on Odesa",
+     "date": "2026-12-27",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (Reuters), on Odesa",
+     "quote": "MOSCOW, Dec 27 (Reuters)",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), on Odesa",
+     "quote": "as well as a cargo ship in the Black Sea",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), on Odesa",
+     "quote": "The ship delivering ‌military cargo ⁠to Ukraine was hit 26 km (16 miles) northeast ⁠of the city of Odesa",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), on Odesa",
+     "quote": "not independently verify the Russian ​claims",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), on Odesa",
+     "quote": "The Russian Defence Ministry said",
+     "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    }
+   ],
+   "why": "Zero points for now. Only Russia has said it. It could score under shipping hit if the owner, the flag country, another navy or the UK's maritime trade office confirms a commercial ship was struck.",
+   "gains": "Said by Russia's defence ministry. Which ship was it, whose flag did it fly, and what was on board?",
+   "use": "Wait for the ship's name. A real strike on a ship usually has an owner who can confirm it.",
+   "short": "Russia says it hit a cargo ship near Odesa"
+  },
+  {
+   "id": "china-taiwan-sea-operation-dec-23",
+   "date": "2026-12-23",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Asia",
+   "status": "context",
+   "text": "China's transport ministry started a sea law enforcement operation and rescue drills east of Taiwan on December 23. China called it a response to Japan and the Philippines starting talks on a sea boundary there. Taiwan told ships not to follow Chinese traffic orders.",
+   "sources": [
+    {
+     "name": "Asharq Al-Awsat (Reuters)",
+     "date": "2026-12-24",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "launched a \"special law enforcement\" operation and rescue drills east of Taiwan",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "China's Ministry of Transport launched the operation and drills on Wednesday",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "unilateral moves by Japan ⁠and the Philippines to begin maritime boundary negotiations east of Taiwan",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "warned vessels not to comply with Chinese ‌traffic control orders",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "a necessary ‌response to what Beijing described",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "Taiwan's Maritime and Port Bureau rejected China's authority",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    },
+    {
+     "source": "Asharq Al-Awsat (Reuters)",
+     "quote": "state broadcaster CCTV reported",
+     "url": "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders"
+    }
+   ],
+   "why": "Context, zero points. No ship was reported struck or seized and no sea lane was reported closed on the page we read. We missed it earlier.",
+   "gains": "Said by China's transport ministry, through state television, and by Taiwan's port bureau. Did any ship receive an order, and did it change course?",
+   "use": "Watch for a named ship that was stopped, or for the operation ending. Either one would be a fact to check.",
+   "short": "China ran a sea operation east of Taiwan",
+   "derived": [
+    "December 23 is the Wednesday on the page"
+   ]
+  },
+  {
+   "id": "us-iran-direct-talks-letter-dec-27",
+   "date": "2026-12-27",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "The United States sent Iran a message this month asking for direct talks within days and saying it would stop using go-betweens, Axios reported on December 27. A senior Iranian official confirmed the message arrived and said Iran has not yet responded.",
+   "sources": [
+    {
+     "name": "Jerusalem Post, on the letter",
+     "date": "2026-12-27",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "DECEMBER 27, 2026",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "proposed having direct talks “within days”",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "The United States will no longer communicate through mediators",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "a senior Iranian official confirmed that Washington sent a message to Tehran earlier this month asking for direct talks",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "Tehran has not yet responded",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "which cited a copy of the memo",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "the official told Reuters",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "Jerusalem Post, on the letter",
+     "quote": "Axios reported on Sunday",
+     "url": "https://www.jpost.com/middle-east/article-919520"
+    }
+   ],
+   "why": "Context, zero points. The rule scores direct talks that happen. An offer that has not been answered does not move the needle.",
+   "gains": "Said by Axios from a copy of the message, and by an unnamed Iranian official to Reuters. Will Iran answer, and through whom?",
+   "use": "An offer and a meeting are different things. Look for both governments naming a date and a place.",
+   "short": "US asked Iran for direct talks; no answer yet"
+  },
+  {
+   "id": "iran-nuclear-chief-words-dec-27",
+   "date": "2026-12-27",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Iran's nuclear chief said on December 27 that the pace and scale of its nuclear work have not dropped. He said Iran does not have to allow UN inspections during wartime. His claims remain unverified without agreed inspections.",
+   "sources": [
+    {
+     "name": "Jerusalem Post (Reuters)",
+     "date": "2026-12-27",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    },
+    {
+     "name": "Clash Report",
+     "date": "2026-12-27",
+     "url": "https://clashreport.com/world/articles/iran-nuclear-chief-says-program-is-stronger-than-before-despite-strikes-vsw67pvfln"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Jerusalem Post (Reuters)",
+     "quote": "DECEMBER 27, 2026",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    },
+    {
+     "source": "Jerusalem Post (Reuters)",
+     "quote": "there had been no reduction in the pace or scale of Tehran's nuclear activities",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    },
+    {
+     "source": "Jerusalem Post (Reuters)",
+     "quote": "Iran is not required to allow inspections while wartime conditions exist",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    },
+    {
+     "source": "Clash Report",
+     "quote": "Without agreed inspections, his claims about the program remain unverified",
+     "url": "https://clashreport.com/world/articles/iran-nuclear-chief-says-program-is-stronger-than-before-despite-strikes-vsw67pvfln"
+    },
+    {
+     "source": "Jerusalem Post (Reuters)",
+     "quote": "the head of the Atomic Energy Organisation of Iran (AEOI), told state media on Sunday",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    },
+    {
+     "source": "Jerusalem Post (Reuters)",
+     "quote": "allowing inspections from the UN's nuclear watchdog",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469"
+    }
+   ],
+   "why": "Context, zero points. The nuclear rules cover countries that have nuclear weapons, and words alone do not count.",
+   "gains": "Said by the head of Iran's atomic energy organization to state media. What would the UN's inspectors find if they were let in?",
+   "use": "Watch for an agreed inspection plan. That is what would turn claims into something checked.",
+   "short": "Iran says its nuclear work has not slowed"
   }
  ],
- "checked": "2026-12-26",
- "swept": "2026-12-26"
+ "checked": "2026-12-27",
+ "swept": "2026-12-27"
 };
