@@ -960,11 +960,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more tankers were struck near Oman and one crew member was injured. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1010,6 +1010,16 @@ window.WW3 = {
      "name": "Middle East Eye",
      "date": "2026-12-27",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    },
+    {
+     "name": "GMA News (Reuters)",
+     "date": "2026-12-28",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+    },
+    {
+     "name": "Middle East Eye, December 28",
+     "date": "2026-12-28",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz"
     }
    ],
    "quotes": [
@@ -1102,6 +1112,26 @@ window.WW3 = {
      "source": "Middle East Eye",
      "quote": "It said all crew were reported safe",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says"
+    },
+    {
+     "source": "GMA News (Reuters)",
+     "quote": "Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz, the United Kingdom Maritime Trade Operations agency said",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+    },
+    {
+     "source": "GMA News (Reuters)",
+     "quote": "It said all crew members were reported safe",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+    },
+    {
+     "source": "Middle East Eye, December 28",
+     "quote": "One crew member was injured",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz"
+    },
+    {
+     "source": "GMA News (Reuters)",
+     "quote": "was struck by an unknown projectile 9 nautical miles east of Kumzar, Oman, injuring one crew member, UKMTO said",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
     }
    ],
    "theater": "Middle East",
@@ -1113,7 +1143,8 @@ window.WW3 = {
    "event": "hormuz-strikes-2026-12",
    "rail": "Tankers were struck again and again near the Strait of Hormuz.",
    "derived": [
-    "December 25 is the Friday on the maritime office's warning"
+    "December 25 is the Friday on the maritime office's warning",
+    "December 28 is the Monday on the maritime office's reports"
    ]
   },
   {
@@ -1802,7 +1833,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "widens",
    "size": "small",
-   "text": "Finnish police confirmed on December 27 that the object its fighter jets shot down on December 23 was a Russian cruise missile. It had flown in from Russia. Finland's president had said there was no reason to believe it was a deliberate act against Finland. Russia's spokesperson said earlier that he would not comment before a proper investigation.",
+   "text": "Russia's president confirmed on December 28 that the cruise missile Finland shot down on December 23 was Russian. He said it was unintentional and blamed a technical fault. Finnish police had identified it the day before. Finland's president had said there was no reason to believe it was a deliberate act against Finland.",
    "sources": [
     {
      "name": "NBC News (AP)",
@@ -1828,6 +1859,16 @@ window.WW3 = {
      "name": "Kyiv Independent, quoting Finnish police",
      "date": "2026-12-27",
      "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "name": "CBC News (Reuters)",
+     "date": "2026-12-28",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "name": "Daily Sabah",
+     "date": "2026-12-28",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
     }
    ],
    "quotes": [
@@ -1880,16 +1921,31 @@ window.WW3 = {
      "source": "Kyiv Independent, quoting Finnish police",
      "quote": "Finnish police reported on Dec. 27",
      "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "Daily Sabah",
+     "quote": "Helsinki, Finland, Dec. 28, 2026",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
+    },
+    {
+     "source": "Daily Sabah",
+     "quote": "the incident was, of course, unintentional and was due to the missile deviating from its intended flight path because of a technical malfunction",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
     }
    ],
    "theater": "Europe",
-   "why": "Finland is not in that war, and its police have now confirmed what the object was. No one was reported hurt on the pages read: small. Points are unchanged from when its president called it highly likely.",
-   "gains": "Said by Finland's police and president. Russia has not given its own account on the pages we read. How did the missile come to fly over Finland, and what will the full investigation publish?",
-   "use": "Keep both halves of what Finland said: a Russian missile, and no reason to believe it was deliberate.",
-   "short": "Finland confirms it shot down a Russian missile",
+   "why": "Finland is not in that war, and both Finland and Russia now confirm whose missile it was. No one was reported hurt on the pages read: small. Points are unchanged.",
+   "gains": "Said by Finland's police and president, and now by Russia's president. What was the technical fault, and will the full investigation be published?",
+   "use": "Keep both halves: it was a Russian missile, and both countries' leaders have said it does not look deliberate.",
+   "short": "Russia confirms its missile entered Finland",
    "status": "scored",
    "event": "finland-missile-2026-12-23",
-   "rail": "Finland confirms the object it shot down was a Russian missile; no sign it was deliberate."
+   "rail": "Russia confirms the missile Finland shot down was its own and blames a technical fault."
   },
   {
    "id": "bahrain-strikes-nov-21",
@@ -2521,7 +2577,7 @@ window.WW3 = {
    "size": null,
    "theater": "Europe",
    "status": "context",
-   "text": "Finland's defence ministry said a Russian military aircraft is suspected of entering its airspace over the Gulf of Finland on December 25. The Border Guard said it was a transport plane and that the suspected violation lasted about two minutes. An investigation has started.",
+   "text": "Finland's defence ministry said a Russian military aircraft was suspected of entering its airspace over the Gulf of Finland on December 25. Russia's president confirmed on December 28 that a military transport plane had entered for about three minutes, and said its captain corrected course after Finnish air traffic control told him.",
    "sources": [
     {
      "name": "Yahoo News (Reuters)",
@@ -2537,6 +2593,16 @@ window.WW3 = {
      "name": "The Defense Post",
      "date": "2026-12-26",
      "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
+    },
+    {
+     "name": "CBC News (Reuters)",
+     "date": "2026-12-28",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "name": "Daily Sabah",
+     "date": "2026-12-28",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
     }
    ],
    "quotes": [
@@ -2569,12 +2635,37 @@ window.WW3 = {
      "source": "The Defense Post",
      "quote": "the aircraft was a Russian armed forces An-124 transport plane, that the suspected violation lasted about two minutes",
      "url": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "Putin also confirmed that a Russian AN-124 military aircraft had entered Finnish airspace over the Gulf of Finland for about three minutes",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "adjusted his course and continued towards the intended destination",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "address the Dec. 25 airspace violation",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "Daily Sabah",
+     "quote": "Helsinki, Finland, Dec. 28, 2026",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "after Finnish air traffic control had informed him of his error, adjusted his course",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
     }
    ],
-   "why": "Context, zero points. The aircraft is suspected, not confirmed, and the pages read report nothing landing or being hit. It is a separate event from the missile shot down two days earlier.",
-   "gains": "Said by Finland's defence ministry and Border Guard. What will the investigation show, and what does Russia say?",
-   "use": "Treat suspected as suspected. Look for what Finland finds about whether it entered Finnish airspace.",
-   "short": "Finland suspects a Russian aircraft entered its airspace",
+   "why": "Context, zero points. Russia now confirms the plane crossed the line, but nothing landed or was hit, and that is what the rule counts. It is a separate event from the missile.",
+   "gains": "Said by Finland's defence ministry and Border Guard, and by Russia's president. Do the two accounts match on how long it lasted?",
+   "use": "Compare the two accounts: Finland's Border Guard first said about two minutes, Russia's president said about three.",
+   "short": "Russia confirms a plane briefly entered Finland's airspace",
    "derived": [
     "December 25 is the Friday on the page"
    ]
@@ -2754,7 +2845,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "poland-drone-2026-12-26",
-   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt.",
+   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt. Russia's president denied it on December 28 and said the drone hit its target in the Rivne region, which is in Ukraine.",
    "sources": [
     {
      "name": "Yahoo News, quoting the Polish command",
@@ -2770,6 +2861,11 @@ window.WW3 = {
      "name": "TVN24, quoting prosecutors (Polish)",
      "date": "2026-12-27",
      "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
+    },
+    {
+     "name": "LaPresse",
+     "date": "2026-12-28",
+     "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
     }
    ],
    "quotes": [
@@ -2822,17 +2918,33 @@ window.WW3 = {
      "source": "TVN24, quoting prosecutors (Polish)",
      "quote": "W niedzielę rzecznik Prokuratury Okręgowej w Lublinie Marcin Kozak poinformował",
      "url": "https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108"
+    },
+    {
+     "source": "LaPresse",
+     "quote": "allegedly by a Russian drone. This is not true",
+     "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
+    },
+    {
+     "source": "LaPresse",
+     "quote": "The target was hit, so the drone could not have flown toward Polish territory",
+     "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
+    },
+    {
+     "source": "LaPresse",
+     "quote": "they struck one of the targets in the Rivne region",
+     "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
     }
    ],
-   "why": "Poland is not in that war, and its military put the crossing on the record. One drone, broken windows, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
-   "gains": "Said by Poland's military command and prosecutors. Russia's account is not on the pages we read. What will the tests on the wreckage show?",
-   "use": "Keep both halves of what Poland said: a Russian drone came down there, and it was likely not on purpose.",
+   "why": "Poland is not in that war, and its military put the crossing on the record. The rule counts the word of the country it happened to, so Russia's denial does not change the points. One drone, broken windows, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
+   "gains": "Said by Poland's military command and prosecutors, and denied by Russia's president. What will the tests on the wreckage show?",
+   "use": "Two governments now disagree. The wreckage is in Poland, so look for the test results.",
    "short": "Poland: Russian drone came down, likely unintentional",
    "rail": "Poland says a Russian drone came down in its southeast; likely unintentional, no one hurt.",
    "derived": [
     "December 26 is the Saturday on the page",
     "December 27 is the Sunday (niedziela) on the Polish page",
-    "three farms is trzy gospodarstwa rolne on the Polish page"
+    "three farms is trzy gospodarstwa rolne on the Polish page",
+    "December 28 is the date of the LaPresse page"
    ]
   },
   {
@@ -3065,9 +3177,9 @@ window.WW3 = {
      "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
     }
    ],
-   "why": "Context, zero points. These reports describe no fighting, and no order moving forces against Cuba is on the record. Words alone do not score.",
-   "gains": "Said by a cruise passenger's video, ship tracking data, a Pentagon official and both governments. Why is the ship there now, and what were its orders?",
-   "use": "Watch for a formal order or a vote in Congress. A ship seen at sea is not either one.",
+   "why": "Context, zero points. A ship seen at sea is not fighting, and words alone do not score. The US has since struck Havana; that is listed and scored on its own.",
+   "gains": "Said by a cruise passenger's video, ship tracking data, a Pentagon official and both governments. What were the ship's orders on December 24?",
+   "use": "Read this next to the later strike on Havana, and compare what officials said before it with what they said after.",
    "short": "US Navy ship filmed off Cuba's north coast"
   },
   {
@@ -3852,8 +3964,357 @@ window.WW3 = {
    "gains": "Said by the head of Iran's atomic energy organization to state media. What would the UN's inspectors find if they were let in?",
    "use": "Watch for an agreed inspection plan. That is what would turn claims into something checked.",
    "short": "Iran says its nuclear work has not slowed"
+  },
+  {
+   "id": "us-strike-havana-dec-28",
+   "date": "2026-12-28",
+   "grade": "record",
+   "rule": "widens",
+   "size": "medium",
+   "theater": "Americas",
+   "status": "scored",
+   "event": "us-strike-havana-2026-12-28",
+   "text": "US fighter jets struck a naval shipyard in Havana early on December 28. The US president said it was to remove a drone and missile program. Cuba's president confirmed the strike, said one person was injured, and said his country has no weapons for attacking the US. AP reports the US has not shown evidence for its claim. Cuba cut its remaining diplomatic ties with the US and had not struck back when AP reported it. Both sides left a door open: the US president said he is willing to talk, and Cuba's president said he wants to avoid escalation.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-28",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "name": "NBC News",
+     "date": "2026-12-28",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    },
+    {
+     "name": "AP via OPB",
+     "date": "2026-12-28",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Monday, December 28, 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "The attack targeted a “facility belonging to the Revolutionary Armed Forces’ business system”, damaging its infrastructure and injuring one person, he said in a post on X",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "said F-35 fighter jets carried out the overnight attack",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "source": "NBC News",
+     "quote": "The strikes on a naval shipyard in Havana",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    },
+    {
+     "source": "NBC News",
+     "quote": "insisted the country had no offensive weapons to attack the U.S.",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "the U.S. has not provided evidence that the island nation has such capabilities or posed an imminent threat",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "Cuba responded by severing remaining diplomatic ties with the U.S.",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "Cuba made no immediate move to retaliate militarily",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "Trump said his administration was willing to talk with Cuba’s leaders",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "said he wanted to avoid military escalation",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "AP via OPB",
+     "quote": "a war with Iran",
+     "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "source": "NBC News",
+     "quote": "what he described as a significant drone and missile program that posed a threat to the U.S.",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    },
+    {
+     "source": "NBC News",
+     "quote": "will appear before the Senate Intelligence Committee on Jan. 5",
+     "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    }
+   ],
+   "why": "Both governments confirmed it. The US is at war with Iran, and Cuba is not in that war. Medium: real damage in a capital city and one person hurt, no one reported killed on the pages read. It would be big if deaths are confirmed or if Cuba's forces join the fighting.",
+   "gains": "Said by the US president and defense secretary, and by Cuba's president. What evidence will the US show, and what will Congress hear when it is briefed?",
+   "use": "Keep two things apart: that the strike happened is confirmed by both sides; the reason given for it has not been shown.",
+   "short": "The US struck a naval shipyard in Havana",
+   "rail": "The US struck a naval shipyard in Havana. Cuba confirmed it and said one person was injured."
+  },
+  {
+   "id": "cuba-airspace-us-airlines-dec-28",
+   "date": "2026-12-28",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Americas",
+   "status": "context",
+   "text": "The US aviation regulator barred US airlines from Cuban airspace on December 28, then extended the ban to Tuesday morning. It was not a blanket ban on foreign airlines. The European Union recommended that airlines avoid Cuban airspace through January 4.",
+   "sources": [
+    {
+     "name": "The National News Desk",
+     "date": "2026-12-28",
+     "url": "https://thenationaldesk.com/news/americas-news-now/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
+    },
+    {
+     "name": "Arab News",
+     "date": "2026-12-28",
+     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The National News Desk",
+     "quote": "temporarily barred U.S. airlines and other U.S. aircraft from operating in Cuban airspace Monday",
+     "url": "https://thenationaldesk.com/news/americas-news-now/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
+    },
+    {
+     "source": "The National News Desk",
+     "quote": "it did not amount to a blanket FAA ban on foreign airlines",
+     "url": "https://thenationaldesk.com/news/americas-news-now/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
+    },
+    {
+     "source": "Arab News",
+     "quote": "the FAA later extended it to 9 a.m. Eastern time Tuesday",
+     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+    },
+    {
+     "source": "Arab News",
+     "quote": "recommended that airlines avoid Cuban airspace through Jan. 4",
+     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+    },
+    {
+     "source": "Arab News",
+     "quote": "The European Union on Monday recommended that airlines avoid Cuban airspace",
+     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+    }
+   ],
+   "why": "Context, zero points. This is part of the same event as the strike on Havana, and one event scores once. The US restricted its own airlines; we found no report of Cuba closing its airspace.",
+   "gains": "Said by the US aviation regulator and the European Union. When will each notice be lifted?",
+   "use": "If you or family have a flight to or over Cuba, check with the airline before you leave for the airport.",
+   "short": "US airlines barred from Cuban airspace for now",
+   "derived": [
+    "December 28 is the Monday on both pages"
+   ]
+  },
+  {
+   "id": "putin-stubb-call-dec-28",
+   "date": "2026-12-28",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "putin-stubb-call-2026-12-28",
+   "text": "Russia's president phoned Finland's president on December 28 about the missile Finland shot down. Finland's president said he apologized. Russia's president said on television that Russia is investigating and will do everything it can to stop it happening again. Finland asked for a full explanation.",
+   "sources": [
+    {
+     "name": "CBC News (Reuters)",
+     "date": "2026-12-28",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "name": "Daily Sabah",
+     "date": "2026-12-28",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "Stubb said Putin had initiated Monday's phone call and that it had lasted some 45 minutes",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "He apologized to Finland for what had happened",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "will do everything in our power to ensure that such incidents do not recur in the future",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "President Stubb demanded a full explanation from Russia about the course of events",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "Daily Sabah",
+     "quote": "Helsinki, Finland, Dec. 28, 2026",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
+    },
+    {
+     "source": "Daily Sabah",
+     "quote": "Putin has expressed regret over a cruise missile straying into Finland during a phone call",
+     "url": "https://www.dailysabah.com/world/europe/putin-admits-apologizes-for-missile-entering-finnish-airspace"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "I assured the president of Finland that the Russian side is conducting",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "Putin said in televised remarks",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    },
+    {
+     "source": "CBC News (Reuters)",
+     "quote": "a thorough investigation and will do everything in our power",
+     "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+    }
+   ],
+   "why": "The leaders of Russia and a NATO country spoke directly, and both confirmed it. Small under the talks rule, like the October call. The missile itself is a separate event and still counts.",
+   "gains": "Said by Finland's president and by Russia's president on television. Will the investigation be published, and will it match what Finland finds?",
+   "use": "An apology between neighbours is news too. Notice whether it gets as much airtime as the missile did.",
+   "short": "Russia's president apologized to Finland by phone",
+   "rail": "Russia's president phoned Finland's president about the missile; Finland says he apologized."
+  },
+  {
+   "id": "fico-putin-moscow-dec-28",
+   "date": "2026-12-28",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "fico-putin-2026-12-28",
+   "text": "Slovakia's prime minister met Russia's president in Moscow on December 28. Slovakia is a NATO member. They discussed the war in Ukraine and energy. The prime minister said he proposed more frequent ceasefires and prisoner exchanges. He is known for close ties with Russia's president.",
+   "sources": [
+    {
+     "name": "The Moscow Times",
+     "date": "2026-12-28",
+     "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+    },
+    {
+     "name": "Euronews",
+     "date": "2026-12-28",
+     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+    },
+    {
+     "name": "NATO, member countries",
+     "date": "2026-12-28",
+     "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Moscow Times",
+     "quote": "held informal talks with Russian President Vladimir Putin, who said at the start of their meeting that they would exchange views on the conflict in Ukraine",
+     "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+    },
+    {
+     "source": "The Moscow Times",
+     "quote": "Fico also said he had proposed more frequent ceasefires and prisoner exchanges between Russia and Ukraine",
+     "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+    },
+    {
+     "source": "Euronews",
+     "quote": "Monday, 28 December 2026",
+     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+    },
+    {
+     "source": "Euronews",
+     "quote": "Fico has maintained close personal ties with Putin",
+     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+    },
+    {
+     "source": "The Moscow Times",
+     "quote": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+     "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+    },
+    {
+     "source": "NATO, member countries",
+     "quote": "marking the accession of Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia",
+     "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+    }
+   ],
+   "why": "A NATO country's prime minister and Russia's president met in person, on the record. Small under the talks rule, read the same way as the October call by two other NATO leaders. Nothing was agreed on the pages read.",
+   "gains": "Said by Slovakia's prime minister and Russia's president. Who was he speaking for, and did Russia answer the ceasefire proposal?",
+   "use": "A meeting is not a deal. Look for what each side says was agreed, and whether the other side says the same.",
+   "short": "Slovakia's leader met Russia's president in Moscow",
+   "rail": "Slovakia's prime minister met Russia's president in Moscow and raised ceasefires."
+  },
+  {
+   "id": "pow-swap-planned-dec-30",
+   "date": "2026-12-28",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "A Ukrainian negotiator said on December 28 that 700 Ukrainian prisoners of war will come home in an exchange with Russia on December 30, during the New Year truce.",
+   "sources": [
+    {
+     "name": "Kyiv Independent",
+     "date": "2026-12-28",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Kyiv Independent",
+     "quote": "Seven hundred Ukrainians will return home from Russian captivity on Dec. 30",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "said on Dec. 28",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "700 Ukrainian POWs to return home in Dec. 30 exchange",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "The swap will come during the second of three short ceasefires",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "Ukrainian negotiator and Servant of the People parliamentary leader David Arakhamia said on Dec. 28",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "Kyiv Independent",
+     "quote": "for Ukrainian Christmas, New Year, and Russian Christmas respectively",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    }
+   ],
+   "why": "Context, zero points. A planned swap is not a swap. If both sides confirm it happened, it can be scored under war narrows.",
+   "gains": "Said by Ukraine's negotiator. Will Russia confirm the same number and the same day?",
+   "use": "Check back on December 30 and see whether both sides report the same count.",
+   "short": "Next prisoner exchange planned for December 30"
   }
  ],
- "checked": "2026-12-27",
- "swept": "2026-12-27"
+ "checked": "2026-12-28",
+ "swept": "2026-12-28"
 };
