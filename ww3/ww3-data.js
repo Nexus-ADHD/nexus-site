@@ -960,11 +960,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more tankers were struck near Oman and one crew member was injured. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more tankers were struck near Oman and one crew member was injured. Separately, India said a sailor on the cargo ship Ocean Freedom died after a drone attack in the strait that same day. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1020,6 +1020,26 @@ window.WW3 = {
      "name": "Middle East Eye, December 28",
      "date": "2026-12-28",
      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-tanker-struck-unknown-projectile-hormuz"
+    },
+    {
+     "name": "Gulf News, December 29",
+     "date": "2026-12-29",
+     "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+     "name": "WHBL (Reuters)",
+     "date": "2026-12-29",
+     "url": "https://whbl.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+    },
+    {
+     "name": "JNS",
+     "date": "2026-12-29",
+     "url": "https://www.jns.org/news/world/indian-seafarer-killed-in-drone-attack-on-ship-in-strait-of-hormuz"
+    },
+    {
+     "name": "The Wire",
+     "date": "2026-12-29",
+     "url": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"
     }
    ],
    "quotes": [
@@ -1132,16 +1152,61 @@ window.WW3 = {
      "source": "GMA News (Reuters)",
      "quote": "was struck by an unknown projectile 9 nautical miles east of Kumzar, Oman, injuring one crew member, UKMTO said",
      "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+    },
+    {
+     "source": "Gulf News, December 29",
+     "quote": "A tanker was struck by an unknown projectile while sailing through the Strait of Hormuz, the United Kingdom Maritime Trade Operations (UKMTO) reported on Tuesday, Dec. 29, 2026",
+     "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+     "source": "Gulf News, December 29",
+     "quote": "All crew members were reported \"safe\"",
+     "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+    },
+    {
+     "source": "WHBL (Reuters)",
+     "quote": "An unidentified projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq's Al Faw on Tuesday",
+     "url": "https://whbl.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+    },
+    {
+     "source": "JNS",
+     "quote": "An Indian seafarer died of injuries sustained in a drone attack on the Antigua and Barbuda-flagged vessel Ocean Freedom on Monday, Indian Ports, Shipping and Waterways Minister Sarbananda Sonowal announced on Tuesday",
+     "url": "https://www.jns.org/news/world/indian-seafarer-killed-in-drone-attack-on-ship-in-strait-of-hormuz"
+    },
+    {
+     "source": "JNS",
+     "quote": "did not say who was responsible for the attack",
+     "url": "https://www.jns.org/news/world/indian-seafarer-killed-in-drone-attack-on-ship-in-strait-of-hormuz"
+    },
+    {
+     "source": "The Wire",
+     "quote": "India on Tuesday (December 29) strongly condemned an attack on an Antigua and Barbuda-flagged commercial vessel in the Strait of Hormuz",
+     "url": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"
+    },
+    {
+     "source": "The Wire",
+     "quote": "came under attack on Monday, December 28, 2026",
+     "url": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"
+    },
+    {
+     "source": "The Wire",
+     "quote": "a drone attack on the cargo ship",
+     "url": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"
+    },
+    {
+     "source": "WHBL (Reuters)",
+     "quote": "damage, casualties or environmental impact were reported",
+     "url": "https://whbl.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
     }
    ],
    "theater": "Middle East",
-   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea route, from the Gulf out through Hormuz.",
-   "gains": "Said by the UK maritime trade office, and by Qatar, which blames Iran for one strike. Who fired on the others, and who has shown it?",
+   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea route. India's government confirmed that a sailor died on one more ship. The rule asks for the owner, the flag country, a navy or the maritime office to confirm a strike, and we have not found that for this ship. If one does, the run becomes big.",
+   "gains": "Said by the UK maritime trade office, by India, which has not said who was responsible for the death, and by Qatar, which blames Iran for one strike. Who fired, and who has shown it?",
    "use": "Watch the maritime trade office's alerts and the insurers' war-risk notices.",
-   "short": "Repeated strikes on tankers near Hormuz",
+   "short": "Repeated strikes on ships near Hormuz; one sailor died",
    "status": "scored",
    "event": "hormuz-strikes-2026-12",
-   "rail": "Tankers were struck again and again near the Strait of Hormuz.",
+   "rail": "Ships were struck again and again near the Strait of Hormuz. India says one sailor died.",
    "derived": [
     "December 25 is the Friday on the maritime office's warning",
     "December 28 is the Monday on the maritime office's reports"
@@ -2845,7 +2910,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "poland-drone-2026-12-26",
-   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt. Russia's president denied it on December 28 and said the drone hit its target in the Rivne region, which is in Ukraine.",
+   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt. Poland's prime minister said on December 29 that intelligence services had determined the drone was Russian. Russia's president denied on December 28 that a Russian drone entered Poland, and said the drone hit its target in the Rivne region, which is in Ukraine.",
    "sources": [
     {
      "name": "Yahoo News, quoting the Polish command",
@@ -2866,6 +2931,11 @@ window.WW3 = {
      "name": "LaPresse",
      "date": "2026-12-28",
      "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
+    },
+    {
+     "name": "Journal Gazette (AP)",
+     "date": "2026-12-29",
+     "url": "https://www.journalgazette.net/news/world/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike/article_d36a7a08-431f-5ea3-b348-ec3506b278f1.html"
     }
    ],
    "quotes": [
@@ -2933,29 +3003,40 @@ window.WW3 = {
      "source": "LaPresse",
      "quote": "they struck one of the targets in the Rivne region",
      "url": "https://uk.lapresse.it/world-en/2026/12/28/poland-putin-denies-russian-drone-entered-polish-airspace-on-december-26/"
+    },
+    {
+     "source": "Journal Gazette (AP)",
+     "quote": "Polish Prime Minister Donald Tusk said Tuesday that his country's intelligence services have determined that a drone that crashed in Poland over the weekend was Russian",
+     "url": "https://www.journalgazette.net/news/world/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike/article_d36a7a08-431f-5ea3-b348-ec3506b278f1.html"
+    },
+    {
+     "source": "Journal Gazette (AP)",
+     "quote": "had been manufactured in recent weeks in Russia",
+     "url": "https://www.journalgazette.net/news/world/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike/article_d36a7a08-431f-5ea3-b348-ec3506b278f1.html"
     }
    ],
    "why": "Poland is not in that war, and its military put the crossing on the record. The rule counts the word of the country it happened to, so Russia's denial does not change the points. One drone, broken windows, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
-   "gains": "Said by Poland's military command and prosecutors, and denied by Russia's president. What will the tests on the wreckage show?",
-   "use": "Two governments now disagree. The wreckage is in Poland, so look for the test results.",
+   "gains": "Said by Poland's prime minister, military command and prosecutors, and denied by Russia's president. Will Poland publish what its services found?",
+   "use": "Two governments disagree. Look for the evidence itself, not only the statement about it.",
    "short": "Poland: Russian drone came down, likely unintentional",
    "rail": "Poland says a Russian drone came down in its southeast; likely unintentional, no one hurt.",
    "derived": [
     "December 26 is the Saturday on the page",
     "December 27 is the Sunday (niedziela) on the Polish page",
     "three farms is trzy gospodarstwa rolne on the Polish page",
-    "December 28 is the date of the LaPresse page"
+    "December 28 is the date of the LaPresse page",
+    "December 29 is the Tuesday on the AP page"
    ]
   },
   {
    "id": "gallabat-crossing-shut-dec-25",
-   "date": "2026-12-25",
-   "grade": "context",
-   "rule": null,
-   "size": null,
+   "date": "2026-12-27",
+   "grade": "record",
+   "rule": "shut",
+   "size": "small",
    "theater": "Africa",
-   "status": "context",
-   "text": "Sudanese authorities closed the Gallabat border crossing with Ethiopia until further notice on December 25, after fighting there. The paramilitary force fighting Sudan's army says its alliance took the crossing. The report says neither side's account has been independently verified.",
+   "status": "scored",
+   "text": "Sudan's foreign minister said on December 27 that Sudan had shut the Gallabat border crossing with Ethiopia for security reasons and was recalling its ambassador for consultations. A state security committee had first closed the crossing on December 25, after fighting there. The paramilitary force fighting Sudan's army says its alliance took the crossing, and neither side's account has been independently verified. Ethiopia denies helping that force.",
    "sources": [
     {
      "name": "Daily Sabah (AFP)",
@@ -2971,6 +3052,16 @@ window.WW3 = {
      "name": "Horseed Media",
      "date": "2026-12-26",
      "url": "https://horseedmedia.net/en/sudan-closes-gallabat-crossing-after-attack-it-says-rsf-launched-from-ethiopia/429304/"
+    },
+    {
+     "name": "Al Jazeera, December 29",
+     "date": "2026-12-29",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+    },
+    {
+     "name": "Radio Tamazuj",
+     "date": "2026-12-27",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
     }
    ],
    "quotes": [
@@ -2998,15 +3089,48 @@ window.WW3 = {
      "source": "Horseed Media",
      "quote": "was closed until further notice on Friday",
      "url": "https://horseedmedia.net/en/sudan-closes-gallabat-crossing-after-attack-it-says-rsf-launched-from-ethiopia/429304/"
+    },
+    {
+     "source": "Al Jazeera, December 29",
+     "quote": "Khartoum had shut the Gallabat-Matema border crossing with Ethiopia for security reasons and was recalling its ambassador to Ethiopia for consultations",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+    },
+    {
+     "source": "Al Jazeera, December 29",
+     "quote": "Ethiopia denies the charges",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+    },
+    {
+     "source": "Radio Tamazuj",
+     "quote": "closed the Gallabat-Metema border crossing following what it described as an attack launched from Ethiopian territory, Foreign Minister Mohieddin Salim said on Sunday",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+    },
+    {
+     "source": "Radio Tamazuj",
+     "quote": "taken on the direct instructions of the Security and Defence Council",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+    },
+    {
+     "source": "Radio Tamazuj",
+     "quote": "December 27, 2026",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+    },
+    {
+     "source": "Radio Tamazuj",
+     "quote": "Sudan's Security and Defence Council declared Ethiopia an aggressor state",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
     }
    ],
-   "why": "Context, zero points. A state security committee shut the crossing during a battle, and who holds it is disputed. It could score under border shut if Sudan's government orders its border closed to Ethiopia as a rival.",
-   "gains": "Said by Sudanese authorities. The two sides fighting there give opposite accounts of who holds the crossing. Who controls it now, and what would reopen it?",
-   "use": "Watch whether people and trade can cross again, and whether Sudan's national government announces a wider closure.",
-   "short": "Sudan shut a main crossing with Ethiopia",
+   "why": "Listed at zero until now because a local committee shut it during a battle. Sudan's national government has since put the closure on the record, for security reasons, against a neighbour it calls an aggressor. One crossing, not the whole border: small.",
+   "gains": "Said by Sudan's foreign minister. The two sides fighting there give opposite accounts of who holds the crossing. Who controls it now, and what would reopen it?",
+   "use": "Watch whether people and trade can cross again, and whether the closure spreads to the rest of the border.",
+   "short": "Sudan shut a crossing with Ethiopia",
    "derived": [
-    "December 25 is the Friday on the page"
-   ]
+    "December 25 is the Friday on the page",
+    "December 27 is the Sunday on both pages"
+   ],
+   "event": "gallabat-crossing-2026-12",
+   "rail": "Sudan's government shut its Gallabat crossing with Ethiopia for security reasons."
   },
   {
    "id": "sudan-rsf-from-ethiopia-dec-25",
@@ -3846,18 +3970,23 @@ window.WW3 = {
   },
   {
    "id": "us-iran-direct-talks-letter-dec-27",
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "grade": "context",
    "rule": null,
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "The United States sent Iran a message this month asking for direct talks within days and saying it would stop using go-betweens, Axios reported on December 27. A senior Iranian official confirmed the message arrived and said Iran has not yet responded.",
+   "text": "The United States sent Iran a message this month asking for direct talks within days and saying it would stop using go-betweens, Axios reported on December 27. Iran's foreign ministry has now confirmed the message. It said direct talks would be meaningless unless they address sanctions and the US naval blockade, and that it had already replied with its demands.",
    "sources": [
     {
      "name": "Jerusalem Post, on the letter",
      "date": "2026-12-27",
      "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "name": "The Defense Post",
+     "date": "2026-12-29",
+     "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
     }
    ],
    "quotes": [
@@ -3878,34 +4007,34 @@ window.WW3 = {
     },
     {
      "source": "Jerusalem Post, on the letter",
-     "quote": "a senior Iranian official confirmed that Washington sent a message to Tehran earlier this month asking for direct talks",
-     "url": "https://www.jpost.com/middle-east/article-919520"
-    },
-    {
-     "source": "Jerusalem Post, on the letter",
-     "quote": "Tehran has not yet responded",
-     "url": "https://www.jpost.com/middle-east/article-919520"
-    },
-    {
-     "source": "Jerusalem Post, on the letter",
      "quote": "which cited a copy of the memo",
-     "url": "https://www.jpost.com/middle-east/article-919520"
-    },
-    {
-     "source": "Jerusalem Post, on the letter",
-     "quote": "the official told Reuters",
      "url": "https://www.jpost.com/middle-east/article-919520"
     },
     {
      "source": "Jerusalem Post, on the letter",
      "quote": "Axios reported on Sunday",
      "url": "https://www.jpost.com/middle-east/article-919520"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "direct negotiations with the United States would be meaningless unless they address sanctions and the US naval blockade, confirming that Washington proposed direct talks this month",
+     "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "Tehran had replied without delay, restating its demands",
+     "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
+    },
+    {
+     "source": "The Defense Post",
+     "quote": "Foreign Ministry spokesman Esmaeil Baqaei said",
+     "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
     }
    ],
-   "why": "Context, zero points. The rule scores direct talks that happen. An offer that has not been answered does not move the needle.",
-   "gains": "Said by Axios from a copy of the message, and by an unnamed Iranian official to Reuters. Will Iran answer, and through whom?",
-   "use": "An offer and a meeting are different things. Look for both governments naming a date and a place.",
-   "short": "US asked Iran for direct talks; no answer yet"
+   "why": "Context, zero points. The rule scores direct talks that happen. An offer answered with conditions does not move the needle.",
+   "gains": "Said by Axios from a copy of the message, and by Iran's foreign ministry. Will either side change its terms, and through whom?",
+   "use": "Conditions are not the same as a refusal to talk. Look for both governments naming a date and a place.",
+   "short": "Iran: no direct talks unless sanctions are on the table"
   },
   {
    "id": "iran-nuclear-chief-words-dec-27",
@@ -3974,7 +4103,7 @@ window.WW3 = {
    "theater": "Americas",
    "status": "scored",
    "event": "us-strike-havana-2026-12-28",
-   "text": "US fighter jets struck a naval shipyard in Havana early on December 28. The US president said it was to remove a drone and missile program. Cuba's president confirmed the strike, said one person was injured, and said his country has no weapons for attacking the US. AP reports the US has not shown evidence for its claim. Cuba cut its remaining diplomatic ties with the US and had not struck back when AP reported it. Both sides left a door open: the US president said he is willing to talk, and Cuba's president said he wants to avoid escalation.",
+   "text": "US fighter jets struck a naval shipyard in Havana early on December 28. The US president said it was to remove a drone and missile program. Cuba's president confirmed the strike, said one person was injured, and said his country has no weapons for attacking the US. AP reports the US has not shown evidence for its claim. Cuba cut its remaining diplomatic ties with the US and had not struck back when AP reported it. The UN Security Council met on December 29 and took no vote. Both sides left a door open: the US president said he is willing to talk, and Cuba's president said he wants to avoid escalation.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -3990,6 +4119,11 @@ window.WW3 = {
      "name": "AP via OPB",
      "date": "2026-12-28",
      "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    },
+    {
+     "name": "Latin Times",
+     "date": "2026-12-29",
+     "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
     }
    ],
    "quotes": [
@@ -4057,6 +4191,21 @@ window.WW3 = {
      "source": "NBC News",
      "quote": "will appear before the Senate Intelligence Committee on Jan. 5",
      "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    },
+    {
+     "source": "Latin Times",
+     "quote": "The UN Security Council met in emergency session Tuesday on the U.S. strikes on Cuba and adopted no measure",
+     "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
+    },
+    {
+     "source": "Latin Times",
+     "quote": "the 15-member body put nothing to a vote",
+     "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
+    },
+    {
+     "source": "Latin Times",
+     "quote": "New York City, US, December 29, 2026",
+     "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
     }
    ],
    "why": "Both governments confirmed it. The US is at war with Iran, and Cuba is not in that war. Medium: real damage in a capital city and one person hurt, no one reported killed on the pages read. It would be big if deaths are confirmed or if Cuba's forces join the fighting.",
@@ -4067,13 +4216,13 @@ window.WW3 = {
   },
   {
    "id": "cuba-airspace-us-airlines-dec-28",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "grade": "context",
    "rule": null,
    "size": null,
    "theater": "Americas",
    "status": "context",
-   "text": "The US aviation regulator barred US airlines from Cuban airspace on December 28, then extended the ban to Tuesday morning. It was not a blanket ban on foreign airlines. The European Union recommended that airlines avoid Cuban airspace through January 4.",
+   "text": "The US aviation regulator barred US airlines from Cuban airspace on December 28. On December 29 it eased the ban, letting flights resume in parts of that airspace and keeping another part closed. It was not a blanket ban on foreign airlines. The European regulator advises European airlines to avoid Cuban airspace until January 4.",
    "sources": [
     {
      "name": "The National News Desk",
@@ -4081,9 +4230,9 @@ window.WW3 = {
      "url": "https://thenationaldesk.com/news/americas-news-now/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
     },
     {
-     "name": "Arab News",
-     "date": "2026-12-28",
-     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+     "name": "Yahoo Finance (Reuters)",
+     "date": "2026-12-29",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
     }
    ],
    "quotes": [
@@ -4098,27 +4247,37 @@ window.WW3 = {
      "url": "https://thenationaldesk.com/news/americas-news-now/faa-federal-aviation-administration-halts-us-flights-in-cuban-airspace-after-military-strikes-on-havana-emergency-restriction-american-airlines-southwest-president-trump"
     },
     {
-     "source": "Arab News",
-     "quote": "the FAA later extended it to 9 a.m. Eastern time Tuesday",
-     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+     "source": "Yahoo Finance (Reuters)",
+     "quote": "Dec 29 (Reuters)",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
     },
     {
-     "source": "Arab News",
-     "quote": "recommended that airlines avoid Cuban airspace through Jan. 4",
-     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+     "source": "Yahoo Finance (Reuters)",
+     "quote": "scaled back its ban on US airlines flying over Cuba on Tuesday",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
     },
     {
-     "source": "Arab News",
-     "quote": "The European Union on Monday recommended that airlines avoid Cuban airspace",
-     "url": "https://arabnews.com/world/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba-3018096"
+     "source": "Yahoo Finance (Reuters)",
+     "quote": "EASA has separately advised European airlines to avoid Cuban airspace until January 4",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
+    },
+    {
+     "source": "Yahoo Finance (Reuters)",
+     "quote": "allowing flights to resume in parts of the country's airspace",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
+    },
+    {
+     "source": "Yahoo Finance (Reuters)",
+     "quote": "flights would remain prohibited in part of the Havana flight information region",
+     "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
     }
    ],
-   "why": "Context, zero points. This is part of the same event as the strike on Havana, and one event scores once. The US restricted its own airlines; we found no report of Cuba closing its airspace.",
-   "gains": "Said by the US aviation regulator and the European Union. When will each notice be lifted?",
+   "why": "Context, zero points. The US restricted its own airlines for safety after its own strike; it did not close a border to a rival. Easing that scores nothing for the same reason. We found no report of Cuba closing its airspace.",
+   "gains": "Said by the US aviation regulator and the European one. When will the last part reopen?",
    "use": "If you or family have a flight to or over Cuba, check with the airline before you leave for the airport.",
-   "short": "US airlines barred from Cuban airspace for now",
+   "short": "US eased its limits on flights over Cuba",
    "derived": [
-    "December 28 is the Monday on both pages"
+    "December 28 is the Monday on the page"
    ]
   },
   {
@@ -4263,18 +4422,28 @@ window.WW3 = {
   },
   {
    "id": "pow-swap-planned-dec-30",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "grade": "context",
    "rule": null,
    "size": null,
    "theater": "Europe",
    "status": "context",
-   "text": "A Ukrainian negotiator said on December 28 that 700 Ukrainian prisoners of war will come home in an exchange with Russia on December 30, during the New Year truce.",
+   "text": "Russia and Ukraine both say they will exchange prisoners of war again, 700 from each side. Ukraine's negotiator gave December 30 as the day; Russia's says it will take place on December 30 and 31. No report we read says it has happened yet.",
    "sources": [
     {
      "name": "Kyiv Independent",
      "date": "2026-12-28",
      "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "name": "TASS",
+     "date": "2026-12-29",
+     "url": "https://tass.com/politics/2242841"
+    },
+    {
+     "name": "ABC News Australia",
+     "date": "2026-12-30",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
     }
    ],
    "quotes": [
@@ -4285,36 +4454,262 @@ window.WW3 = {
     },
     {
      "source": "Kyiv Independent",
-     "quote": "said on Dec. 28",
-     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
-    },
-    {
-     "source": "Kyiv Independent",
      "quote": "700 Ukrainian POWs to return home in Dec. 30 exchange",
-     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
-    },
-    {
-     "source": "Kyiv Independent",
-     "quote": "The swap will come during the second of three short ceasefires",
-     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
-    },
-    {
-     "source": "Kyiv Independent",
-     "quote": "Ukrainian negotiator and Servant of the People parliamentary leader David Arakhamia said on Dec. 28",
      "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
     },
     {
      "source": "Kyiv Independent",
      "quote": "for Ukrainian Christmas, New Year, and Russian Christmas respectively",
      "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says"
+    },
+    {
+     "source": "TASS",
+     "quote": "MOSCOW, December 29",
+     "url": "https://tass.com/politics/2242841"
+    },
+    {
+     "source": "TASS",
+     "quote": "Another prisoner exchange under the 700 for 700 formula",
+     "url": "https://tass.com/politics/2242841"
+    },
+    {
+     "source": "TASS",
+     "quote": "on December 30-31",
+     "url": "https://tass.com/politics/2242841"
+    },
+    {
+     "source": "ABC News Australia",
+     "quote": "confirmed the swap and said it would stretch over two days",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
+    {
+     "source": "ABC News Australia",
+     "quote": "said Davyd Arakhamia, the parliamentary head of Ukraine's governing party",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
+    {
+     "source": "ABC News Australia",
+     "quote": "Vladimir Medinsky, Russia's chief negotiator in talks, confirmed the swap",
+     "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
     }
    ],
    "why": "Context, zero points. A planned swap is not a swap. If both sides confirm it happened, it can be scored under war narrows.",
-   "gains": "Said by Ukraine's negotiator. Will Russia confirm the same number and the same day?",
-   "use": "Check back on December 30 and see whether both sides report the same count.",
-   "short": "Next prisoner exchange planned for December 30"
+   "gains": "Said by negotiators for both Ukraine and Russia. Will both report the same count once it is done?",
+   "use": "Check back on December 31 and see whether both sides report the same count.",
+   "short": "Both sides plan another prisoner exchange this week"
+  },
+  {
+   "id": "north-korea-missile-units-dec-29",
+   "date": "2026-12-29",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Asia",
+   "status": "context",
+   "text": "North Korea's leader condemned the US strikes on Cuba in a speech to parliament on December 29 and vowed to expand his nuclear forces. He said two new units with long-range mobile missiles will go on combat alert in January 2027. He also said he still has good feelings toward the US president.",
+   "sources": [
+    {
+     "name": "ABC News (AP)",
+     "date": "2026-12-29",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "ABC News (AP)",
+     "quote": "rubber-stamp parliament in Pyongyang on Tuesday, Kim condemned U.S. airstrikes on Cuba",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    },
+    {
+     "source": "ABC News (AP)",
+     "quote": "two new strategic military units handling mobile ICBMs would enter \"combat alert status\" in January 2027",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    },
+    {
+     "source": "ABC News (AP)",
+     "quote": "he still has \"good feelings\" toward U.S. President Donald Trump",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    },
+    {
+     "source": "ABC News (AP)",
+     "quote": "vowed to further expand his nuclear forces",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    },
+    {
+     "source": "ABC News (AP)",
+     "quote": "state media said Wednesday",
+     "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+    }
+   ],
+   "why": "Context, zero points. Words alone do not count under the nuclear rule, and the units are not on alert yet. If it happens and is on the record, it can be scored as a nuclear step up.",
+   "gains": "Said by North Korea's leader through state media. Why announce it now, and what will outside monitors see in January?",
+   "use": "Hold two things together: the missile announcement and the warm words about the US president came in the same speech.",
+   "short": "North Korea says two missile units go on alert in January",
+   "derived": [
+    "December 29 is the Tuesday on the page"
+   ]
+  },
+  {
+   "id": "south-korea-hormuz-mission-dec-29",
+   "date": "2026-12-29",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "South Korea's parliament voted on December 29 to extend its anti-piracy naval mission and widen its area to waters south of Oman, closer to the Strait of Hormuz. Lawmakers asked the unit to stay out of wars between states; that condition is not legally binding. Iran's foreign ministry said the move violates international law.",
+   "sources": [
+    {
+     "name": "Yahoo News (Reuters)",
+     "date": "2026-12-29",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    },
+    {
+     "name": "Aju Press",
+     "date": "2026-12-29",
+     "url": "https://www.ajupress.com/view/20261229163203521"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "SEOUL, Dec 29 (Reuters) - South Korea's parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "waters south of Oman, closer to the Strait of Hormuz",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "stay out of wars between states and prioritise troop safety, although the conditions are not legally binding",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "violates international law and contributes to U.S. belligerency",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    },
+    {
+     "source": "Aju Press",
+     "quote": "has primarily conducted anti-piracy operations and protected commercial vessels",
+     "url": "https://www.ajupress.com/view/20261229163203521"
+    },
+    {
+     "source": "Yahoo News (Reuters)",
+     "quote": "Iran's Foreign Ministry said South Korea's move",
+     "url": "https://www.yahoo.com/news/world/articles/south-korean-parliament-approves-expanded-070047116.html"
+    }
+   ],
+   "why": "Context, zero points. A vote to widen a patrol area is not a new country fighting. It could score under war spills over if its forces join the fighting.",
+   "gains": "Said by South Korea's parliament, and criticized by Iran's foreign ministry. How close to the strait will the ship sail, and under whose command?",
+   "use": "Read the mission limits before the reactions. What the unit is allowed to do matters more than what either side calls it.",
+   "short": "South Korea widened its naval mission toward Hormuz"
+  },
+  {
+   "id": "pakistan-iran-crossings-dec-29",
+   "date": "2026-12-29",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "Pakistan is reported to have shut two border crossings with Iran to commercial goods and limited banking for some Iranian customers. The report on December 29 rests on unnamed sources, who say it comes amid growing US pressure on Pakistan. We did not find a statement from Pakistan's government.",
+   "sources": [
+    {
+     "name": "Middle East Monitor",
+     "date": "2026-12-29",
+     "url": "https://www.middleeastmonitor.com/20261229-pakistan-tightens-restrictions-on-iran-closes-land-crossings-imposes-banking-curbs/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Middle East Monitor",
+     "quote": "the closure of two border crossings, a ban on Iranian commercial goods entering the country and banking restrictions on some Iranian customers, sources told Al Arabiya",
+     "url": "https://www.middleeastmonitor.com/20261229-pakistan-tightens-restrictions-on-iran-closes-land-crossings-imposes-banking-curbs/"
+    },
+    {
+     "source": "Middle East Monitor",
+     "quote": "amid growing US pressure on Islamabad to scale back its economic and trade ties with Tehran",
+     "url": "https://www.middleeastmonitor.com/20261229-pakistan-tightens-restrictions-on-iran-closes-land-crossings-imposes-banking-curbs/"
+    }
+   ],
+   "why": "Context, zero points. The report rests on unnamed sources and describes trade limits. It could score under border shut if Pakistan says on the record that it closed the crossings for security reasons.",
+   "gains": "Said by unnamed sources to Al Arabiya. What does Pakistan's government say, and can people still cross?",
+   "use": "Look for an official notice from Pakistan before treating this as a closed border.",
+   "short": "Reported: Pakistan shut two Iran crossings to goods",
+   "derived": [
+    "December 29 is the date in the page address"
+   ]
+  },
+  {
+   "id": "iraq-militia-hold-order-dec-27",
+   "date": "2026-12-27",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Middle East",
+   "status": "context",
+   "text": "An Iran-aligned militia in Iraq, Kataib Hezbollah, told its fighters on December 27 to hold off from action until new orders, while mediation with Iraq's government went on. Iraq had arrested several of its senior members after the group claimed an attack on a US base in Kuwait.",
+   "sources": [
+    {
+     "name": "Antiwar.com",
+     "date": "2026-12-27",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "name": "The National",
+     "date": "2026-12-27",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Antiwar.com",
+     "quote": "on Sunday ordered its fighters to stand down after senior members of the group were arrested by the Iraqi government",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "Antiwar.com",
+     "quote": "please hold off from commencing action until new orders are issued",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "Antiwar.com",
+     "quote": "launched an attack on a US base in Kuwait a day earlier",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "The National",
+     "quote": "as mediation efforts were under way to defuse its confrontation with the government",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"
+    },
+    {
+     "source": "Antiwar.com",
+     "quote": "full readiness and exercise the utmost caution and vigilance",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "Antiwar.com",
+     "quote": "the Iraqi government arrested several senior members of Kataib Hezbollah",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "Antiwar.com",
+     "quote": "prompting the Iran-aligned militia",
+     "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    }
+   ],
+   "why": "Context, zero points. The stand-down rule is for governments, and the order asks fighters to stay ready. It still points toward calm and was missed on earlier checks.",
+   "gains": "Said by the militia in its own statement. What did the mediators offer, and will the pause last?",
+   "use": "Calmer news is easy to miss. Watch whether the group and the government reach a written agreement.",
+   "short": "Iraqi militia told its fighters to hold off",
+   "derived": [
+    "December 27 is the Sunday on both pages"
+   ]
   }
  ],
- "checked": "2026-12-28",
- "swept": "2026-12-28"
+ "checked": "2026-12-29",
+ "swept": "2026-12-29"
 };
