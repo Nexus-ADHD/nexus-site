@@ -697,11 +697,11 @@ window.WW3 = {
   },
   {
    "id": "pow-swap-dec-15",
-   "date": "2026-12-15",
+   "date": "2026-12-30",
    "grade": "record",
    "rule": "narrows",
    "size": "small",
-   "text": "Ukraine and Russia exchanged prisoners of war over two days, December 15 and 16. Ukraine brought back 1,002 people. Another 700 from each side were planned to follow by the end of the year.",
+   "text": "Ukraine and Russia exchanged prisoners of war on December 15 and 16, when Ukraine brought back 1,002 people. The next stage came on December 30: each side handed over 350 prisoners, by their own accounts. The same number is due to follow on December 31.",
    "sources": [
     {
      "name": "NPR",
@@ -717,6 +717,21 @@ window.WW3 = {
      "name": "Yahoo News, December 23",
      "date": "2026-12-23",
      "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
+    },
+    {
+     "name": "Ukrinform, on the exchange",
+     "date": "2026-12-30",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "name": "Yahoo News UK, on the exchange",
+     "date": "2026-12-30",
+     "url": "https://uk.news.yahoo.com/russia-ukraine-exchange-prisoners-ahead-133500318.html"
+    },
+    {
+     "name": "Yahoo News UK (France 24)",
+     "date": "2026-12-30",
+     "url": "https://uk.news.yahoo.com/russia-ukraine-swap-350-pows-141225988.html"
     }
    ],
    "quotes": [
@@ -744,16 +759,44 @@ window.WW3 = {
      "source": "Yahoo News, December 23",
      "quote": "another 700 prisoners of war from each side were planned to be exchanged by the end of 2026",
      "url": "https://www.yahoo.com/news/world/articles/leader-ruling-parliamentary-faction-announces-093500598.html"
+    },
+    {
+     "source": "Ukrinform, on the exchange",
+     "quote": "Today saw the third phase of a major prisoner exchange – 350 Ukrainians are returning home",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "source": "Ukrinform, on the exchange",
+     "quote": "will take place on 30 December, with the second phase scheduled for 31 December",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "source": "Yahoo News UK, on the exchange",
+     "quote": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry",
+     "url": "https://uk.news.yahoo.com/russia-ukraine-exchange-prisoners-ahead-133500318.html"
+    },
+    {
+     "source": "Yahoo News UK, on the exchange",
+     "quote": "which will see the same number exchanged on Thursday",
+     "url": "https://uk.news.yahoo.com/russia-ukraine-exchange-prisoners-ahead-133500318.html"
+    },
+    {
+     "source": "Yahoo News UK (France 24)",
+     "quote": "350 Russian service members have been returned",
+     "url": "https://uk.news.yahoo.com/russia-ukraine-swap-350-pows-141225988.html"
     }
    ],
    "theater": "Europe",
-   "why": "Both sides said the exchange happened. A completed swap is a step toward calm, sized like the October swap. The second day is the same event and adds nothing.",
-   "gains": "Said by NPR, quoting Moscow and Kyiv. Why did this exchange happen now, and will the next stage follow?",
-   "use": "Watch for the next exchange the two sides have talked about by the end of December.",
-   "short": "Russia and Ukraine exchanged prisoners again",
+   "why": "Both sides confirmed the exchanges. Ukraine calls this one large exchange with several phases, so it counts once: small, sized like the October swap. The new stage extends the date and adds no extra points.",
+   "gains": "Said by Ukraine's president and Russia's defence ministry. Will the last stage happen on time, and will both report the same count?",
+   "use": "Check on December 31 that the last stage took place.",
+   "short": "Russia and Ukraine exchanged more prisoners",
    "status": "scored",
    "event": "pow-swap-2026-12",
-   "rail": "Russia and Ukraine exchanged prisoners of war over two days in December."
+   "rail": "Russia and Ukraine each handed over 350 more prisoners of war on December 30.",
+   "derived": [
+    "The Thursday on the page is December 31"
+   ]
   },
   {
    "id": "border-talks-dec-16",
@@ -846,7 +889,7 @@ window.WW3 = {
    "grade": "context",
    "rule": null,
    "size": null,
-   "text": "Russia and Ukraine agreed to short holiday truces around New Year and Orthodox Christmas, and Moscow later announced a plan with three of them. The first has since begun and is scored on its own.",
+   "text": "Russia and Ukraine agreed to short holiday truces around New Year and Orthodox Christmas, and Moscow later announced a plan with three of them. The Christmas and New Year truces have since begun, and each is scored on its own.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -857,6 +900,11 @@ window.WW3 = {
      "name": "Al Jazeera, on the swap",
      "date": "2026-12-15",
      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+     "name": "Kyiv Post",
+     "date": "2026-12-30",
+     "url": "https://www.kyivpost.com/post/94256"
     }
    ],
    "quotes": [
@@ -879,13 +927,23 @@ window.WW3 = {
      "source": "Al Jazeera, on the swap",
      "quote": "Kyiv supports the proposed truces",
      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+     "source": "Kyiv Post",
+     "quote": "The ceasefire, the second of three holiday truces brokered by Washington",
+     "url": "https://www.kyivpost.com/post/94256"
+    },
+    {
+     "source": "Al Jazeera, on the swap",
+     "quote": "Moscow announced on Monday that Russia’s military will pause hostilities with Ukraine during three 48-hour ceasefires",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
     }
    ],
    "theater": "Europe",
-   "why": "Context, zero points. An agreed date is not yet quiet guns. The truce that began is scored under war narrows.",
+   "why": "Context, zero points. An agreed date is not yet quiet guns. The truces that began are scored under war narrows.",
    "gains": "Said by both governments, through Al Jazeera. Who will report violations, and will either side publish what it sees?",
    "use": "Check on each truce date whether the guns actually stopped.",
-   "short": "Holiday truces agreed; the first has begun",
+   "short": "Holiday truces agreed; two have begun",
    "status": "context"
   },
   {
@@ -960,11 +1018,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "grade": "record",
    "rule": "shiphit",
-   "size": "medium",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more tankers were struck near Oman and one crew member was injured. Separately, India said a sailor on the cargo ship Ocean Freedom died after a drone attack in the strait that same day. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
+   "size": "big",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more ships were struck near Oman. One was the cargo ship Ocean Freedom, first reported as a tanker. India said a sailor on it died, and the ship's manager confirmed a death on board. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. On December 30 a vehicle carrier was struck off Fujairah in the Emirates and a fire broke out on board. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1040,6 +1098,16 @@ window.WW3 = {
      "name": "The Wire",
      "date": "2026-12-29",
      "url": "https://m.thewire.in/article/travel/matter-of-grave-concern-india-condemns-attack-on-vessel-in-strait-of-hormuz-killing-indian-seafarer"
+    },
+    {
+     "name": "Baird Maritime",
+     "date": "2026-12-30",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes"
+    },
+    {
+     "name": "Yahoo News (Reuters), December 30",
+     "date": "2026-12-30",
+     "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
     }
    ],
    "quotes": [
@@ -1195,21 +1263,52 @@ window.WW3 = {
     },
     {
      "source": "WHBL (Reuters)",
-     "quote": "damage, casualties or environmental impact were reported",
+     "quote": "No damage, casualties or environmental impact were reported",
      "url": "https://whbl.com/2026/12/29/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says/"
+    },
+    {
+     "source": "Baird Maritime",
+     "quote": "Ozellar Ship Management's confirmation that a seafarer on Ocean Freedom was killed",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes"
+    },
+    {
+     "source": "Baird Maritime",
+     "quote": "a projectile struck the starboard side of her bridge about nine nautical miles east of Kumzar, Oman",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes"
+    },
+    {
+     "source": "Baird Maritime",
+     "quote": "UKMTO, which first identified the vessel as a tanker, said the master reported one crewmember injured",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes"
+    },
+    {
+     "source": "Yahoo News (Reuters), December 30",
+     "quote": "Dec 30 (Reuters)",
+     "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), December 30",
+     "quote": "five nautical miles east of Fujairah, causing a fire on",
+     "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), December 30",
+     "quote": "An unidentified projectile struck a vehicle carrier in the Gulf of Oman on Wednesday, five nautical miles east of Fujairah, causing a fire on board",
+     "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
     }
    ],
    "theater": "Middle East",
-   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once, as medium: repeated incidents on one sea route. India's government confirmed that a sailor died on one more ship. The rule asks for the owner, the flag country, a navy or the maritime office to confirm a strike, and we have not found that for this ship. If one does, the run becomes big.",
-   "gains": "Said by the UK maritime trade office, by India, which has not said who was responsible for the death, and by Qatar, which blames Iran for one strike. Who fired, and who has shown it?",
+   "why": "Confirmed by the UK's maritime trade office. This run of strikes counts once: repeated incidents on one sea route. It was medium until December 30. It is now big because a sailor was killed: the maritime office reported the strike, and India's government and the ship's manager confirmed the death.",
+   "gains": "Said by the UK maritime trade office, by the ship's manager and India, which has not said who was responsible for the death, and by Qatar, which blames Iran for one strike. Who fired, and who has shown it?",
    "use": "Watch the maritime trade office's alerts and the insurers' war-risk notices.",
    "short": "Repeated strikes on ships near Hormuz; one sailor died",
    "status": "scored",
    "event": "hormuz-strikes-2026-12",
-   "rail": "Ships were struck again and again near the Strait of Hormuz. India says one sailor died.",
+   "rail": "Ships were struck again and again near the Strait of Hormuz. A sailor was killed, his ship's manager confirmed.",
    "derived": [
     "December 25 is the Friday on the maritime office's warning",
-    "December 28 is the Monday on the maritime office's reports"
+    "December 28 is the Monday on the maritime office's reports",
+    "December 30 is the day the size was changed on this meter"
    ]
   },
   {
@@ -1441,11 +1540,11 @@ window.WW3 = {
   },
   {
    "id": "red-sea-ships-dec-19-20",
-   "date": "2026-12-20",
+   "date": "2026-12-30",
    "grade": "record",
    "rule": "shiphit",
    "size": "medium",
-   "text": "Ships were hit on both sides of the Red Sea fight. The Saudi-led coalition said it targeted three vessels bound for a Houthi-held port. A day later a tanker reported being struck at a Saudi oil terminal, the UK's maritime trade office said.",
+   "text": "Ships were hit on both sides of the Red Sea fight. The Saudi-led coalition struck three vessels at a Houthi-held port. A day later a tanker reported being struck at a Saudi oil terminal, the UK's maritime trade office said. On December 30 another tanker was struck at the Jazan refinery; the office said the crew were safe, and the Houthis said they had hit a tanker there. The day before, the Houthis had told ships to stay away from Saudi ports on the Red Sea.",
    "sources": [
     {
      "name": "The National",
@@ -1456,6 +1555,21 @@ window.WW3 = {
      "name": "The Jerusalem Post (Reuters)",
      "date": "2026-12-22",
      "url": "https://www.jpost.com/middle-east/article-918959"
+    },
+    {
+     "name": "Middle East Eye, December 30",
+     "date": "2026-12-30",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+    },
+    {
+     "name": "The Maritime Executive",
+     "date": "2026-12-30",
+     "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+    },
+    {
+     "name": "3News",
+     "date": "2026-12-30",
+     "url": "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker"
     }
    ],
    "quotes": [
@@ -1468,11 +1582,51 @@ window.WW3 = {
      "source": "The Jerusalem Post (Reuters)",
      "quote": "A tanker also reported being struck on Sunday by an unknown projectile while alongside the Saudi Jazan oil terminal, UKMTO said",
      "url": "https://www.jpost.com/middle-east/article-918959"
+    },
+    {
+     "source": "Middle East Eye, December 30",
+     "quote": "a verified source reports a tanker has been struck by an unknown projectile",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+    },
+    {
+     "source": "Middle East Eye, December 30",
+     "quote": "the crew are reported as safe",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+    },
+    {
+     "source": "Middle East Eye, December 30",
+     "quote": "and an oil tanker inside",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
+    },
+    {
+     "source": "The Maritime Executive",
+     "quote": "At about 0145 hours GMT on the 30th, a tanker was struck by a projectile near the Jazan refinery complex",
+     "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+    },
+    {
+     "source": "The Maritime Executive",
+     "quote": "On December 30, after the fact, Houthi forces claimed strikes",
+     "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+    },
+    {
+     "source": "The Maritime Executive",
+     "quote": "cited in a December 29 notice calling for evacuation",
+     "url": "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+    },
+    {
+     "source": "3News",
+     "quote": "ships which keep calling there could be targeted",
+     "url": "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker"
+    },
+    {
+     "source": "The National",
+     "quote": "Saudi-led coalition had earlier struck three vessels at Ras Isa port in Houthi-held Hodeidah province in Yemen",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
     }
    ],
    "theater": "Middle East",
-   "why": "The coalition confirmed its own strikes, and the UK's maritime trade office reported the tanker. Repeated incidents on one sea lane count once: medium. The attack on the port itself is listed at zero.",
-   "gains": "Said by the Saudi-led coalition and the UK's maritime trade office. What were the three ships carrying, and who fired on the tanker?",
+   "why": "The coalition confirmed its own strikes, and the UK's maritime trade office reported both tankers. Repeated incidents on one sea lane count once: medium. The new strike extends the date and adds no extra points. The attacks on the ports themselves are listed at zero.",
+   "gains": "Said by the Saudi-led coalition, the Houthis and the UK's maritime trade office. What were the three ships carrying, and will shipping companies keep calling at Saudi ports?",
    "use": "Watch whether shipping companies pull their vessels from Red Sea ports.",
    "short": "Ships hit on both sides of the Red Sea fight",
    "status": "scored",
@@ -1768,7 +1922,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "narrows",
    "size": "medium",
-   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and strikes hit Kyiv shortly after it ended. Ukraine said one person was killed there. Two more truces are planned, for New Year and Orthodox Christmas.",
+   "text": "The 48-hour Christmas truce between Russia and Ukraine ended late on December 25. Both sides said it largely held, while each accused the other of violations. Ukraine said two people were killed in the Donetsk region during it. Russia did not agree to extend it, and strikes hit Kyiv shortly after it ended. Ukraine said one person was killed there. The New Year truce has since begun, and a third is planned for Orthodox Christmas.",
    "sources": [
     {
      "name": "Xinhua, quoting the Russian Defense Ministry",
@@ -1887,7 +2041,7 @@ window.WW3 = {
    "event": "christmas-truce-2026-12",
    "why": "Both sides agreed to the truce and both said it largely held. Medium, because it covered a whole front line but lasted two days. It has now ended. The strikes that followed are fighting inside a war already running, so they are not scored.",
    "gains": "Said by both governments, each counting the other's violations. Who outside the two armies can check those counts, and why was it not extended?",
-   "use": "Watch whether the New Year truce starts on time. That is the next test of the same agreement.",
+   "use": "Compare how the New Year truce holds with how this one did. It is the next test of the same agreement.",
    "short": "Christmas truce in Ukraine largely held, then ended",
    "status": "scored",
    "rail": "The two-day Christmas truce in Ukraine largely held, both sides said. It has now ended."
@@ -3092,7 +3246,7 @@ window.WW3 = {
     },
     {
      "source": "Al Jazeera, December 29",
-     "quote": "Khartoum had shut the Gallabat-Matema border crossing with Ethiopia for security reasons and was recalling its ambassador to Ethiopia for consultations",
+     "quote": "Khartoum had shut the Gallabat-Metema border crossing with Ethiopia for security reasons and was recalling its ambassador to Ethiopia for consultations",
      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
     },
     {
@@ -3861,18 +4015,23 @@ window.WW3 = {
   },
   {
    "id": "odesa-cargo-ship-dec-27",
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "grade": "claim",
    "rule": "shiphit",
    "size": "small",
    "theater": "Europe",
    "status": "watching",
-   "text": "Russia's defence ministry said on December 27 that it hit a cargo ship in the Black Sea near Odesa. It said the ship was carrying military cargo to Ukraine. Reuters could not verify the claim.",
+   "text": "Russia's defence ministry said on December 27 that it hit a cargo ship in the Black Sea near Odesa. It said the ship was carrying military cargo to Ukraine. Reuters could not verify the claim. On December 30 the ministry said it had struck another ship, southwest of Odesa.",
    "sources": [
     {
      "name": "Yahoo News (Reuters), on Odesa",
      "date": "2026-12-27",
      "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "name": "CBS News, December 30",
+     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
     }
    ],
    "quotes": [
@@ -3900,12 +4059,32 @@ window.WW3 = {
      "source": "Yahoo News (Reuters), on Odesa",
      "quote": "The Russian Defence Ministry said",
      "url": "https://www.yahoo.com/news/articles/russia-says-struck-cargo-vessel-072700356.html"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "was struck at sea southwest of Odesa",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "Dec. 30, 2026",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "according to the ministry, which also said that a ship carrying what it said were \"military-related supplies\" was struck at sea southwest of Odesa",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "The Russian Defense Ministry said its forces hit sites in Kyiv",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
     }
    ],
    "why": "Zero points for now. Only Russia has said it. It could score under shipping hit if the owner, the flag country, another navy or the UK's maritime trade office confirms a commercial ship was struck.",
-   "gains": "Said by Russia's defence ministry. Which ship was it, whose flag did it fly, and what was on board?",
-   "use": "Wait for the ship's name. A real strike on a ship usually has an owner who can confirm it.",
-   "short": "Russia says it hit a cargo ship near Odesa"
+   "gains": "Said by Russia's defence ministry. Which ships were they, whose flags did they fly, and what was on board?",
+   "use": "Wait for the ships' names. An owner, a flag country or a maritime office can confirm a strike.",
+   "short": "Russia says it hit two ships near Odesa"
   },
   {
    "id": "china-taiwan-sea-operation-dec-23",
@@ -3976,7 +4155,7 @@ window.WW3 = {
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "The United States sent Iran a message this month asking for direct talks within days and saying it would stop using go-betweens, Axios reported on December 27. Iran's foreign ministry has now confirmed the message. It said direct talks would be meaningless unless they address sanctions and the US naval blockade, and that it had already replied with its demands.",
+   "text": "The United States sent Iran a message this month asking for direct talks within days and saying it would stop using go-betweens, Axios reported on December 27. Iran's foreign ministry has now confirmed the message. It said direct talks would be meaningless unless they address sanctions and the US naval blockade, and that it had already replied with its demands. An Iranian security official said talks would begin if seven conditions were met, including an end to the fighting.",
    "sources": [
     {
      "name": "Jerusalem Post, on the letter",
@@ -3987,6 +4166,11 @@ window.WW3 = {
      "name": "The Defense Post",
      "date": "2026-12-29",
      "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
+    },
+    {
+     "name": "Yahoo News UK (Reuters), on Iran",
+     "date": "2026-12-28",
+     "url": "https://uk.news.yahoo.com/iran-says-no-talks-us-102211908.html"
     }
    ],
    "quotes": [
@@ -4029,6 +4213,16 @@ window.WW3 = {
      "source": "The Defense Post",
      "quote": "Foreign Ministry spokesman Esmaeil Baqaei said",
      "url": "https://thedefensepost.com/2026/12/29/iran-us-talks-sanctions/"
+    },
+    {
+     "source": "Yahoo News UK (Reuters), on Iran",
+     "quote": "negotiations would begin and the Strait of Hormuz would reopen if Iran's seven conditions were met",
+     "url": "https://uk.news.yahoo.com/iran-says-no-talks-us-102211908.html"
+    },
+    {
+     "source": "Yahoo News UK (Reuters), on Iran",
+     "quote": "an end to fighting on all fronts",
+     "url": "https://uk.news.yahoo.com/iran-says-no-talks-us-102211908.html"
     }
    ],
    "why": "Context, zero points. The rule scores direct talks that happen. An offer answered with conditions does not move the needle.",
@@ -4103,7 +4297,7 @@ window.WW3 = {
    "theater": "Americas",
    "status": "scored",
    "event": "us-strike-havana-2026-12-28",
-   "text": "US fighter jets struck a naval shipyard in Havana early on December 28. The US president said it was to remove a drone and missile program. Cuba's president confirmed the strike, said one person was injured, and said his country has no weapons for attacking the US. AP reports the US has not shown evidence for its claim. Cuba cut its remaining diplomatic ties with the US and had not struck back when AP reported it. The UN Security Council met on December 29 and took no vote. Both sides left a door open: the US president said he is willing to talk, and Cuba's president said he wants to avoid escalation.",
+   "text": "US fighter jets struck a naval shipyard in Havana early on December 28. The US president said it was to remove a drone and missile program. Cuba's president confirmed the strike, said one person was injured, and said his country has no weapons for attacking the US. AP reports the US has not shown evidence for its claim. Cuba cut its remaining diplomatic ties with the US and had not struck back when AP reported it. The UN Security Council met on December 29 and took no vote. The US president said his secretary of state had held good conversations with Cuba. On December 30 Cuba's deputy foreign minister said there is communication but no negotiation.",
    "sources": [
     {
      "name": "Al Jazeera",
@@ -4124,6 +4318,11 @@ window.WW3 = {
      "name": "Latin Times",
      "date": "2026-12-29",
      "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
+    },
+    {
+     "name": "teleSUR English",
+     "date": "2026-12-30",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
     }
    ],
    "quotes": [
@@ -4206,23 +4405,56 @@ window.WW3 = {
      "source": "Latin Times",
      "quote": "New York City, US, December 29, 2026",
      "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "there is no negotiation process or structured dialogue between Cuba and United States",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "There has been communication between both parties",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "claim that Secretary of State Marco Rubio held",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "The statement came two days after U.S. forces bombed an area",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "“extremely good conversations” with the island",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
+    },
+    {
+     "source": "teleSUR English",
+     "quote": "Cuba’s Deputy Foreign Minister Carlos Fernandez de Cossio said Wednesday",
+     "url": "https://www.telesurenglish.net/cuba-denies-talks-with-united-states/"
     }
    ],
    "why": "Both governments confirmed it. The US is at war with Iran, and Cuba is not in that war. Medium: real damage in a capital city and one person hurt, no one reported killed on the pages read. It would be big if deaths are confirmed or if Cuba's forces join the fighting.",
    "gains": "Said by the US president and defense secretary, and by Cuba's president. What evidence will the US show, and what will Congress hear when it is briefed?",
    "use": "Keep two things apart: that the strike happened is confirmed by both sides; the reason given for it has not been shown.",
    "short": "The US struck a naval shipyard in Havana",
-   "rail": "The US struck a naval shipyard in Havana. Cuba confirmed it and said one person was injured."
+   "rail": "The US struck a naval shipyard in Havana. Cuba confirmed it and said one person was injured.",
+   "derived": [
+    "December 30 is two days after the December 28 strike"
+   ]
   },
   {
    "id": "cuba-airspace-us-airlines-dec-28",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "grade": "context",
    "rule": null,
    "size": null,
    "theater": "Americas",
    "status": "context",
-   "text": "The US aviation regulator barred US airlines from Cuban airspace on December 28. On December 29 it eased the ban, letting flights resume in parts of that airspace and keeping another part closed. It was not a blanket ban on foreign airlines. The European regulator advises European airlines to avoid Cuban airspace until January 4.",
+   "text": "The US aviation regulator barred US airlines from Cuban airspace on December 28. On December 29 it eased the ban, letting flights resume in parts of that airspace. On December 30 it kept the eastern part closed to most US civil aircraft until January 1. It was not a blanket ban on foreign airlines. The European regulator advises European airlines to avoid Cuban airspace until January 4.",
    "sources": [
     {
      "name": "The National News Desk",
@@ -4233,6 +4465,11 @@ window.WW3 = {
      "name": "Yahoo Finance (Reuters)",
      "date": "2026-12-29",
      "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
+    },
+    {
+     "name": "AVweb",
+     "date": "2026-12-30",
+     "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
     }
    ],
    "quotes": [
@@ -4270,6 +4507,21 @@ window.WW3 = {
      "source": "Yahoo Finance (Reuters)",
      "quote": "flights would remain prohibited in part of the Havana flight information region",
      "url": "https://ca.finance.yahoo.com/news/faa-eases-cuba-airspace-restrictions-215700603.html"
+    },
+    {
+     "source": "AVweb",
+     "quote": "The FAA on Wednesday extended its flight restrictions over eastern Cuba through 2 p.m. EST Friday",
+     "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
+    },
+    {
+     "source": "AVweb",
+     "quote": "applies at all altitudes to most U.S. civil aircraft",
+     "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
+    },
+    {
+     "source": "AVweb",
+     "quote": "restrictions remain in place over the eastern part of the island through New Year's Day",
+     "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
     }
    ],
    "why": "Context, zero points. The US restricted its own airlines for safety after its own strike; it did not close a border to a rival. Easing that scores nothing for the same reason. We found no report of Cuba closing its airspace.",
@@ -4277,7 +4529,8 @@ window.WW3 = {
    "use": "If you or family have a flight to or over Cuba, check with the airline before you leave for the airport.",
    "short": "US eased its limits on flights over Cuba",
    "derived": [
-    "December 28 is the Monday on the page"
+    "December 28 is the Monday on the page",
+    "December 30 is the Wednesday and January 1 the Friday on the AVweb page"
    ]
   },
   {
@@ -4428,7 +4681,7 @@ window.WW3 = {
    "size": null,
    "theater": "Europe",
    "status": "context",
-   "text": "Russia and Ukraine both say they will exchange prisoners of war again, 700 from each side. Ukraine's negotiator gave December 30 as the day; Russia's says it will take place on December 30 and 31. No report we read says it has happened yet.",
+   "text": "Russia and Ukraine both said ahead of time that they would exchange prisoners of war again, 700 from each side, on December 30 and 31. The first half has since taken place and is listed with the December exchange.",
    "sources": [
     {
      "name": "Kyiv Independent",
@@ -4444,6 +4697,11 @@ window.WW3 = {
      "name": "ABC News Australia",
      "date": "2026-12-30",
      "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
+    {
+     "name": "Ukrinform, on the exchange",
+     "date": "2026-12-30",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
     }
    ],
    "quotes": [
@@ -4491,12 +4749,17 @@ window.WW3 = {
      "source": "ABC News Australia",
      "quote": "Vladimir Medinsky, Russia's chief negotiator in talks, confirmed the swap",
      "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    },
+    {
+     "source": "Ukrinform, on the exchange",
+     "quote": "Today saw the third phase of a major prisoner exchange – 350 Ukrainians are returning home",
+     "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
     }
    ],
-   "why": "Context, zero points. A planned swap is not a swap. If both sides confirm it happened, it can be scored under war narrows.",
+   "why": "Context, zero points. A planned swap is not a swap. The handover that happened is part of the December exchange, which counts once.",
    "gains": "Said by negotiators for both Ukraine and Russia. Will both report the same count once it is done?",
    "use": "Check back on December 31 and see whether both sides report the same count.",
-   "short": "Both sides plan another prisoner exchange this week"
+   "short": "A planned prisoner exchange has now begun"
   },
   {
    "id": "north-korea-missile-units-dec-29",
@@ -4645,13 +4908,13 @@ window.WW3 = {
   },
   {
    "id": "iraq-militia-hold-order-dec-27",
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "grade": "context",
    "rule": null,
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "An Iran-aligned militia in Iraq, Kataib Hezbollah, told its fighters on December 27 to hold off from action until new orders, while mediation with Iraq's government went on. Iraq had arrested several of its senior members after the group claimed an attack on a US base in Kuwait.",
+   "text": "An Iran-aligned militia in Iraq, Kataib Hezbollah, told its fighters on December 27 to hold off from action until new orders, while mediation with Iraq's government went on. Iraq had arrested several of its senior members after the group claimed an attack on a US base in Kuwait. On December 30 Iraq said it had made progress on bringing the group under state control, after its prime minister met the group's leader. The group called the outcome positive but did not say it would disarm.",
    "sources": [
     {
      "name": "Antiwar.com",
@@ -4662,6 +4925,16 @@ window.WW3 = {
      "name": "The National",
      "date": "2026-12-27",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"
+    },
+    {
+     "name": "NBC News",
+     "date": "2026-12-30",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-30",
+     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
     }
    ],
    "quotes": [
@@ -4699,17 +4972,348 @@ window.WW3 = {
      "source": "Antiwar.com",
      "quote": "prompting the Iran-aligned militia",
      "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/"
+    },
+    {
+     "source": "NBC News",
+     "quote": "Iraq said on Wednesday it had made progress with the country’s most powerful Iran-aligned militia to bring it under state control",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "source": "NBC News",
+     "quote": "stopped short of saying it would disarm",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "source": "NBC News",
+     "quote": "had produced “positive outcomes”",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "source": "Al Jazeera",
+     "quote": "had “achieved important milestones”",
+     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
+    },
+    {
+     "source": "NBC News",
+     "quote": "after Prime Minister Ali al-Zaidi met the group to avert armed confrontation",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "source": "NBC News",
+     "quote": "Secretary-General Abu Hussein al-Hamidawi on Tuesday in the office of Hadi al-Amiri",
+     "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
     }
    ],
-   "why": "Context, zero points. The stand-down rule is for governments, and the order asks fighters to stay ready. It still points toward calm and was missed on earlier checks.",
-   "gains": "Said by the militia in its own statement. What did the mediators offer, and will the pause last?",
+   "why": "Context, zero points. The stand-down rule is for governments, and a deal inside one country is not a truce between countries at war. It still points toward calm.",
+   "gains": "Said by the militia and by Iraq's government. What was promised to the group, and will it hand over its weapons?",
    "use": "Calmer news is easy to miss. Watch whether the group and the government reach a written agreement.",
-   "short": "Iraqi militia told its fighters to hold off",
+   "short": "Iraq reports progress with an Iran-aligned militia",
    "derived": [
-    "December 27 is the Sunday on both pages"
+    "December 27 is the Sunday on both pages",
+    "December 30 is the Wednesday on the NBC page"
    ]
+  },
+  {
+   "id": "new-year-truce-begins-dec-30",
+   "date": "2026-12-30",
+   "grade": "record",
+   "rule": "narrows",
+   "size": "medium",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "new-year-truce-2026-12-30",
+   "text": "A 48-hour New Year truce between Russia and Ukraine began late on December 30, Kyiv time. News outlets in both countries reported the start, and both militaries had said they would hold fire. Hours earlier Russia hit Ukraine's power grid and a Ukrainian attack killed people in the Russian town of Lgov. No independent count of violations was available when this was checked.",
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "date": "2026-12-30",
+     "url": "https://www.kyivpost.com/post/94256"
+    },
+    {
+     "name": "Ukrinform, quoting the General Staff",
+     "date": "2026-12-30",
+     "url": "https://www.ukrinform.net/rubric-ato/4200474-second-ceasefire-period-to-take-effect-at-1101-pm-today-general-staff.html"
+    },
+    {
+     "name": "RT",
+     "date": "2026-12-31",
+     "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
+    },
+    {
+     "name": "CBS News, December 30",
+     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Kyiv Post",
+     "quote": "A 48-hour, US-mediated New Year ceasefire between Ukraine and Russia went into effect at 11:01 p.m. Kyiv time on Wednesday, Dec. 30",
+     "url": "https://www.kyivpost.com/post/94256"
+    },
+    {
+     "source": "Ukrinform, quoting the General Staff",
+     "quote": "will strictly adhere to the ceasefire, as they have done before",
+     "url": "https://www.ukrinform.net/rubric-ato/4200474-second-ceasefire-period-to-take-effect-at-1101-pm-today-general-staff.html"
+    },
+    {
+     "source": "RT",
+     "quote": "Russian troops would observe a complete ceasefire along the front line and suspend long-range strikes into Ukrainian territory",
+     "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
+    },
+    {
+     "source": "RT",
+     "quote": "A 48-hour New Year truce between Russia and Ukraine has come into effect early on Thursday",
+     "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "a Ukrainian air attack killed 10 people and wounded 27 in the city of Lgov",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "at energy, heating and water infrastructure",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    }
+   ],
+   "why": "Both sides agreed to it, and it has begun. Medium, like the Christmas truce: a whole front line, but only two days. It is scored apart from that truce because fighting resumed in between. If it breaks down on the first day, this will be corrected.",
+   "gains": "Said by news outlets in Kyiv and Moscow, and promised by both militaries. Who outside the two armies can check whether the guns stopped?",
+   "use": "Look on January 2 for what each side says about how it held.",
+   "short": "The New Year truce in Ukraine has begun",
+   "rail": "A two-day New Year truce between Russia and Ukraine began late on December 30.",
+   "derived": [
+    "January 2 is the day after the truce is due to end on January 1"
+   ]
+  },
+  {
+   "id": "putin-trump-call-dec-30",
+   "date": "2026-12-30",
+   "grade": "record",
+   "rule": "talks",
+   "size": "small",
+   "theater": "Europe",
+   "status": "scored",
+   "event": "us-russia-call-2026-12-30",
+   "text": "The US and Russian presidents spoke by phone on December 30. The Kremlin said they agreed to hold a new round of talks on Ukraine in the United Arab Emirates, as early as January. When it was reported, neither Washington nor Kyiv had commented on that plan.",
+   "sources": [
+    {
+     "name": "Türkiye Today",
+     "date": "2026-12-30",
+     "url": "https://www.turkiyetoday.com/world/kremlin-says-putin-and-trump-agreed-to-a-new-round-of-ukraine-peace-talks-in-the-uae-3235580"
+    },
+    {
+     "name": "Meduza",
+     "date": "2026-12-30",
+     "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump"
+    },
+    {
+     "name": "CBS News, December 30",
+     "date": "2026-12-30",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Türkiye Today",
+     "quote": "agreed Wednesday to hold a new round of US-mediated peace talks on Ukraine in the United Arab Emirates as early as January, the Kremlin said",
+     "url": "https://www.turkiyetoday.com/world/kremlin-says-putin-and-trump-agreed-to-a-new-round-of-ukraine-peace-talks-in-the-uae-3235580"
+    },
+    {
+     "source": "Türkiye Today",
+     "quote": "Neither Washington nor Kyiv had commented on Ushakov's remarks",
+     "url": "https://www.turkiyetoday.com/world/kremlin-says-putin-and-trump-agreed-to-a-new-round-of-ukraine-peace-talks-in-the-uae-3235580"
+    },
+    {
+     "source": "Meduza",
+     "quote": "Putin and Trump spoke by phone on the evening of December 30",
+     "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump"
+    },
+    {
+     "source": "CBS News, December 30",
+     "quote": "posted on social media that he had spoken to Russian President Vladimir Putin",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    }
+   ],
+   "why": "Both sides confirm the call. Leaders of rival powers spoke directly: small, like the December 11 call. The planned January talks score nothing until they happen.",
+   "gains": "Said by the Kremlin's aide and by the US president. Will Ukraine confirm the January talks, and will Europe have a seat?",
+   "use": "Keep the call apart from the plan. The call happened; the talks have not.",
+   "short": "Trump and Putin spoke again by phone",
+   "rail": "The US and Russian presidents spoke by phone. The Kremlin says new talks are planned.",
+   "derived": [
+    "The December 11 call is listed on this meter as its own fact"
+   ]
+  },
+  {
+   "id": "metema-shelling-dec-27",
+   "date": "2026-12-27",
+   "grade": "record",
+   "rule": "widens",
+   "size": "big",
+   "theater": "Africa",
+   "status": "scored",
+   "text": "Ethiopia's foreign ministry said on December 30 that Sudan's army shelled the Ethiopian border town of Metema on December 27 and killed civilians. Yale researchers say satellite images show damage from the fighting in Metema, without saying who caused it. AP could not verify the casualty figures or the two governments' competing claims. We did not find a reply from Sudan's army about Metema. Ethiopia denies Sudan's charge that fighters attack Sudan from its soil.",
+   "sources": [
+    {
+     "name": "WTOP (AP)",
+     "date": "2026-12-30",
+     "url": "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    },
+    {
+     "name": "Dawan Africa",
+     "date": "2026-12-30",
+     "url": "https://www.dawan.africa/news/ethiopia-rejects-uk-criticism-accuses-sudan-army-of-attacks"
+    },
+    {
+     "name": "Mereja, on the Yale satellite report",
+     "date": "2026-12-28",
+     "url": "https://mereja.com/index/840950"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "WTOP (AP)",
+     "quote": "The ministry said that scores of civilians were killed and many more were wounded on Sunday, when Sudan’s army shelled the Ethiopian border town of Metema",
+     "url": "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    },
+    {
+     "source": "WTOP (AP)",
+     "quote": "The Associated Press couldn’t independently verify the casualty figures",
+     "url": "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    },
+    {
+     "source": "WTOP (AP)",
+     "quote": "The AP couldn’t independently verify the competing claims",
+     "url": "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    },
+    {
+     "source": "Dawan Africa",
+     "quote": "civilians were killed and others wounded in the Ethiopian border town of Metema on December 27 during shelling by the Sudanese military",
+     "url": "https://www.dawan.africa/news/ethiopia-rejects-uk-criticism-accuses-sudan-army-of-attacks"
+    },
+    {
+     "source": "Dawan Africa",
+     "quote": "ADDIS ABABA, 30 December 2026",
+     "url": "https://www.dawan.africa/news/ethiopia-rejects-uk-criticism-accuses-sudan-army-of-attacks"
+    },
+    {
+     "source": "Mereja, on the Yale satellite report",
+     "quote": "Satellite images show conflict-related damage in Metema in Ethiopia’s Amhara region and in Gallabat across the border in Sudan, Yale University’s Humanitarian Research Lab reported on Monday",
+     "url": "https://mereja.com/index/840950"
+    },
+    {
+     "source": "WTOP (AP)",
+     "quote": "The army accuses Ethiopia of allowing the rebels to launch attacks from the country’s territory, an allegation that the Ethiopian government rejects",
+     "url": "https://wtop.com/world/2026/12/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+    },
+    {
+     "source": "Dawan Africa",
+     "quote": "The Ethiopian statement came after British Foreign Secretary Ed Miliband expressed concern",
+     "url": "https://www.dawan.africa/news/ethiopia-rejects-uk-criticism-accuses-sudan-army-of-attacks"
+    }
+   ],
+   "why": "Confirmed by the government of the country that was hit, which is what this rule asks for. The satellite report supports that the war reached the town. Big, because Ethiopia reports that civilians were killed. The number is not verified, so we give none. If the account changes, this will be corrected. Sudan's claims about Ethiopia still wait at zero, because no one has confirmed that Ethiopian forces took part.",
+   "gains": "Said by Ethiopia's foreign ministry, in a reply to criticism from Britain. Who fired, how many were hurt, and who can get to Metema to check?",
+   "use": "Hold on to what is known and what is not: the town was hit; the number of dead and the full story are still disputed.",
+   "short": "Ethiopia says Sudan's army shelled a border town",
+   "event": "metema-2026-12-27",
+   "rail": "Ethiopia says Sudan's army shelled its border town of Metema and killed civilians."
+  },
+  {
+   "id": "moldova-drone-crossing-dec-30",
+   "date": "2026-12-30",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "Moldova's defence ministry said a jet-powered drone crossed a corner of its airspace from Ukraine's Odesa region on December 30 and left about a minute later. The report does not mention damage or say whose drone it was.",
+   "sources": [
+    {
+     "name": "Deschide.md, quoting the defence ministry",
+     "date": "2026-12-30",
+     "url": "https://www.deschide.md/ministerul-apararii-o-drona-cu-propulsie-reactiva-a-incalcat-spatiul-aerian-al-republicii-moldova"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Deschide.md, quoting the defence ministry",
+     "quote": "Incidentul a fost confirmat astăzi, 30 decembrie, la ora 12:11, de Centrul Operații Aeriene al Armatei Naționale",
+     "url": "https://www.deschide.md/ministerul-apararii-o-drona-cu-propulsie-reactiva-a-incalcat-spatiul-aerian-al-republicii-moldova"
+    },
+    {
+     "source": "Deschide.md, quoting the defence ministry",
+     "quote": "a părăsit spațiul aerian al Republicii Moldova un minut mai târziu, la ora 12:12",
+     "url": "https://www.deschide.md/ministerul-apararii-o-drona-cu-propulsie-reactiva-a-incalcat-spatiul-aerian-al-republicii-moldova"
+    },
+    {
+     "source": "Deschide.md, quoting the defence ministry",
+     "quote": "din direcția localității Vladiceni, regiunea Odesa, Ucraina",
+     "url": "https://www.deschide.md/ministerul-apararii-o-drona-cu-propulsie-reactiva-a-incalcat-spatiul-aerian-al-republicii-moldova"
+    },
+    {
+     "source": "Deschide.md, quoting the defence ministry",
+     "quote": "O dronă cu propulsie reactivă a survolat neautorizat teritoriul Republicii Moldova",
+     "url": "https://www.deschide.md/ministerul-apararii-o-drona-cu-propulsie-reactiva-a-incalcat-spatiul-aerian-al-republicii-moldova"
+    }
+   ],
+   "why": "Context, zero points. The rule scores something that lands in or hits a country outside the war. This one passed through.",
+   "gains": "Said by Moldova's defence ministry. Whose drone was it, and was it off course?",
+   "use": "A drone passing through and a drone coming down are different things. The one that came down in Moldova on December 27 is listed separately.",
+   "short": "A drone crossed Moldova's airspace for a minute",
+   "derived": [
+    "The December 27 landing is listed on this meter as its own fact"
+   ]
+  },
+  {
+   "id": "france-intercept-study-dec-30",
+   "date": "2026-12-30",
+   "grade": "context",
+   "rule": null,
+   "size": null,
+   "theater": "Europe",
+   "status": "context",
+   "text": "The head of France's air force said France is ready to study whether it could intercept Russian missiles over Ukraine. No decision was announced. The Kremlin called the remark escalatory. NATO's chief had said earlier that the alliance has no consensus on the idea.",
+   "sources": [
+    {
+     "name": "Meduza, on France",
+     "date": "2026-12-30",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Meduza, on France",
+     "quote": "France is ready to assess whether it would be militarily feasible to intercept Russian missiles over Ukraine",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+    },
+    {
+     "source": "Meduza, on France",
+     "quote": "called the remark “quite escalatory.”",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+    },
+    {
+     "source": "Meduza, on France",
+     "quote": "there was no consensus within the alliance on the issue",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+    },
+    {
+     "source": "Meduza, on France",
+     "quote": "Gen. Jérôme Bellanger, chief of staff of the French Air and Space Force, said in an interview with the French newspaper Le Figaro",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke"
+    }
+   ],
+   "why": "Context, zero points. An offer to study something is words, not a new country's forces joining the fighting.",
+   "gains": "Said by France's air force chief in a newspaper interview, and answered by the Kremlin. What would France's government have to decide first?",
+   "use": "Listen for the verb. Ready to study is not the same as ready to do.",
+   "short": "France may study stopping missiles over Ukraine"
   }
  ],
- "checked": "2026-12-29",
- "swept": "2026-12-29"
+ "checked": "2026-12-30",
+ "swept": "2026-12-30"
 };
