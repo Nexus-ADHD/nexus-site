@@ -697,11 +697,11 @@ window.WW3 = {
   },
   {
    "id": "pow-swap-dec-15",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "grade": "record",
    "rule": "narrows",
    "size": "small",
-   "text": "Ukraine and Russia exchanged prisoners of war on December 15 and 16, when Ukraine brought back 1,002 people. The next stage came on December 30: each side handed over 350 prisoners, by their own accounts. The same number is due to follow on December 31.",
+   "text": "Ukraine and Russia exchanged prisoners of war on December 15 and 16, when Ukraine brought back 1,002 people. The next stages came on December 30 and 31: each side handed over 350 prisoners on each day, officials in both countries said. That completes this exchange. A senior Ukrainian lawmaker says another is planned around January 7.",
    "sources": [
     {
      "name": "NPR",
@@ -732,6 +732,16 @@ window.WW3 = {
      "name": "Yahoo News UK (France 24)",
      "date": "2026-12-30",
      "url": "https://uk.news.yahoo.com/russia-ukraine-swap-350-pows-141225988.html"
+    },
+    {
+     "name": "ABC News (AP), December 31",
+     "date": "2026-12-31",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+    },
+    {
+     "name": "NPR, December 31",
+     "date": "2026-12-31",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     }
    ],
    "quotes": [
@@ -784,16 +794,41 @@ window.WW3 = {
      "source": "Yahoo News UK (France 24)",
      "quote": "350 Russian service members have been returned",
      "url": "https://uk.news.yahoo.com/russia-ukraine-swap-350-pows-141225988.html"
+    },
+    {
+     "source": "ABC News (AP), December 31",
+     "quote": "Russia and Ukraine exchanged 350 soldiers from each side at an operation in Belarus, which shares a border with both countries, Moscow and Kyiv officials said",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+    },
+    {
+     "source": "ABC News (AP), December 31",
+     "quote": "After swapping the same number the previous day, the two sides wrapped up a series of exchanges that began earlier this month",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+    },
+    {
+     "source": "ABC News (AP), December 31",
+     "quote": "A further swap of 500 prisoners on each side is planned for around Jan. 7",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
+    },
+    {
+     "source": "NPR, December 31",
+     "quote": "The same numbers of prisoners are set to be swapped Thursday in Belarus",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    },
+    {
+     "source": "ABC News (AP), December 31",
+     "quote": "according to Davyd Arakhamia, the parliamentary head of Ukraine's governing party",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
     }
    ],
    "theater": "Europe",
-   "why": "Both sides confirmed the exchanges. Ukraine calls this one large exchange with several phases, so it counts once: small, sized like the October swap. The new stage extends the date and adds no extra points.",
-   "gains": "Said by Ukraine's president and Russia's defence ministry. Will the last stage happen on time, and will both report the same count?",
-   "use": "Check on December 31 that the last stage took place.",
+   "why": "Both sides confirmed the exchanges. They were stages of one large exchange, so it counts once, as small. The last stage extends the date and adds no extra points.",
+   "gains": "Said by Ukrainian and Russian officials. Who gains from the exchange, and why around these holidays?",
+   "use": "Look around January 7 for the next exchange, and for both sides giving the same count.",
    "short": "Russia and Ukraine exchanged more prisoners",
    "status": "scored",
    "event": "pow-swap-2026-12",
-   "rail": "Russia and Ukraine each handed over 350 more prisoners of war on December 30.",
+   "rail": "Russia and Ukraine each handed over 350 more prisoners of war on December 31, completing the exchange.",
    "derived": [
     "The Thursday on the page is December 31"
    ]
@@ -1018,11 +1053,11 @@ window.WW3 = {
   },
   {
    "id": "hormuz-strikes-dec-14-21",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "grade": "record",
    "rule": "shiphit",
    "size": "big",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more ships were struck near Oman. One was the cargo ship Ocean Freedom, first reported as a tanker. India said a sailor on it died, and the ship's manager confirmed a death on board. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. On December 30 a vehicle carrier was struck off Fujairah in the Emirates and a fire broke out on board. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more ships were struck near Oman. One was the cargo ship Ocean Freedom, first reported as a tanker. India said a sailor on it died, and the ship's manager confirmed a death on board. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. On December 30 a vehicle carrier was struck off Fujairah in the Emirates and a fire broke out on board. Late on December 31 a tanker north of Sohar in Oman reported an explosion from an unknown projectile on its side, with no casualties reported. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1108,6 +1143,16 @@ window.WW3 = {
      "name": "Yahoo News (Reuters), December 30",
      "date": "2026-12-30",
      "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
+    },
+    {
+     "name": "Deccan Herald",
+     "date": "2027-01-01",
+     "url": "https://www.deccanherald.com/world/west-asia/tanker-reports-explosion-off-omans-sohar-ukmto-says-4274031"
+    },
+    {
+     "name": "Defcon Level, copying the UK warning",
+     "date": "2027-01-01",
+     "url": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman"
     }
    ],
    "quotes": [
@@ -1295,6 +1340,21 @@ window.WW3 = {
      "source": "Yahoo News (Reuters), December 30",
      "quote": "An unidentified projectile struck a vehicle carrier in the Gulf of Oman on Wednesday, five nautical miles east of Fujairah, causing a fire on board",
      "url": "https://www.yahoo.com/news/articles/projectile-hits-vehicle-carrier-gulf-090353374.html"
+    },
+    {
+     "source": "Deccan Herald",
+     "quote": "A tanker reported an explosion caused by an unknown projectile on its port side, 9 nautical miles north of Oman's Sohar, the United Kingdom Maritime Trade Operations (UKMTO) said",
+     "url": "https://www.deccanherald.com/world/west-asia/tanker-reports-explosion-off-omans-sohar-ukmto-says-4274031"
+    },
+    {
+     "source": "Deccan Herald",
+     "quote": "no casualties were reported",
+     "url": "https://www.deccanherald.com/world/west-asia/tanker-reports-explosion-off-omans-sohar-ukmto-says-4274031"
+    },
+    {
+     "source": "Defcon Level, copying the UK warning",
+     "quote": "Incident Date: 31 Dec 2026 | Incident Time: 2256UTC",
+     "url": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman"
     }
    ],
    "theater": "Middle East",
@@ -1421,16 +1481,26 @@ window.WW3 = {
   },
   {
    "id": "houthi-saudi-strikes-dec",
-   "date": "2026-12-21",
+   "date": "2026-12-31",
    "grade": "context",
    "rule": null,
    "size": null,
-   "text": "Yemen's Houthis attacked a Saudi port on the Red Sea. Saudi authorities said one worker was killed. This is fighting inside a war already running.",
+   "text": "Yemen's Houthis and Saudi Arabia keep striking each other. An attack on the Saudi port of Jazan killed one worker in December. On December 30 the Houthis said they had hit four sites in Saudi Arabia, two of them ports. Overnight into December 31 they told people to leave a tower in Riyadh, and the Saudi-led coalition said it destroyed a missile fired toward the Riyadh region. This is fighting inside a war already running.",
    "sources": [
     {
      "name": "The National",
      "date": "2026-12-21",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    },
+    {
+     "name": "Daily Jang",
+     "date": "2026-12-30",
+     "url": "https://jang.com.pk/en/78497-houthis-claim-four-saudi-strikes-as-oil-tanker-hit-at-aramco-refinery-news"
+    },
+    {
+     "name": "The National, December 31",
+     "date": "2026-12-31",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
     }
    ],
    "quotes": [
@@ -1438,14 +1508,59 @@ window.WW3 = {
      "source": "The National",
      "quote": "A Filipino worker was killed and two others injured in an attack by Yemen’s Houthi rebels on a port in Saudi Arabia’s Red Sea city of Jazan, Saudi authorities said",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/"
+    },
+    {
+     "source": "Daily Jang",
+     "quote": "hit a tanker moored at the complex early Wednesday",
+     "url": "https://jang.com.pk/en/78497-houthis-claim-four-saudi-strikes-as-oil-tanker-hit-at-aramco-refinery-news"
+    },
+    {
+     "source": "Daily Jang",
+     "quote": "said it carried out attacks on four sites in Saudi Arabia",
+     "url": "https://jang.com.pk/en/78497-houthis-claim-four-saudi-strikes-as-oil-tanker-hit-at-aramco-refinery-news"
+    },
+    {
+     "source": "The National, December 31",
+     "quote": "Early on Thursday, the Houthis told people to evacuate Riyadh's Al Majdoul Tower",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+    },
+    {
+     "source": "The National, December 31",
+     "quote": "it had intercepted and destroyed a ballistic missile",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+    },
+    {
+     "source": "Daily Jang",
+     "quote": "named operations targeting a power plant in Riyadh, Abha International Airport and the ports of Jeddah and Jazan",
+     "url": "https://jang.com.pk/en/78497-houthis-claim-four-saudi-strikes-as-oil-tanker-hit-at-aramco-refinery-news"
+    },
+    {
+     "source": "The National, December 31",
+     "quote": "launched by the Houthis towards the Riyadh region",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+    },
+    {
+     "source": "The National, December 31",
+     "quote": "In response to escalating Houthi attacks since July, Saudi Arabia has resumed",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+    },
+    {
+     "source": "The National, December 31",
+     "quote": "air strikes against Houthi-held areas in Yemen",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
     }
    ],
    "theater": "Middle East",
    "why": "Context, zero points. The meter scores a war getting wider or narrower; this is fighting inside one already running.",
-   "gains": "Said by Saudi authorities. What do the Houthis and the coalition each say came first?",
-   "use": "Watch for talks between the two sides, which would score.",
-   "short": "Houthis hit a Saudi port; same war, zero points",
-   "status": "context"
+   "gains": "Said by Saudi authorities, the coalition and the Houthis. Who gains if the strikes go on, and what does each side say would make it stop?",
+   "use": "Watch for a ceasefire both sides confirm, which would score.",
+   "short": "Houthis and Saudi Arabia still trading strikes; zero points",
+   "status": "context",
+   "derived": [
+    "December 31 is the Thursday on The National page",
+    "one worker is the Filipino worker on the first page",
+    "December 30 is the Wednesday on the Daily Jang page"
+   ]
   },
   {
    "id": "kuwait-patriot-site-dec-22",
@@ -2463,13 +2578,13 @@ window.WW3 = {
   },
   {
    "id": "sudan-ethiopia-drones-dec-24",
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "grade": "claim",
    "rule": "widens",
-   "size": "medium",
+   "size": "big",
    "theater": "Africa",
    "status": "watching",
-   "text": "Sudan's army says drones crossed from Ethiopia and fired missiles at two border areas on December 22 and 23. Ethiopia's prime minister says no attacks on Sudan will be launched from its territory, and that the paramilitary force fighting Sudan's army has been told to stay clear of the border.",
+   "text": "Sudan's army says drones crossed from Ethiopia and fired missiles at two border areas on December 22 and 23. On December 31 a drone hit a hotel in the Sudanese city of Gedaref and killed three people, among them an Al Jazeera cameraman. Sudan's foreign ministry says that drone was launched from Ethiopian territory; Sudanese military sources say it belonged to the paramilitary force fighting Sudan's army. Ethiopia had not commented on that when it was reported. Its prime minister has said no attacks on Sudan will be launched from its territory.",
    "sources": [
     {
      "name": "Mereja",
@@ -2480,6 +2595,16 @@ window.WW3 = {
      "name": "Al Jazeera",
      "date": "2026-12-24",
      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
+    {
+     "name": "The Defense Post, December 31",
+     "date": "2026-12-31",
+     "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    },
+    {
+     "name": "News.Az",
+     "date": "2026-12-31",
+     "url": "https://news.az/news/al-jazeera-cameraman-killed-in-drone-strike-on-hot-el-in-sudan"
     }
    ],
    "quotes": [
@@ -2527,12 +2652,40 @@ window.WW3 = {
      "source": "Al Jazeera",
      "quote": "fighting the Sudanese army, to stay away from its borders",
      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
+    {
+     "source": "The Defense Post, December 31",
+     "quote": "said the drone that struck a hotel in Gedaref early Thursday and killed Al Jazeera cameraman Eltayib Hassan was launched from Ethiopian territory",
+     "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    },
+    {
+     "source": "The Defense Post, December 31",
+     "quote": "Sudanese military sources said the drone belonged to the paramilitary RSF",
+     "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    },
+    {
+     "source": "The Defense Post, December 31",
+     "quote": "did not immediately comment on the Sudanese claim, which could not be independently verified",
+     "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    },
+    {
+     "source": "The Defense Post, December 31",
+     "quote": "called for an immediate, independent, and transparent investigation",
+     "url": "https://thedefensepost.com/2026/12/31/ethiopia-sudan-metema-shelling/"
+    },
+    {
+     "source": "News.Az",
+     "quote": "three civilians, including Hassan, were killed and 18 others injured in the attack",
+     "url": "https://news.az/news/al-jazeera-cameraman-killed-in-drone-strike-on-hot-el-in-sudan"
     }
    ],
-   "why": "Zero points for now. This is one side's account and nobody independent has confirmed it. It could score under war spills over only if it is confirmed that another country's forces took part.",
-   "gains": "Said by Sudan's army and foreign ministry, against Ethiopia's statement. Who flew the drones, and from where?",
-   "use": "Put both statements side by side. An adviser to Sudan's army chief also said Sudan seeks no war with Ethiopia.",
-   "short": "Sudan says drones came from Ethiopia"
+   "why": "Zero points for now. This is one side's account and nobody independent has confirmed where the drones came from. It could score under war spills over only if it is confirmed that another country's forces took part. Its size is now big because people were killed.",
+   "gains": "Said by Sudan's army and foreign ministry, against Ethiopia's earlier statement. Who flew the drones, from where, and who gains if the two countries fall out?",
+   "use": "Al Jazeera has asked for an independent investigation. Wait for what it finds before settling on who did it.",
+   "short": "Sudan says drones came from Ethiopia",
+   "derived": [
+    "December 31 is the Thursday on The Defense Post page"
+   ]
   },
   {
    "id": "sudan-ethiopia-border-dec-23",
@@ -4681,7 +4834,7 @@ window.WW3 = {
    "size": null,
    "theater": "Europe",
    "status": "context",
-   "text": "Russia and Ukraine both said ahead of time that they would exchange prisoners of war again, 700 from each side, on December 30 and 31. The first half has since taken place and is listed with the December exchange.",
+   "text": "Ukraine first said 700 of its people would come home on December 30. Russia said the exchange, 700 from each side, would run over December 30 and 31. Ukraine then confirmed the two days. Both halves have since taken place and are listed with the December exchange.",
    "sources": [
     {
      "name": "Kyiv Independent",
@@ -4702,6 +4855,11 @@ window.WW3 = {
      "name": "Ukrinform, on the exchange",
      "date": "2026-12-30",
      "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "name": "ABC News (AP), December 31",
+     "date": "2026-12-31",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
     }
    ],
    "quotes": [
@@ -4754,12 +4912,17 @@ window.WW3 = {
      "source": "Ukrinform, on the exchange",
      "quote": "Today saw the third phase of a major prisoner exchange – 350 Ukrainians are returning home",
      "url": "https://www.ukrinform.net/rubric-society/4200380-third-phase-of-major-exchange-brings-350-ukrainians-home.html"
+    },
+    {
+     "source": "ABC News (AP), December 31",
+     "quote": "After swapping the same number the previous day, the two sides wrapped up a series of exchanges that began earlier this month",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
     }
    ],
-   "why": "Context, zero points. A planned swap is not a swap. The handover that happened is part of the December exchange, which counts once.",
-   "gains": "Said by negotiators for both Ukraine and Russia. Will both report the same count once it is done?",
-   "use": "Check back on December 31 and see whether both sides report the same count.",
-   "short": "A planned prisoner exchange has now begun"
+   "why": "Context, zero points. A planned swap is not a swap. The handovers that happened are part of the December exchange, which counts once.",
+   "gains": "Said by negotiators for both Ukraine and Russia. Will the next planned exchange also happen on time?",
+   "use": "See the December exchange on this page for what took place.",
+   "short": "A planned prisoner exchange has been carried out"
   },
   {
    "id": "north-korea-missile-units-dec-29",
@@ -4914,7 +5077,7 @@ window.WW3 = {
    "size": null,
    "theater": "Middle East",
    "status": "context",
-   "text": "An Iran-aligned militia in Iraq, Kataib Hezbollah, told its fighters on December 27 to hold off from action until new orders, while mediation with Iraq's government went on. Iraq had arrested several of its senior members after the group claimed an attack on a US base in Kuwait. On December 30 Iraq said it had made progress on bringing the group under state control, after its prime minister met the group's leader. The group called the outcome positive but did not say it would disarm.",
+   "text": "An Iran-aligned militia in Iraq, Kataib Hezbollah, told its fighters on December 27 to hold off from action until new orders, while mediation with Iraq's government went on. Iraq had arrested several of its senior members after the group claimed an attack on a US base in Kuwait. On December 30 Iraq's prime minister thanked that group and three others for committing to put their weapons under state control. His office did not say whether any of them had agreed to hand over their arms.",
    "sources": [
     {
      "name": "Antiwar.com",
@@ -4935,6 +5098,11 @@ window.WW3 = {
      "name": "Al Jazeera",
      "date": "2026-12-30",
      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah"
+    },
+    {
+     "name": "964media",
+     "date": "2026-12-31",
+     "url": "https://en.964media.com/58004/"
     }
    ],
    "quotes": [
@@ -5002,15 +5170,26 @@ window.WW3 = {
      "source": "NBC News",
      "quote": "Secretary-General Abu Hussein al-Hamidawi on Tuesday in the office of Hadi al-Amiri",
      "url": "https://www.nbcnews.com/world/iran/iraq-reports-progress-talks-rein-powerful-iran-backed-militia-rcna617032"
+    },
+    {
+     "source": "964media",
+     "quote": "on Wednesday thanked four Iran-aligned armed factions for what his office called their commitment to placing weapons under state control, though it did not say whether any of them had agreed to hand over their arms",
+     "url": "https://en.964media.com/58004/"
+    },
+    {
+     "source": "964media",
+     "quote": "The statement named Kataib Hezbollah, Harakat al-Nujaba, Ansar Allah al-Awfiya and Kataib Sayyid al-Shuhada",
+     "url": "https://en.964media.com/58004/"
     }
    ],
-   "why": "Context, zero points. The stand-down rule is for governments, and a deal inside one country is not a truce between countries at war. It still points toward calm.",
-   "gains": "Said by the militia and by Iraq's government. What was promised to the group, and will it hand over its weapons?",
-   "use": "Calmer news is easy to miss. Watch whether the group and the government reach a written agreement.",
-   "short": "Iraq reports progress with an Iran-aligned militia",
+   "why": "Context, zero points. The stand-down rule is for governments, and a deal inside one country is not a truce between countries at war.",
+   "gains": "Said by Iraq's prime minister's office. Who gains if the state controls these weapons, and why now?",
+   "use": "Watch whether weapons are actually handed over.",
+   "short": "Iraq says four militias commit to state control of arms",
    "derived": [
     "December 27 is the Sunday on both pages",
-    "December 30 is the Wednesday on the NBC page"
+    "December 30 is the Wednesday on the NBC page",
+    "three others is the four factions less Kataib Hezbollah"
    ]
   },
   {
@@ -5022,7 +5201,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "new-year-truce-2026-12-30",
-   "text": "A 48-hour New Year truce between Russia and Ukraine began late on December 30, Kyiv time. News outlets in both countries reported the start, and both militaries had said they would hold fire. Hours earlier Russia hit Ukraine's power grid and a Ukrainian attack killed people in the Russian town of Lgov. No independent count of violations was available when this was checked.",
+   "text": "A 48-hour New Year truce between Russia and Ukraine began late on December 30, Kyiv time, and was still in place on December 31. Each side says the other broke it. Ukraine's military said three people had been killed since it began and counted 3,940 violations. Russia's defence ministry counted 420. AP reported sporadic violations and could not confirm them. We found no independent check of the two counts. Hours before it began, Russia hit Ukraine's power grid and a Ukrainian attack killed people in the Russian town of Lgov.",
    "sources": [
     {
      "name": "Kyiv Post",
@@ -5043,6 +5222,16 @@ window.WW3 = {
      "name": "CBS News, December 30",
      "date": "2026-12-30",
      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "name": "Courthouse News (AP), December 31",
+     "date": "2026-12-31",
+     "url": "https://www.courthousenews.com/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners"
+    },
+    {
+     "name": "ABC News Australia, January 1",
+     "date": "2026-12-31",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
     }
    ],
    "quotes": [
@@ -5058,12 +5247,12 @@ window.WW3 = {
     },
     {
      "source": "RT",
-     "quote": "Russian troops would observe a complete ceasefire along the front line and suspend long-range strikes into Ukrainian territory",
+     "quote": "was completely suspended across Ukrainian territory",
      "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
     },
     {
      "source": "RT",
-     "quote": "A 48-hour New Year truce between Russia and Ukraine has come into effect early on Thursday",
+     "quote": "A 48-hour New Year's truce between Russia and Ukraine has come into effect, with the Russian Defense Ministry confirming that troops have been ordered to observe a complete ceasefire along the entire front line",
      "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
     },
     {
@@ -5080,12 +5269,47 @@ window.WW3 = {
      "source": "CBS News, December 30",
      "quote": "Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine",
      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+     "source": "Courthouse News (AP), December 31",
+     "quote": "There were sporadic reports of ceasefire violations Thursday",
+     "url": "https://www.courthousenews.com/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners"
+    },
+    {
+     "source": "Courthouse News (AP), December 31",
+     "quote": "The Associated Press could not independently confirm the reports",
+     "url": "https://www.courthousenews.com/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners"
+    },
+    {
+     "source": "ABC News Australia, January 1",
+     "quote": "The General Staff of Ukraine's military said three people had been killed since the ceasefire went into effect",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "source": "ABC News Australia, January 1",
+     "quote": "it reported 3,940 infringements of the ceasefire by Russian forces, mostly committed by drones",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "source": "ABC News Australia, January 1",
+     "quote": "The Russian Defence Ministry accused Ukraine of violating the current truce 420 times since it went into effect",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "source": "ABC News Australia, January 1",
+     "quote": "The ceasefire runs from December 31 to January 2",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "source": "RT",
+     "quote": "to 12:01 AM on January 2",
+     "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
     }
    ],
-   "why": "Both sides agreed to it, and it has begun. Medium, like the Christmas truce: a whole front line, but only two days. It is scored apart from that truce because fighting resumed in between. If it breaks down on the first day, this will be corrected.",
-   "gains": "Said by news outlets in Kyiv and Moscow, and promised by both militaries. Who outside the two armies can check whether the guns stopped?",
-   "use": "Look on January 2 for what each side says about how it held.",
-   "short": "The New Year truce in Ukraine has begun",
+   "why": "Both sides agreed to it, and it has begun. Medium, like the Christmas truce: a whole front line, but only two days. It is scored apart from that truce because fighting resumed in between. Both sides report violations; no report we read says either has called it off. If it breaks down, this will be corrected.",
+   "gains": "Said by both militaries, each about the other. Who gains from a pause at New Year, and who outside the two armies can check the counts?",
+   "use": "It is due to end as January 2 begins, Moscow time. Look then for what each side says about how it held.",
+   "short": "The New Year truce in Ukraine: both sides claim violations",
    "rail": "A two-day New Year truce between Russia and Ukraine began late on December 30.",
    "derived": [
     "January 2 is the day after the truce is due to end on January 1"
@@ -5157,7 +5381,7 @@ window.WW3 = {
    "size": "big",
    "theater": "Africa",
    "status": "scored",
-   "text": "Ethiopia's foreign ministry said on December 30 that Sudan's army shelled the Ethiopian border town of Metema on December 27 and killed civilians. Yale researchers say satellite images show damage from the fighting in Metema, without saying who caused it. AP could not verify the casualty figures or the two governments' competing claims. We did not find a reply from Sudan's army about Metema. Ethiopia denies Sudan's charge that fighters attack Sudan from its soil.",
+   "text": "Ethiopia's foreign ministry said on December 30 that Sudan's army shelled the Ethiopian border town of Metema on December 27 and killed civilians. On December 31 an adviser to Sudan's Sovereign Council rejected this as baseless and said no evidence had been shown. Yale researchers say satellite images show damage from the fighting in Metema, without saying who caused it. Images described by Reuters show most of the fire damage on the Sudanese side. AP could not verify the casualty figures or the two governments' competing claims. Ethiopia denies Sudan's charge that fighters attack Sudan from its soil.",
    "sources": [
     {
      "name": "WTOP (AP)",
@@ -5173,6 +5397,11 @@ window.WW3 = {
      "name": "Mereja, on the Yale satellite report",
      "date": "2026-12-28",
      "url": "https://mereja.com/index/840950"
+    },
+    {
+     "name": "ThePrint (Reuters)",
+     "date": "2026-12-31",
+     "url": "https://theprint.in/world/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town/3141496/"
     }
    ],
    "quotes": [
@@ -5215,14 +5444,37 @@ window.WW3 = {
      "source": "Dawan Africa",
      "quote": "The Ethiopian statement came after British Foreign Secretary Ed Miliband expressed concern",
      "url": "https://www.dawan.africa/news/ethiopia-rejects-uk-criticism-accuses-sudan-army-of-attacks"
+    },
+    {
+     "source": "ThePrint (Reuters)",
+     "quote": "Sudan on Thursday rejected Ethiopian accusations that it had killed scores of civilians by shelling the border town of Metema on Sunday",
+     "url": "https://theprint.in/world/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town/3141496/"
+    },
+    {
+     "source": "ThePrint (Reuters)",
+     "quote": "A political and foreign affairs adviser to Sudan’s Sovereign Council told Reuters the allegation was baseless",
+     "url": "https://theprint.in/world/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town/3141496/"
+    },
+    {
+     "source": "ThePrint (Reuters)",
+     "quote": "These are unsubstantiated claims for which not a single verifiable piece of evidence has been presented",
+     "url": "https://theprint.in/world/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town/3141496/"
+    },
+    {
+     "source": "ThePrint (Reuters)",
+     "quote": "SATELLITE IMAGES SHOW FIRE DAMAGE, MOSTLY IN SUDAN",
+     "url": "https://theprint.in/world/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town/3141496/"
     }
    ],
-   "why": "Confirmed by the government of the country that was hit, which is what this rule asks for. The satellite report supports that the war reached the town. Big, because Ethiopia reports that civilians were killed. The number is not verified, so we give none. If the account changes, this will be corrected. Sudan's claims about Ethiopia still wait at zero, because no one has confirmed that Ethiopian forces took part.",
-   "gains": "Said by Ethiopia's foreign ministry, in a reply to criticism from Britain. Who fired, how many were hurt, and who can get to Metema to check?",
+   "why": "Confirmed by the government of the country that was hit, which is what this rule asks for. Sudan now denies it, so the account is disputed. The satellite report supports that the war reached the town. Big, because Ethiopia reports that civilians were killed. The number is not verified, so we give none. If the account changes, this will be corrected.",
+   "gains": "Said by Ethiopia's foreign ministry and denied by an adviser to Sudan's ruling council. Who fired, who gains from a fight between the two countries, and who can get to Metema to check?",
    "use": "Hold on to what is known and what is not: the town was hit; the number of dead and the full story are still disputed.",
-   "short": "Ethiopia says Sudan's army shelled a border town",
+   "short": "Ethiopia says Sudan shelled a border town; Sudan denies it",
    "event": "metema-2026-12-27",
-   "rail": "Ethiopia says Sudan's army shelled its border town of Metema and killed civilians."
+   "rail": "Ethiopia says Sudan's army shelled its border town of Metema and killed civilians. Sudan denies it.",
+   "derived": [
+    "December 31 is the Thursday on the ThePrint page"
+   ]
   },
   {
    "id": "moldova-drone-crossing-dec-30",
@@ -5312,8 +5564,406 @@ window.WW3 = {
    "gains": "Said by France's air force chief in a newspaper interview, and answered by the Kremlin. What would France's government have to decide first?",
    "use": "Listen for the verb. Ready to study is not the same as ready to do.",
    "short": "France may study stopping missiles over Ukraine"
+  },
+  {
+   "id": "us-iran-strikes-weighed-dec-31",
+   "date": "2026-12-31",
+   "grade": "context",
+   "theater": "Middle East",
+   "text": "The US president met his security officials on December 30 to discuss options on Iran, including more strikes, people familiar with the talks told reporters. A US official told Axios he has not decided. On December 31 Iran's foreign minister said his country is ready for war and that a new attack would affect the whole region. Qatar said it and Oman are holding new talks to calm the situation.",
+   "sources": [
+    {
+     "name": "CNBC (Reuters), on Iran",
+     "date": "2026-12-31",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "name": "The National, on Iran",
+     "date": "2026-12-31",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "at his Florida club Mar-a-Lago on Wednesday he discussed options with national security officials, two people familiar with the talks said",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "any new attacks would threaten the wider Middle East",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "are holding new discussions to",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "The National, on Iran",
+     "quote": "He hasn't made a decision yet,” Axios quoted one US official as saying",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
+    },
+    {
+     "source": "The National, on Iran",
+     "quote": "Foreign Minister Abbas Araghchi said on Thursday",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "We are ready for war, more",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "Qatar and Oman, which have acted as mediators in the conflict, are holding new discussions to",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "10 months after the war began with U.S. and Israeli strikes on Iran",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "de-escalate the situation in the region, Doha said on Thursday",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    }
+   ],
+   "derived": [
+    "December 30 is the Wednesday and December 31 the Thursday on both pages"
+   ],
+   "why": "Context, zero points. Weighing a strike is not a strike, and words alone do not score. The US and Iran have been at war for 10 months, so fighting between them is not by itself a wider war. A strike that hits another country would be checked under its own rule.",
+   "gains": "Said by people familiar with the talks, a US official and Iran's foreign minister. Who gains from this being public now, and what are Qatar and Oman offering?",
+   "use": "A plan under discussion is not a decision. Look for what was done, not what was considered.",
+   "short": "US weighs more strikes on Iran; no decision reported",
+   "rule": null,
+   "size": null,
+   "status": "context"
+  },
+  {
+   "id": "iran-mine-claims-dec-31",
+   "date": "2026-12-31",
+   "grade": "claim",
+   "rule": "shiphit",
+   "size": "medium",
+   "theater": "Middle East",
+   "text": "Iran's military said on December 31 that seven tankers caught fire after hitting sea mines in the Strait of Hormuz. Reuters could not verify it, and the US military has disputed similar claims. The day before, Iran's navy and its Revolutionary Guard had claimed six between them without naming any ship.",
+   "sources": [
+    {
+     "name": "CNBC (Reuters), on Iran",
+     "date": "2026-12-31",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "name": "The Defense Post, on the mines",
+     "date": "2026-12-30",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "On Thursday, Iran's military said seven tankers had caught fire after hitting sea mines in the Strait of Hormuz",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "CNBC (Reuters), on Iran",
+     "quote": "Reuters could not verify the report and U.S. Central Command has previously disputed similar claims",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
+    },
+    {
+     "source": "The Defense Post, on the mines",
+     "quote": "four tankers struck naval mines and caught fire east of the Strait of Hormuz overnight, while the Revolutionary Guards claimed explosions on two more, claims that could not be independently verified",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "source": "The Defense Post, on the mines",
+     "quote": "Neither force named the vessels or said whether any crew were hurt",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    }
+   ],
+   "derived": [
+    "December 31 is the Thursday on the CNBC page",
+    "six is the navy's four and the Guard's two"
+   ],
+   "why": "One side's claim, zero points for now. No ship has been named, so nothing can be checked against a ship's owner, its flag country, a navy or the UK's maritime trade office. Strikes already counted in the Hormuz run are not counted again.",
+   "gains": "Said by Iran's military. Which ships were they, has any owner confirmed a strike, and who gains if ships believe the strait is mined?",
+   "use": "Check the UK maritime trade office's alerts. It has reported strikes by projectiles in these waters.",
+   "short": "Iran says seven tankers hit mines; not verified",
+   "status": "watching"
+  },
+  {
+   "id": "red-sea-mines-claim-dec-31",
+   "date": "2026-12-31",
+   "grade": "context",
+   "theater": "Middle East",
+   "text": "The Saudi-led coalition said on December 31 that the Houthis have begun setting naval mines adrift in the southern Red Sea and that it has removed 26 of them. The Maritime Executive says the claim has not been verified. An analyst at a shipping security firm told CNBC it is unlikely the main shipping lanes were mined. No ship is reported to have hit one on the pages read.",
+   "sources": [
+    {
+     "name": "CNBC, on the Red Sea",
+     "date": "2026-12-31",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "name": "The Maritime Executive, on the mines",
+     "date": "2026-12-31",
+     "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "CNBC, on the Red Sea",
+     "quote": "has discovered and removed 26 naval mines so far",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "source": "CNBC, on the Red Sea",
+     "quote": "It is unlikely they would have mined the Bab-el Mandeb Strait or the main shipping lanes in the Red Sea, he said",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "source": "CNBC, on the Red Sea",
+     "quote": "Saudi Arabia's military said Thursday",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "source": "The Maritime Executive, on the mines",
+     "quote": "The claim has not been verified",
+     "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea"
+    },
+    {
+     "source": "The Maritime Executive, on the mines",
+     "quote": "the Saudi-led coalition claimed Thursday that Houthi fighters have begun setting naval mines adrift in the Red Sea",
+     "url": "https://maritime-executive.com/article/saudi-forces-accuse-houthis-of-setting-mines-adrift-in-red-sea"
+    },
+    {
+     "source": "CNBC, on the Red Sea",
+     "quote": "have started deploying",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+     "source": "CNBC, on the Red Sea",
+     "quote": "at the oil chokepoint in the southern Red Sea",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    }
+   ],
+   "derived": [
+    "December 31 is the Thursday on both pages"
+   ],
+   "why": "Context, zero points. The rule counts a ship that is struck, mined or seized. Mines found in the water are not a ship hit. If a ship hits one and its owner or a navy confirms it, it joins the Red Sea run.",
+   "gains": "Said by the Saudi-led coalition, which is fighting the Houthis. Where were the mines found, who else has seen them, and who gains if shippers stay away?",
+   "use": "Look for the UK maritime trade office's own notice about the Red Sea lanes.",
+   "short": "Saudi side says it removed 26 mines from the Red Sea",
+   "rule": null,
+   "size": null,
+   "status": "context"
+  },
+  {
+   "id": "israel-syria-daraa-dec-31",
+   "date": "2026-12-31",
+   "grade": "context",
+   "theater": "Middle East",
+   "text": "Israeli forces entered the village of Abdeen in southern Syria overnight into December 31, with gunfire and shelling around it, then withdrew. Syria's foreign ministry condemned the attacks there and in two other villages and said several people were injured and others detained. Israel had said a patrol in the area came under fire. Israel has sent troops into this part of Syria often since December 2024. On December 30 its prime minister's office said it was ready to begin an initial dialogue with Syria.",
+   "sources": [
+    {
+     "name": "SANA, Syria's state agency",
+     "date": "2026-12-31",
+     "url": "https://sana.sy/en/syria/2372851/"
+    },
+    {
+     "name": "Bytes Europe (The New Arab)",
+     "date": "2026-12-31",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "name": "Daily Sabah, on Syria",
+     "date": "2026-12-31",
+     "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SANA, Syria's state agency",
+     "quote": "strongly condemned the direct attacks carried out by Israeli occupation forces in the countryside of Daraa and Quneitra provinces, including incursions and shelling targeting the villages of Saida al-Jolan, Maariya, and Abdeen",
+     "url": "https://sana.sy/en/syria/2372851/"
+    },
+    {
+     "source": "SANA, Syria's state agency",
+     "quote": "resulted in several civilians being injured and others detained",
+     "url": "https://sana.sy/en/syria/2372851/"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "On Wednesday, Israeli forces claimed that one of their patrols in the area had come under fire",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "Israeli forces withdrew after the attack",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "was prepared to begin an “initial dialogue” with Damascus",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "in the early hours of Thursday morning",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "source": "Daily Sabah, on Syria",
+     "quote": "Israel has stepped up airstrikes and ground incursions in Syria since the fall of Bashar Assad's regime in December 2024",
+     "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "Since the fall of the Assad regime in December 2024, Israel has invaded areas of southwestern Syria beyond the Golan Heights",
+     "url": "https://www.byteseu.com/2618896/"
+    },
+    {
+     "source": "Bytes Europe (The New Arab)",
+     "quote": "launching frequent raids on towns and villages in the area",
+     "url": "https://www.byteseu.com/2618896/"
+    }
+   ],
+   "derived": [
+    "December 30 is the Wednesday and December 31 the Thursday on the pages",
+    "two other villages are Saida al-Jolan and Maariya"
+   ],
+   "why": "Context, zero points. Israel has held ground and raided villages in this part of Syria since December 2024, so this is a conflict already running there, not one reaching a new place. It would score if it spread to a new area or Syria's army joined the fighting.",
+   "gains": "Said by Syria's foreign ministry, and by Israel about its patrol. Who fired first, who gains from a raid just as talks are offered, and why now?",
+   "use": "Watch for the first meeting between Israel and Syria. Talks would be worth as much attention as the raid.",
+   "short": "Israeli raid in southern Syria; talks also offered",
+   "rule": null,
+   "size": null,
+   "status": "context"
+  },
+  {
+   "id": "unifil-mandate-ends-dec-31",
+   "date": "2026-12-31",
+   "grade": "context",
+   "theater": "Middle East",
+   "text": "The mandate of the UN peacekeeping force in southern Lebanon ended on December 31, after 48 years. About 7,500 personnel are due to leave by the end of 2027, and until then they may help Lebanon's army clear mines. Nothing has been agreed to replace the force. The Security Council plans to decide on future support for Lebanon by March 31.",
+   "sources": [
+    {
+     "name": "The Thursday Times",
+     "date": "2026-12-31",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "name": "VINnews",
+     "date": "2026-12-31",
+     "url": "https://vinnews.com/2026/12/31/unifil-mandate-in-lebanon-ends-after-nearly-50-years-as-withdrawal-begins/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Thursday Times",
+     "quote": "expires on Thursday, 48 years after its first deployment",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "The Thursday Times",
+     "quote": "UNIFIL still has about 7,500 personnel",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "The Thursday Times",
+     "quote": "The withdrawal is due to be completed by the end of 2027",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "The Thursday Times",
+     "quote": "No agreement has yet been reached on what will replace the force",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "The Thursday Times",
+     "quote": "it intends to decide on future international support for Lebanon by 31 March 2027",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "VINnews",
+     "quote": "officially ends Thursday",
+     "url": "https://vinnews.com/2026/12/31/unifil-mandate-in-lebanon-ends-after-nearly-50-years-as-withdrawal-begins/"
+    },
+    {
+     "source": "The Thursday Times",
+     "quote": "peacekeepers may help the Lebanese army with mine clearance",
+     "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    }
+   ],
+   "derived": [
+    "December 31 is the Thursday on both pages"
+   ],
+   "why": "Context, zero points. The stand-down rule is for a government pulling its own forces back from a rival's border. Peacekeepers leaving is neither side standing down.",
+   "gains": "Said by the United Nations. Who will watch the border once the force is gone, who gains from its leaving, and why now?",
+   "use": "Mark March 31, when the Security Council means to decide on support for Lebanon.",
+   "short": "UN peacekeepers' mandate in southern Lebanon has ended",
+   "rule": null,
+   "size": null,
+   "status": "context"
+  },
+  {
+   "id": "cuba-soldiers-havana-dec-31",
+   "date": "2026-12-31",
+   "grade": "context",
+   "theater": "Americas",
+   "text": "Soldiers patrolled Havana on December 31 and military vehicles stood at key places in the city, three days after the US strike. AP called the presence increased but limited. The same day Cuba's deputy foreign minister told AP that a serious dialogue with the US is possible if the US respects Cuba and international law.",
+   "sources": [
+    {
+     "name": "WSB Radio (AP)",
+     "date": "2026-12-31",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "on Thursday said “there’s the possibility of a structured, serious and responsible dialogue,”",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    },
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "the U.S. needed to be willing to engage and respect Cuba and international law",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    },
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "an increased — although limited — Cuban military presence in the streets of Havana Thursday",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    },
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "Soldiers patrolled the streets and military vehicles were stationed at key locations",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    },
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "The United States escalated its pressure campaign on Cuba Monday",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    },
+    {
+     "source": "WSB Radio (AP)",
+     "quote": "launching predawn airstrikes on a naval shipyard in Cuba's capital",
+     "url": "https://www.wsbradio.com/news/world/cuban-military/RYRFK5LRUQ3WDFM6J6CLYU3CAM/"
+    }
+   ],
+   "derived": [
+    "December 31 is the Thursday on the page; the strike was the Monday, three days earlier"
+   ],
+   "why": "Context, zero points. Troops inside their own capital are not a call-up of reservists or a move to a rival's border, and we found no call-up order. An offer of dialogue is not yet a talk.",
+   "gains": "Said by AP reporters in Havana and by Cuba's deputy foreign minister. Who gains from showing soldiers and offering talks on the same day, and will the US answer?",
+   "use": "Hold both halves together: soldiers on the street, and a door left open to talks.",
+   "short": "Soldiers in Havana; Cuba says dialogue is possible",
+   "rule": null,
+   "size": null,
+   "status": "context"
   }
  ],
- "checked": "2026-12-30",
- "swept": "2026-12-30"
+ "checked": "2026-12-31",
+ "swept": "2026-12-31"
 };
