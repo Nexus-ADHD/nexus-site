@@ -1057,7 +1057,7 @@ window.WW3 = {
    "grade": "record",
    "rule": "shiphit",
    "size": "big",
-   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more ships were struck near Oman. One was the cargo ship Ocean Freedom, first reported as a tanker. India said a sailor on it died, and the ship's manager confirmed a death on board. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. On December 30 a vehicle carrier was struck off Fujairah in the Emirates and a fire broke out on board. Late on December 31 a tanker north of Sohar in Oman reported an explosion from an unknown projectile on its side, with no casualties reported. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
+   "text": "The UK's maritime trade office confirmed repeated strikes on ships in the Gulf and near the Strait of Hormuz, including an engine room fire on a gas tanker on December 14. More followed, among them a gas tanker and a cargo ship off Khor Fakkan in the Emirates. The office also received a report of a tanker struck south of Basra in Iraq. On December 24 a tanker at anchor off Oman was hit, with multiple casualties reported, and India said at least two people were missing. On December 25 a tanker was hit in the Gulf off Al Jubail in Saudi Arabia; a fire was put out and all crew were safe. On December 27 another tanker was struck near Khasab in Oman; all crew were reported safe. On December 28 two more ships were struck near Oman. One was the cargo ship Ocean Freedom, first reported as a tanker. India said a sailor on it died, and the ship's manager confirmed a death on board. On December 29 one more tanker was struck in the strait, crew safe, and a projectile exploded near another off Iraq, with no damage reported. On December 30 a vehicle carrier was struck off Fujairah in the Emirates and a fire broke out on board. Late on December 31 a tanker north of Sohar in Oman reported an explosion from an unknown projectile on its side, with no casualties reported. India's shipping minister said the tanker Al Faya was struck by a projectile on December 31 and that three of its crew were missing, two of them Indian. We could not tell whether it is the same ship. Qatar blamed Iran for a strike on a gas carrier partly owned by a Qatari company.",
    "sources": [
     {
      "name": "Cyprus Mail",
@@ -1153,6 +1153,11 @@ window.WW3 = {
      "name": "Defcon Level, copying the UK warning",
      "date": "2027-01-01",
      "url": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman"
+    },
+    {
+     "name": "The National, January 1",
+     "date": "2027-01-01",
+     "url": "https://thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz"
     }
    ],
    "quotes": [
@@ -1355,6 +1360,26 @@ window.WW3 = {
      "source": "Defcon Level, copying the UK warning",
      "quote": "Incident Date: 31 Dec 2026 | Incident Time: 2256UTC",
      "url": "https://www.defconlevel.com/alert/2027-01-01-tanker-reports-explosion-from-unknown-projectile-north-of-sohar-oman"
+    },
+    {
+     "source": "The National, January 1",
+     "quote": "three personnel remain unaccounted for, including two Indian seafarers",
+     "url": "https://thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz"
+    },
+    {
+     "source": "The National, January 1",
+     "quote": "was struck on December 31",
+     "url": "https://thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz"
+    },
+    {
+     "source": "The National, January 1",
+     "quote": "the Liberia-flagged MT Al Faya tanker was struck by a projectile while sailing towards Fujairah",
+     "url": "https://thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz"
+    },
+    {
+     "source": "The National, January 1",
+     "quote": "said Indian Shipping Minister Sarbananda Sonowal",
+     "url": "https://thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz"
     }
    ],
    "theater": "Middle East",
@@ -1964,12 +1989,17 @@ window.WW3 = {
    "id": "nigeria-niger-crossings-dec-21",
    "date": "2026-12-21",
    "grade": "context",
-   "text": "Nigeria ordered some border crossings with Niger closed after thousands of people expelled by Niger arrived. Its interior minister cited warnings that armed groups could use the movement.",
+   "text": "Nigeria ordered some border crossings with Niger closed after thousands of people expelled by Niger arrived. Its interior minister cited warnings that armed groups could use the movement. Nigeria's military has since sent additional troops to the routes the families use, and says those who have entered are being treated as refugees.",
    "sources": [
     {
      "name": "Anadolu Agency",
      "date": "2026-12-22",
      "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    },
+    {
+     "name": "The Tide, on the troops",
+     "date": "2027-01-01",
+     "url": "https://www.thetidenewsonline.com/2027/01/military-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
     }
    ],
    "quotes": [
@@ -1977,10 +2007,50 @@ window.WW3 = {
      "source": "Anadolu Agency",
      "quote": "Nigeria has ordered the closure of selected border crossings with neighboring Niger",
      "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    },
+    {
+     "source": "The Tide, on the troops",
+     "quote": "it has deployed additional troops and intensified security operations along Nigeria’s borders with Niger Republic",
+     "url": "https://www.thetidenewsonline.com/2027/01/military-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
+    },
+    {
+     "source": "The Tide, on the troops",
+     "quote": "those who had so far entered Nigeria were regarded as refugees",
+     "url": "https://www.thetidenewsonline.com/2027/01/military-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
+    },
+    {
+     "source": "The Tide, on the troops",
+     "quote": "the community to leave the Diffa region",
+     "url": "https://www.thetidenewsonline.com/2027/01/military-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
+    },
+    {
+     "source": "The Tide, on the troops",
+     "quote": "criminal and terrorist groups operating around the Lake Chad axis were seeking to exploit the movement of people from Niger",
+     "url": "https://www.thetidenewsonline.com/2027/01/military-deploys-more-troops-to-nigeria-niger-border-over-expelled-arabs/"
+    },
+    {
+     "source": "Anadolu Agency",
+     "quote": "after more than 20,000 migrants entered the country amid intelligence warnings that criminal and terrorist groups could exploit the influx",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    },
+    {
+     "source": "Anadolu Agency",
+     "quote": "Interior Minister Olubunmi Tunji-Ojo said late Monday",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    },
+    {
+     "source": "Anadolu Agency",
+     "quote": "fled neighboring Niger after the country’s military authorities ordered them to leave by Dec. 31",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
+    },
+    {
+     "source": "Anadolu Agency",
+     "quote": "Nigeria is also engaging Niger and Chad",
+     "url": "https://www.aa.com.tr/en/africa/nigeria-closes-niger-border-crossings-amid-migrant-influx-security-fears/4166696"
     }
    ],
    "theater": "Africa",
-   "why": "Context, zero points. The rule covers closures aimed at a rival country. This one answers an arrival of expelled families, and the two governments are talking.",
+   "why": "Context, zero points. The rule covers closures aimed at a rival country. This one answers an arrival of expelled families, and the two governments are talking. The extra troops are at zero for the same reason.",
    "gains": "Said by Nigeria's interior minister. Where will the expelled families be able to live?",
    "use": "Look for what Niger and Chad agree to, and for aid groups working in the area.",
    "short": "Nigeria shut some crossings with Niger",
@@ -3217,7 +3287,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "poland-drone-2026-12-26",
-   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt. Poland's prime minister said on December 29 that intelligence services had determined the drone was Russian. Russia's president denied on December 28 that a Russian drone entered Poland, and said the drone hit its target in the Rivne region, which is in Ukraine.",
+   "text": "Poland's military said a Russian drone entered its airspace on the evening of December 26 and came down in the southeast, about 13 kilometers south of Hrubieszów. It said the drone most likely strayed in because of Ukrainian electronic warfare measures and that this was likely unintentional. Prosecutors said on December 27 that it carried a warhead and that the blast broke windows at three farms. No one was hurt. Poland's prime minister said on December 29 that intelligence services had determined the drone was Russian. Russia's president denied on December 28 that a Russian drone entered Poland, and said the drone hit its target in the Rivne region, which is in Ukraine. On December 31 Poland said it had sent Russia a note of protest with photographs.",
    "sources": [
     {
      "name": "Yahoo News, quoting the Polish command",
@@ -3243,6 +3313,11 @@ window.WW3 = {
      "name": "Journal Gazette (AP)",
      "date": "2026-12-29",
      "url": "https://www.journalgazette.net/news/world/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike/article_d36a7a08-431f-5ea3-b348-ec3506b278f1.html"
+    },
+    {
+     "name": "Yahoo News (Ukrainska Pravda), December 31",
+     "date": "2027-01-01",
+     "url": "https://www.yahoo.com/news/world/articles/poland-sends-russia-note-protest-155700326.html"
     }
    ],
    "quotes": [
@@ -3320,6 +3395,16 @@ window.WW3 = {
      "source": "Journal Gazette (AP)",
      "quote": "had been manufactured in recent weeks in Russia",
      "url": "https://www.journalgazette.net/news/world/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike/article_d36a7a08-431f-5ea3-b348-ec3506b278f1.html"
+    },
+    {
+     "source": "Yahoo News (Ukrainska Pravda), December 31",
+     "quote": "On Thursday, Wewiór said the ministry had delivered a note of protest to Russian officials in both Moscow and Warsaw",
+     "url": "https://www.yahoo.com/news/world/articles/poland-sends-russia-note-protest-155700326.html"
+    },
+    {
+     "source": "Yahoo News (Ukrainska Pravda), December 31",
+     "quote": "He said the photographs attached to the note conclusively established the drone's origin",
+     "url": "https://www.yahoo.com/news/world/articles/poland-sends-russia-note-protest-155700326.html"
     }
    ],
    "why": "Poland is not in that war, and its military put the crossing on the record. The rule counts the word of the country it happened to, so Russia's denial does not change the points. One drone, broken windows, no one hurt: small. It is a separate event from the missiles that fell in Poland in November.",
@@ -3332,7 +3417,8 @@ window.WW3 = {
     "December 27 is the Sunday (niedziela) on the Polish page",
     "three farms is trzy gospodarstwa rolne on the Polish page",
     "December 28 is the date of the LaPresse page",
-    "December 29 is the Tuesday on the AP page"
+    "December 29 is the Tuesday on the AP page",
+    "December 31 is the Thursday on the Yahoo News page"
    ]
   },
   {
@@ -4770,7 +4856,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "fico-putin-2026-12-28",
-   "text": "Slovakia's prime minister met Russia's president in Moscow on December 28. Slovakia is a NATO member. They discussed the war in Ukraine and energy. The prime minister said he proposed more frequent ceasefires and prisoner exchanges. He is known for close ties with Russia's president.",
+   "text": "Slovakia's prime minister met Russia's president in Moscow on December 28. Slovakia is a NATO member. They discussed the war in Ukraine and energy. The prime minister said he proposed more frequent ceasefires and prisoner exchanges. Opposition politicians at home criticised the visit.",
    "sources": [
     {
      "name": "The Moscow Times",
@@ -4778,9 +4864,9 @@ window.WW3 = {
      "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
     },
     {
-     "name": "Euronews",
+     "name": "EUobserver",
      "date": "2026-12-28",
-     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+     "url": "https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign/"
     },
     {
      "name": "NATO, member countries",
@@ -4800,16 +4886,6 @@ window.WW3 = {
      "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
     },
     {
-     "source": "Euronews",
-     "quote": "Monday, 28 December 2026",
-     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
-    },
-    {
-     "source": "Euronews",
-     "quote": "Fico has maintained close personal ties with Putin",
-     "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
-    },
-    {
      "source": "The Moscow Times",
      "quote": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
      "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
@@ -4818,6 +4894,16 @@ window.WW3 = {
      "source": "NATO, member countries",
      "quote": "marking the accession of Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia",
      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+    },
+    {
+     "source": "EUobserver",
+     "quote": "held talks with Russian president Vladimir Putin in Moscow on Monday (28 December)",
+     "url": "https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign/"
+    },
+    {
+     "source": "EUobserver",
+     "quote": "opposition politicians accusing Fico of using his relationship with the Kremlin to strengthen his position",
+     "url": "https://euobserver.com/261964/slovakias-fico-holds-putin-talks-as-critics-accuse-him-of-using-russia-to-boost-election-campaign/"
     }
    ],
    "why": "A NATO country's prime minister and Russia's president met in person, on the record. Small under the talks rule, read the same way as the October call by two other NATO leaders. Nothing was agreed on the pages read.",
@@ -5201,7 +5287,7 @@ window.WW3 = {
    "theater": "Europe",
    "status": "scored",
    "event": "new-year-truce-2026-12-30",
-   "text": "A 48-hour New Year truce between Russia and Ukraine began late on December 30, Kyiv time, and was still in place on December 31. Each side says the other broke it. Ukraine's military said three people had been killed since it began and counted 3,940 violations. Russia's defence ministry counted 420. AP reported sporadic violations and could not confirm them. We found no independent check of the two counts. Hours before it began, Russia hit Ukraine's power grid and a Ukrainian attack killed people in the Russian town of Lgov.",
+   "text": "A 48-hour New Year truce between Russia and Ukraine began late on December 30, Kyiv time, and ran its full length to late on January 1. Each side says the other broke it thousands of times. Ukraine's military said six civilians were killed and counted 5,726 violations by the last morning. Russia's defence ministry counted 4,007. Reuters could not verify either. US European Command, which monitored it, said there was activity along the front but no major long-range strikes. Hours before it began, Russia hit Ukraine's power grid and a Ukrainian attack killed people in the Russian town of Lgov. A third truce is due around Orthodox Christmas on January 7.",
    "sources": [
     {
      "name": "Kyiv Post",
@@ -5232,6 +5318,16 @@ window.WW3 = {
      "name": "ABC News Australia, January 1",
      "date": "2026-12-31",
      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "name": "Yahoo News (Reuters), January 1",
+     "date": "2027-01-01",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "name": "The Defense Post, January 1",
+     "date": "2027-01-01",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
     }
    ],
    "quotes": [
@@ -5248,11 +5344,6 @@ window.WW3 = {
     {
      "source": "RT",
      "quote": "was completely suspended across Ukrainian territory",
-     "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
-    },
-    {
-     "source": "RT",
-     "quote": "A 48-hour New Year's truce between Russia and Ukraine has come into effect, with the Russian Defense Ministry confirming that troops have been ordered to observe a complete ceasefire along the entire front line",
      "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
     },
     {
@@ -5282,17 +5373,7 @@ window.WW3 = {
     },
     {
      "source": "ABC News Australia, January 1",
-     "quote": "The General Staff of Ukraine's military said three people had been killed since the ceasefire went into effect",
-     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
-    },
-    {
-     "source": "ABC News Australia, January 1",
      "quote": "it reported 3,940 infringements of the ceasefire by Russian forces, mostly committed by drones",
-     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
-    },
-    {
-     "source": "ABC News Australia, January 1",
-     "quote": "The Russian Defence Ministry accused Ukraine of violating the current truce 420 times since it went into effect",
      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
     },
     {
@@ -5301,18 +5382,68 @@ window.WW3 = {
      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
     },
     {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "The ceasefire came to a close at 2100 GMT",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "There were no major long-range strikes since the ceasefire began, a notable milestone",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "acknowledged activity on the line of contact as reported by both sides",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "killed at least six civilians and wounded 15",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "Reuters could not verify the reports from either side",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "accused Ukraine of 4,007 violations",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+    },
+    {
+     "source": "The Defense Post, January 1",
+     "quote": "Russian forces had broken the truce 5,726 times by 8 a.m. Kyiv time on Friday",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
+    },
+    {
+     "source": "The Defense Post, January 1",
+     "quote": "A third is planned around Orthodox Christmas on January 7",
+     "url": "https://thedefensepost.com/2027/01/01/us-says-ukraine-truce-holding-as-kyiv-moscow-report-thousands-of-violations/"
+    },
+    {
      "source": "RT",
-     "quote": "to 12:01 AM on January 2",
+     "quote": "The ceasefire began at 12:01 AM Moscow time on December 31 and expired at the same time on January 2",
      "url": "https://rt-english.com/russia/650853-russia-ukraine-new-year-truce/"
+    },
+    {
+     "source": "ABC News Australia, January 1",
+     "quote": "Ukraine says six people were killed by Russia during a new year truce",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "source": "Yahoo News (Reuters), January 1",
+     "quote": "A spokesperson for US European Command, which monitored the ceasefire",
+     "url": "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
     }
    ],
-   "why": "Both sides agreed to it, and it has begun. Medium, like the Christmas truce: a whole front line, but only two days. It is scored apart from that truce because fighting resumed in between. Both sides report violations; no report we read says either has called it off. If it breaks down, this will be corrected.",
+   "why": "Both sides agreed to it, and neither called it off before it ended. Medium, like the Christmas truce: a whole front line, but only two days. It is scored apart from that truce because fighting resumed in between. Both sides report violations, and people were killed.",
    "gains": "Said by both militaries, each about the other. Who gains from a pause at New Year, and who outside the two armies can check the counts?",
-   "use": "It is due to end as January 2 begins, Moscow time. Look then for what each side says about how it held.",
-   "short": "The New Year truce in Ukraine: both sides claim violations",
-   "rail": "A two-day New Year truce between Russia and Ukraine began late on December 30.",
+   "use": "Two truces have now run their length. Check whether the third one starts, and whether long-range strikes stop again.",
+   "short": "New Year truce in Ukraine ended; both sides claim violations",
+   "rail": "A two-day New Year truce between Russia and Ukraine ran to January 1. Both sides report violations.",
    "derived": [
-    "January 2 is the day after the truce is due to end on January 1"
+    "January 1 is the Friday on the Reuters page; 2100 GMT is 11 p.m. in Kyiv"
    ]
   },
   {
@@ -5570,7 +5701,7 @@ window.WW3 = {
    "date": "2026-12-31",
    "grade": "context",
    "theater": "Middle East",
-   "text": "The US president met his security officials on December 30 to discuss options on Iran, including more strikes, people familiar with the talks told reporters. A US official told Axios he has not decided. On December 31 Iran's foreign minister said his country is ready for war and that a new attack would affect the whole region. Qatar said it and Oman are holding new talks to calm the situation.",
+   "text": "The US president met his security officials on December 30 to discuss options on Iran, including more strikes, people familiar with the talks told reporters. A US official told Axios then that he had not decided. On December 31 Iran's foreign minister said his country is ready for war and that a new attack would affect the whole region. Qatar said it and Oman are holding new talks to calm the situation. The strikes followed on January 1 and are listed on their own.",
    "sources": [
     {
      "name": "CNBC (Reuters), on Iran",
@@ -5606,7 +5737,7 @@ window.WW3 = {
     },
     {
      "source": "The National, on Iran",
-     "quote": "Foreign Minister Abbas Araghchi said on Thursday",
+     "quote": "Iran's Foreign Minister Abbas Araghchi said",
      "url": "https://www.thenationalnews.com/news/mena/2026/12/31/tehran-says-armed-forces-locked-and-loaded-as-trump-weighs-more-strikes/"
     },
     {
@@ -5631,12 +5762,13 @@ window.WW3 = {
     }
    ],
    "derived": [
-    "December 30 is the Wednesday and December 31 the Thursday on both pages"
+    "December 30 is the Wednesday and December 31 the Thursday on both pages",
+    "January 1 is the date of the strikes, listed on this meter as its own fact"
    ],
    "why": "Context, zero points. Weighing a strike is not a strike, and words alone do not score. The US and Iran have been at war for 10 months, so fighting between them is not by itself a wider war. A strike that hits another country would be checked under its own rule.",
    "gains": "Said by people familiar with the talks, a US official and Iran's foreign minister. Who gains from this being public now, and what are Qatar and Oman offering?",
    "use": "A plan under discussion is not a decision. Look for what was done, not what was considered.",
-   "short": "US weighs more strikes on Iran; no decision reported",
+   "short": "US weighed more strikes on Iran; they followed on January 1",
    "rule": null,
    "size": null,
    "status": "context"
@@ -5648,7 +5780,7 @@ window.WW3 = {
    "rule": "shiphit",
    "size": "medium",
    "theater": "Middle East",
-   "text": "Iran's military said on December 31 that seven tankers caught fire after hitting sea mines in the Strait of Hormuz. Reuters could not verify it, and the US military has disputed similar claims. The day before, Iran's navy and its Revolutionary Guard had claimed six between them without naming any ship.",
+   "text": "Iran's military said on December 31 that seven tankers caught fire after hitting sea mines in the Strait of Hormuz. Reuters could not verify it, and the US military has disputed similar claims. The day before, Iran's navy and its Revolutionary Guard had claimed six between them without naming any ship. On January 1 Iran's army said two more tankers caught fire after striking a mine, again without naming them.",
    "sources": [
     {
      "name": "CNBC (Reuters), on Iran",
@@ -5659,6 +5791,11 @@ window.WW3 = {
      "name": "The Defense Post, on the mines",
      "date": "2026-12-30",
      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "name": "The Express Tribune, January 1",
+     "date": "2027-01-01",
+     "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
     }
    ],
    "quotes": [
@@ -5681,11 +5818,22 @@ window.WW3 = {
      "source": "The Defense Post, on the mines",
      "quote": "Neither force named the vessels or said whether any crew were hurt",
      "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "source": "The Express Tribune, January 1",
+     "quote": "The Iranian army said on Friday that two oil tankers caught fire after striking a naval mine in the eastern Strait of Hormuz",
+     "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
+    },
+    {
+     "source": "The Express Tribune, January 1",
+     "quote": "The statement did not identify the tankers",
+     "url": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
     }
    ],
    "derived": [
     "December 31 is the Thursday on the CNBC page",
-    "six is the navy's four and the Guard's two"
+    "six is the navy's four and the Guard's two",
+    "January 1 is the Friday on the Express Tribune page"
    ],
    "why": "One side's claim, zero points for now. No ship has been named, so nothing can be checked against a ship's owner, its flag country, a navy or the UK's maritime trade office. Strikes already counted in the Hormuz run are not counted again.",
    "gains": "Said by Iran's military. Which ships were they, has any owner confirmed a strike, and who gains if ships believe the strait is mined?",
@@ -5846,7 +5994,7 @@ window.WW3 = {
    "date": "2026-12-31",
    "grade": "context",
    "theater": "Middle East",
-   "text": "The mandate of the UN peacekeeping force in southern Lebanon ended on December 31, after 48 years. About 7,500 personnel are due to leave by the end of 2027, and until then they may help Lebanon's army clear mines. Nothing has been agreed to replace the force. The Security Council plans to decide on future support for Lebanon by March 31.",
+   "text": "The mandate of the UN peacekeeping force in southern Lebanon ended on December 31, after 48 years. About 7,500 personnel are due to leave by the end of 2027, and until then they may help Lebanon's army clear mines. Nothing has been agreed to replace the force. The Security Council plans to decide on future support for Lebanon by March 31. The force said on January 1 that it has begun to withdraw.",
    "sources": [
     {
      "name": "The Thursday Times",
@@ -5857,6 +6005,11 @@ window.WW3 = {
      "name": "VINnews",
      "date": "2026-12-31",
      "url": "https://vinnews.com/2026/12/31/unifil-mandate-in-lebanon-ends-after-nearly-50-years-as-withdrawal-begins/"
+    },
+    {
+     "name": "The Irish Times, on the peacekeepers",
+     "date": "2027-01-01",
+     "url": "https://irishtimes.com/world/middle-east/2027/01/01/end-of-an-era-irish-peacekeepers-are-preparing-to-leave-lebanon-what-comes-next"
     }
    ],
    "quotes": [
@@ -5894,10 +6047,16 @@ window.WW3 = {
      "source": "The Thursday Times",
      "quote": "peacekeepers may help the Lebanese army with mine clearance",
      "url": "https://thursdaytimes.com/2026/12/31/news/international/unifil-mandate-ends-lebanon-un-pullout-begins/"
+    },
+    {
+     "source": "The Irish Times, on the peacekeepers",
+     "quote": "In a statement on Friday, Unifil confirmed it has begun the process of a “safe and orderly drawdown and withdrawal” to be completed by the end of 2027",
+     "url": "https://irishtimes.com/world/middle-east/2027/01/01/end-of-an-era-irish-peacekeepers-are-preparing-to-leave-lebanon-what-comes-next"
     }
    ],
    "derived": [
-    "December 31 is the Thursday on both pages"
+    "December 31 is the Thursday on both pages",
+    "January 1 is the Friday on the Irish Times page"
    ],
    "why": "Context, zero points. The stand-down rule is for a government pulling its own forces back from a rival's border. Peacekeepers leaving is neither side standing down.",
    "gains": "Said by the United Nations. Who will watch the border once the force is gone, who gains from its leaving, and why now?",
@@ -5962,8 +6121,349 @@ window.WW3 = {
    "rule": null,
    "size": null,
    "status": "context"
+  },
+  {
+   "id": "us-israel-strike-iran-jan-01",
+   "date": "2027-01-01",
+   "grade": "context",
+   "status": "context",
+   "theater": "Middle East",
+   "text": "The United States and Israel began new joint strikes on Iran on January 1, after months without major operations. Both governments confirmed it. Iran fired missiles at Israel in reply. The head of Iran's Medical Council told Iran's Fars news agency that a two-year-old child was killed, and the agency reported four other children in critical condition. We found no independent check of that. Foreign ministers of five countries had been due in Tehran on January 3 for talks.",
+   "sources": [
+    {
+     "name": "WWAY (AP), on the strikes",
+     "date": "2027-01-01",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "name": "The Defense Post, on Iran",
+     "date": "2027-01-01",
+     "url": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/"
+    },
+    {
+     "name": "Middle East Eye, on the child",
+     "date": "2027-01-02",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel"
+    },
+    {
+     "name": "TASS, on the Tehran talks",
+     "date": "2027-01-01",
+     "url": "https://tass.com/world/2244027"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "WWAY (AP), on the strikes",
+     "quote": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "source": "WWAY (AP), on the strikes",
+     "quote": "Iran has fired missiles at Israel, according to Iran’s state-run broadcaster and the Israeli military",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "source": "The Defense Post, on Iran",
+     "quote": "minutes after Israel announced a joint operation with the US against Iranian commanders, missile launch sites, and air defenses",
+     "url": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/"
+    },
+    {
+     "source": "TASS, on the Tehran talks",
+     "quote": "The foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday for talks with senior Iranian officials",
+     "url": "https://tass.com/world/2244027"
+    },
+    {
+     "source": "Middle East Eye, on the child",
+     "quote": "A two-year-old child has been killed and several other children wounded in US-Israeli attacks on Iran, according to the Fars news agency",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel"
+    },
+    {
+     "source": "Middle East Eye, on the child",
+     "quote": "Four other children were in critical condition, according to the report",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel"
+    },
+    {
+     "source": "Middle East Eye, on the child",
+     "quote": "The head of Iran’s Medical Council, Mohammad Raiszadeh, told Fars that the child, identified as Hossein, was killed in strikes on residential homes",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel"
+    }
+   ],
+   "derived": [
+    "January 1 is the Friday and January 3 the Sunday on the pages",
+    "five countries are Qatar, Turkey, Saudi Arabia, Egypt and Pakistan"
+   ],
+   "why": "Context, zero points. This is a large return to fighting, but the US, Israel and Iran have been the sides in this war since it began 10 months ago, and the meter scores a war reaching someone new. Any country outside it that is hit is checked as its own fact.",
+   "gains": "Said by the US and Israeli governments and by Iran. Who gains from a return to fighting two days before planned talks, and why now?",
+   "use": "First reports change. Look for what each government confirms, and for whether the ministers still travel to Tehran.",
+   "short": "US and Israel resume major strikes on Iran; Iran fires back",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "iraq-four-sites-jan-02",
+   "date": "2027-01-01",
+   "grade": "claim",
+   "status": "watching",
+   "rule": "widens",
+   "size": "medium",
+   "theater": "Middle East",
+   "text": "Iraq's military said early on January 2, Baghdad time, that four places in Iraq had been attacked. Three were sites of the Popular Mobilization Forces, which are part of Iraq's state forces, including a headquarters in Baghdad's Green Zone. The fourth was a religious hall in Karbala. Iraq did not say who did it. A security source told Shafaq News that two people were wounded.",
+   "sources": [
+    {
+     "name": "WWAY (AP), on the strikes",
+     "date": "2027-01-01",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "name": "Hathalyoum, on Iraq",
+     "date": "2027-01-02",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "WWAY (AP), on the strikes",
+     "quote": "Iraq’s military said in a statement that four locations in the country “were subjected to brutal attacks.”",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "source": "WWAY (AP), on the strikes",
+     "quote": "is officially part of the Iraqi military – in Baghdad’s Green Zone, two other PMF sites elsewhere, and a Shiite religious hall in Karbala",
+     "url": "https://www.wwaytv3.com/us-and-israel-have-launched-joint-campaign-against-iran/"
+    },
+    {
+     "source": "Hathalyoum, on Iraq",
+     "quote": "said early on Saturday",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    },
+    {
+     "source": "Hathalyoum, on Iraq",
+     "quote": "The statement did not say who carried out the attacks",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    },
+    {
+     "source": "Hathalyoum, on Iraq",
+     "quote": "a security source told Shafaq News that the strike in al-Qaimhad wounded two people",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    },
+    {
+     "source": "Hathalyoum, on Iraq",
+     "quote": "Strikesalso hit the Husseiniya in Karbala's al-Bubiyat area, the general staffheadquarters in the Green Zone and a PMF logistics support base in TuzKhurmatu",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    },
+    {
+     "source": "Hathalyoum, on Iraq",
+     "quote": "details would be announced later",
+     "url": "https://en.hathalyoum.net/articles/314318"
+    }
+   ],
+   "derived": [
+    "three is the four places less the religious hall",
+    "It was still January 1 in Chicago, the day this meter uses; January 2 is the Saturday on both pages"
+   ],
+   "why": "Waiting at zero. Iraq confirmed the attacks, but nobody has said on the record who carried them out, and the rule asks for a country at war. Repeated places hit at once would be medium.",
+   "gains": "Said by Iraq's military. Who carried out the attacks, and will anyone say so on the record?",
+   "use": "Iraq said it would announce more details later. Look for those, and for any word from the US or Israel.",
+   "short": "Iraq says four sites were attacked; no one named"
+  },
+  {
+   "id": "uae-jordan-missiles-jan-02",
+   "date": "2027-01-01",
+   "grade": "claim",
+   "status": "watching",
+   "rule": "widens",
+   "size": "small",
+   "theater": "Middle East",
+   "text": "The United Arab Emirates said its air defences intercepted a missile threat early on January 2, local time, and gave the all-clear minutes later. Jordan's state television said the kingdom was intercepting missiles that had entered its airspace. The Emirates did not say who fired. We found no report of anyone hurt in either country.",
+   "sources": [
+    {
+     "name": "Clash Report, on the Emirates",
+     "date": "2027-01-02",
+     "url": "https://clashreport.com/world/articles/explosions-heard-in-dubai-as-air-raid-sirens-sound-across-the-city-n758ec0ba29"
+    },
+    {
+     "name": "Gulf News, on the alert",
+     "date": "2027-01-02",
+     "url": "https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913"
+    },
+    {
+     "name": "Daily Beirut, on Jordan",
+     "date": "2027-01-02",
+     "url": "https://dailybeirut.com/en/world/us-israeli-attack-on-iran-missile-response-from-tehran/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Clash Report, on the Emirates",
+     "quote": "Neither UAE authority identified the origin of the threat or gave casualty figures",
+     "url": "https://clashreport.com/world/articles/explosions-heard-in-dubai-as-air-raid-sirens-sound-across-the-city-n758ec0ba29"
+    },
+    {
+     "source": "Clash Report, on the Emirates",
+     "quote": "any sounds heard by the public resulted from air defense interceptions",
+     "url": "https://clashreport.com/world/articles/explosions-heard-in-dubai-as-air-raid-sirens-sound-across-the-city-n758ec0ba29"
+    },
+    {
+     "source": "Gulf News, on the alert",
+     "quote": "UAE air defences detected a missile threat at about 4:23 am on Jan. 2",
+     "url": "https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913"
+    },
+    {
+     "source": "Gulf News, on the alert",
+     "quote": "The all-clear came minutes later through the national early warning system",
+     "url": "https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913"
+    },
+    {
+     "source": "Daily Beirut, on Jordan",
+     "quote": "Jordanian official television reported that the Kingdom was intercepting missiles that had breached its airspace",
+     "url": "https://dailybeirut.com/en/world/us-israeli-attack-on-iran-missile-response-from-tehran/"
+    }
+   ],
+   "derived": [
+    "It was still January 1 in Chicago, the day this meter uses"
+   ],
+   "why": "Waiting at zero. Both countries reported missiles, but the pages read do not show either one naming who fired them. If a country at war is named on the record, each country would be checked as its own fact. No injury is reported on the pages read, so for now that would be small.",
+   "gains": "Said by the Emirates' defence ministry and Jordan's state television. Whose missiles were they, and were they aimed at these countries or passing over?",
+   "use": "Check the date on any missile alert you see shared. Then look for the two governments' own statements.",
+   "short": "Missile alerts in the Emirates and Jordan; no one named"
+  },
+  {
+   "id": "airspace-closures-jan-02",
+   "date": "2027-01-01",
+   "grade": "context",
+   "status": "context",
+   "theater": "Middle East",
+   "text": "Iran, Iraq and Israel closed their airspace to passenger flights after the new strikes on Iran. Iraq's notice runs for 24 hours. Syria was reported to have halted flights at Damascus airport. Notices for Kuwait, Bahrain, Qatar, the Emirates and Saudi Arabia showed no countrywide closure late on January 1.",
+   "sources": [
+    {
+     "name": "Yahoo News (IntelliNews), on flights",
+     "date": "2027-01-02",
+     "url": "https://www.yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+    },
+    {
+     "name": "Deep Arrival, on closed airspace",
+     "date": "2027-01-01",
+     "url": "https://deeparrival.com/news/iran-airspace-closed-january-2-2027-dubai-doha-flights/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Yahoo News (IntelliNews), on flights",
+     "quote": "Its notice covers the Baghdad flight information region for 24 hours",
+     "url": "https://www.yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+    },
+    {
+     "source": "Yahoo News (IntelliNews), on flights",
+     "quote": "Syria was reported to have halted flights at Damascus airport and shut its southern airspace for 24 hours",
+     "url": "https://www.yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+    },
+    {
+     "source": "Yahoo News (IntelliNews), on flights",
+     "quote": "The Gulf hubs had not followed by late on January 1",
+     "url": "https://www.yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+    },
+    {
+     "source": "Deep Arrival, on closed airspace",
+     "quote": "Iran, Iraq and Israel have closed their skies to passenger flights after new US and Israeli strikes on Iran",
+     "url": "https://deeparrival.com/news/iran-airspace-closed-january-2-2027-dubai-doha-flights/"
+    },
+    {
+     "source": "Yahoo News (IntelliNews), on flights",
+     "quote": "Notices for Kuwait, Bahrain, Qatar, the UAE and Saudi Arabia showed no countrywide closures",
+     "url": "https://www.yahoo.com/news/world/articles/iran-halts-flights-main-tehran-002123846.html"
+    }
+   ],
+   "why": "Context, zero points. The rule scores a closure aimed at a rival country. These close the sky to every passenger flight, for safety while missiles are flying.",
+   "gains": "Said by the three countries' flight authorities, through travel and business reports. When will each one reopen?",
+   "use": "If you have a flight through the region, check with the airline before you leave home.",
+   "short": "Iran, Iraq and Israel closed their skies to passenger flights",
+   "rule": null,
+   "size": null
+  },
+  {
+   "id": "estonia-narva-garrison-jan-01",
+   "date": "2027-01-01",
+   "grade": "record",
+   "status": "scored",
+   "rule": "callup",
+   "size": "small",
+   "theater": "Europe",
+   "event": "estonia-narva-2027-01",
+   "text": "Estonia's army began a permanent posting in Narva, a city on the river border with Russia, on January 1. It starts with 80 soldiers. Until now troops came in larger numbers only for exercises and ceremonies. A permanent base is due in 2028, with room for up to 500. The brigade commander said the army has been thinking about it for many years and needs more space.",
+   "sources": [
+    {
+     "name": "ERR News, on Narva",
+     "date": "2026-12-31",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "name": "Bytes Europe (citing ERR), on Narva",
+     "date": "2027-01-01",
+     "url": "https://www.byteseu.com/2620973/"
+    },
+    {
+     "name": "The Defense Post, on Narva",
+     "date": "2027-01-01",
+     "url": "https://thedefensepost.com/2027/01/01/estonia-stations-troops-permanently-in-narva-on-russian-border/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "ERR News, on Narva",
+     "quote": "From January 1, the 1st Infantry Brigade will have a permanent presence in Narva. Initially, it will consist of 80 Scouts Battalion soldiers",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "with the possibility of increasing their number to 500 if necessary",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "We have been thinking about it for many years",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "is due to be completed in the second half of 2028",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "Bytes Europe (citing ERR), on Narva",
+     "quote": "On January 1, 2027, the 1st Infantry Brigade of the Estonian Defense Forces began permanent duty in Narva",
+     "url": "https://www.byteseu.com/2620973/"
+    },
+    {
+     "source": "The Defense Post, on Narva",
+     "quote": "Narva sits on the river that forms NATO’s border with Russia",
+     "url": "https://thedefensepost.com/2027/01/01/estonia-stations-troops-permanently-in-narva-on-russian-border/"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "said 1st Infantry Brigade commander Tarmo Kundla",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "there simply is not enough room in Tapa",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    },
+    {
+     "source": "ERR News, on Narva",
+     "quote": "EDF personnel have only been seen in Narva in larger numbers during commemorations of the War of Independence ceasefire or military exercises",
+     "url": "https://news.err.ee/1610224609/1st-infantry-brigade-to-station-80-personnel-at-new-narva-base"
+    }
+   ],
+   "why": "A government moved soldiers up to a rival's border to stay, and its brigade commander put it on the record. Small: 80 soldiers in one city, long planned, and no one hurt.",
+   "gains": "Said by Estonia's brigade commander, through the public broadcaster. Who gains from the posting, how many soldiers will be there by the autumn, and how does Russia answer?",
+   "use": "Watch the number, not the headline. Eighty soldiers is a presence; compare it with what is there in the spring.",
+   "rail": "Estonia has stationed soldiers permanently in Narva, a city on its border with Russia.",
+   "short": "Estonia stations 80 soldiers in Narva, on Russia's border",
+   "derived": [
+    "Eighty is the 80 soldiers in the ERR quote"
+   ]
   }
  ],
- "checked": "2026-12-31",
- "swept": "2026-12-31"
+ "checked": "2027-01-01",
+ "swept": "2027-01-01"
 };
