@@ -275,9 +275,562 @@ window.BUBBLE = {
    }
   ]
  },
- "checked": "2026-12-21",
- "swept": "2026-12-21",
+ "checked": "2027-01-01",
+ "swept": "2027-01-01",
  "items": [
+  {
+   "id": "sk-dec-2026-chip-exports-full",
+   "date": "2027-01-01",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "South Korea's trade ministry said December exports rose 103.3 percent from a year earlier to a record 141.3 billion dollars. Semiconductor exports climbed 258 percent to 74.45 billion dollars.",
+   "why": "Context, zero points. A national export total is a trade figure, not one company's reported sales, so it stays at zero, like the December 1 to 20 reading before it.",
+   "gains": "Said by South Korea's Ministry of Trade, Industry and Resources, as reported by Yonhap in The Korea Times. How much of the rise is more chips sold, and how much is higher prices per chip?",
+   "use": "Watch whether Samsung and SK hynix report the same jump in their own results.",
+   "sources": [
+    {
+     "name": "The Korea Times",
+     "date": "2027-01-01",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Korea Times",
+     "quote": "South Korea's exports more than doubled from a year earlier to a new record monthly high of $141.3 billion in December, driven by a surge in chip shipments, data showed Friday.",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    },
+    {
+     "source": "The Korea Times",
+     "quote": "Monthly exports jumped 103.3 percent from a year earlier, extending their growth streak to 19 consecutive months since June 2025, the Ministry of Trade, Industry and Resources said in a press release.",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+     "about": "South Korea"
+    },
+    {
+     "source": "The Korea Times",
+     "quote": "Semiconductor exports climbed 258 percent year-on-year to $74.45 billion in December.",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+     "about": "South Korea"
+    }
+   ],
+   "derived": [
+    "December 1 to 20: the earlier customs reading already on file"
+   ]
+  },
+  {
+   "id": "nvda-dec31-year-end-slip",
+   "date": "2026-12-31",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On December 31, 2026, Nvidia closed at 134.85 dollars, down 1.33 percent. The S&P 500 fell 0.90 percent to 7,266 and the Nasdaq Composite fell 0.96 percent to 24,493.",
+   "why": "Context, zero points. Share prices moving by themselves do not score, up or down.",
+   "gains": "Said by The Motley Fool from December 31 closing prices. How much of a small year-end move is about AI, and how much is about oil, interest rates and light holiday trading?",
+   "use": "One small down day is not a trend. Compare it with the next company results before reading much into it.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "date": "2026-12-31",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Motley Fool",
+     "quote": "closed at $134.85, down 1.33%",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+     "about": "Nvidia shares, December 31, 2026"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "fell 0.90% to 7,266, and the Nasdaq Composite",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+     "about": "The S&P 500, December 31, 2026"
+    },
+    {
+     "source": "The Motley Fool",
+     "quote": "declined 0.96% to 24,493",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+     "about": "The Nasdaq Composite, December 31, 2026"
+    }
+   ],
+   "derived": [
+    "December 31, 2026: the trading day of the Motley Fool recap",
+    "S&P 500: the name of the index"
+   ],
+   "kind": "drop",
+   "short": "Nvidia -1.33%, Nasdaq -0.96% on the last day of 2026"
+  },
+  {
+   "id": "fed-fomc-minutes-ai-dec30",
+   "date": "2026-12-30",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "In the minutes of the December 8-9, 2026 Federal Open Market Committee meeting released on December 30, 2026, participants emphasized the exceptional strength of investment in data centers, power generation and related equipment and construction, while a couple of participants observed that higher financing costs and investor scrutiny had led firms to reconsider some marginal or speculative AI-related projects.",
+   "why": "Context, zero points. Central bank meeting minutes are an official observation rather than a company-confirmed spending cut or new loan, so they sit at zero on the loan-papers row, leaning closer.",
+   "gains": "Said by the Federal Reserve in its published committee minutes. Who gains when higher borrowing costs push firms to reconsider marginal AI projects, and which borrowers face the sharpest funding squeeze?",
+   "use": "Read the committee's split note on strong build-out spending alongside higher financing costs as a reminder to separate cash-funded builders from debt-funded ones.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "date": "2026-12-30",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Federal Reserve",
+     "quote": "In their discussion of business activity, participants emphasized the exceptional strength of investment in data centers, power generation, and related equipment and construction. A couple of participants observed that higher financing costs and investor scrutiny had led firms to reconsider some marginal or speculative AI-related projects.",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+     "about": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+    }
+   ],
+   "derived": [
+    "December 8-9, 2026: meeting date of the FOMC minutes published on federalreserve.gov",
+    "December 30, 2026: publication date of the December 8-9, 2026 FOMC minutes"
+   ],
+   "short": "Fed minutes: costs led some firms to rethink AI projects",
+   "signal": "papers",
+   "lean": "closer"
+  },
+  {
+   "id": "coreweave-spreads-narrow-dec29",
+   "date": "2026-12-29",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "CoreWeave's five-day median bond spread over Treasuries narrowed to 928 basis points in December 29 data, down from a late-2026 spike above 1,200 basis points. Oracle's eased from over 400 to 368 basis points.",
+   "why": "Context, zero points. What lenders charge to hold or insure debt is a market price, not a company event. Because the spread narrowed from above 1,200 basis points to 928 basis points, it is read on the insurance row leaning further.",
+   "gains": "Said by Stocktwits, citing data highlighted by Carson Group's chief market strategist. Who gains when CoreWeave's borrowing costs ease, and will the easing last?",
+   "use": "Track both widenings and narrowings on CoreWeave's credit spread so easing stress shows up beside earlier spikes.",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "date": "2026-12-30",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Stocktwits",
+     "quote": "According to Dec. 29 data highlighted by Carson Group Chief Market Strategist Ryan Detrick on X, CoreWeave’s five-day median bond spread over Treasuries sank to 928 basis points, down from its late-2026 spike above 1,200 bps.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB"
+    },
+    {
+     "source": "Stocktwits",
+     "quote": "Oracle Corp. (ORCL) mirrored the cooldown, easing from over 400 bps to 368 bps.",
+     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB"
+    }
+   ],
+   "short": "CoreWeave bond spread fell to 928 bps from above 1,200",
+   "signal": "insure",
+   "lean": "further"
+  },
+  {
+   "id": "singapore-megaspeed-charged-dec28",
+   "date": "2026-12-28",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The Singapore Police Force said in a Monday statement that Megaspeed International is suspected of conspiring with another company to illegally divert 576 servers containing Nvidia chips valued at 161.8 million dollars.",
+   "why": "Context, zero points. Criminal enforcement allegations against a chip reseller do not fit a scoring rule on the meter, so this update sits at zero beside Singapore's December 20 inspector announcement.",
+   "gains": "Said by the Singapore Police Force, as reported by Al Jazeera. Who gains when Singapore moves against suspected diversion of Nvidia servers, and could tighter overseas enforcement slow regional server sales?",
+   "use": "Keep export-control enforcement against individual resellers separate from reported chip-maker revenue, while watching filings for any Southeast Asia sales effect.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "date": "2026-12-28",
+     "url": "https://www.aljazeera.com/news/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Al Jazeera",
+     "quote": "Megaspeed International is suspected of conspiring with another company to illegally divert 576 servers containing Nvidia chips valued at $161.8m, the Singapore Police Force said in a statement on Monday",
+     "url": "https://www.aljazeera.com/news/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    }
+   ],
+   "derived": [
+    "December 20: date of Singapore's earlier inspector announcement already on file"
+   ]
+  },
+  {
+   "id": "sb-energy-ipo-pause-dec25",
+   "date": "2026-12-25",
+   "status": "watching",
+   "rule": "cut",
+   "size": "small",
+   "text": "SoftBank has put its plan to list SB Energy on hold, Bloomberg reported on December 25, 2026, citing unnamed people. SB Energy is building a data center campus in Ohio for OpenAI and had hoped to raise 5 to 7 billion dollars. SoftBank declined to comment, and an unnamed SB Energy executive said the company still wants to list when market conditions are right.",
+   "why": "Watching, zero points. The report rests on unnamed sources, and a share sale put on hold is not a cut to the building plan itself. A confirmed delay or cut to the campus would count.",
+   "gains": "Said by unnamed people to Bloomberg, summarized by The Next Web. Who carries the risk if a builder that planned on selling shares has to borrow more instead?",
+   "use": "Watch for SB Energy's own filing: a withdrawn listing or a changed building schedule would be a confirmed fact.",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "date": "2026-12-25",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Next Web",
+     "quote": "Bloomberg reported the pause on Friday, citing people familiar with the matter.",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+     "about": "SoftBank's plan to list SB Energy"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "SoftBank has put on hold its plan to list SB Energy, the company building a $500bn data centre campus in Ohio for OpenAI.",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "An unnamed SB Energy executive told Bloomberg that the company still wants to go public when market conditions are right. SoftBank declined to comment on the listing.",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    },
+    {
+     "source": "The Next Web",
+     "quote": "SB Energy had hoped to raise $5bn to $7bn from the IPO.",
+     "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    }
+   ],
+   "derived": [
+    "December 25, 2026: the Friday of the Bloomberg report, the date on The Next Web's page"
+   ]
+  },
+  {
+   "id": "dec23-chip-bounce",
+   "date": "2026-12-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "On December 23, 2026, the Nasdaq composite rose 1.1 percent to 25,028.96 and the S&P 500 rose 0.8 percent to 7,378.44, as Nvidia and other big chip stocks held firmer a day after steep drops.",
+   "why": "Context, zero points. Share prices moving by themselves do not score, up or down.",
+   "gains": "Said by The Associated Press from December 23 closing prices. Who was buying chip shares the day after they fell, and was it new money or short-term trading?",
+   "use": "Put the bounce beside the fall the day before it, and wait for company results before reading much into either.",
+   "sources": [
+    {
+     "name": "The Associated Press, on ABC News",
+     "date": "2026-12-23",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "The Associated Press, on ABC News",
+     "quote": "Indexes followed the trend set by Nvidia and other big stocks of chip companies, which held firmer a day after their steep drops led Wall Street lower on Tuesday.",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    },
+    {
+     "source": "The Associated Press, on ABC News",
+     "quote": "500 rose 60.37 points, or 0.8%, to 7,378.44.",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
+     "about": "The S&P 500, Wednesday, December 23, 2026"
+    },
+    {
+     "source": "The Associated Press, on ABC News",
+     "quote": "The Nasdaq composite rose 282.98 points, or 1.1%, to 25,028.96.",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+    }
+   ],
+   "derived": [
+    "December 23, 2026: the Wednesday of the Associated Press recap",
+    "Dec 23: December 23, 2026"
+   ],
+   "kind": "bounce",
+   "short": "Nasdaq +1.1%, S&P 500 +0.8% as chip stocks steadied Dec 23"
+  },
+  {
+   "id": "cds-snapshot-dec23",
+   "date": "2026-12-23",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "The cost of insuring Oracle's debt for five years passed 420 basis points in December, then read 355.1 on December 23, 2026. The same day's readings were 1,159.2 for CoreWeave, 164.2 for Broadcom and 130.3 for Nvidia.",
+   "why": "Context, zero points. What insurers charge is a price, not a company event. Oracle's cost passed 420 in December and stood lower, at 355.1, on December 23, so this reading leans neither way.",
+   "gains": "Said by Coinpaper, citing Financial Times reporting and Bloomberg data. Who is buying this insurance: lenders protecting loans, or traders betting on the price?",
+   "use": "Look at where the cost settles, not only at the peak that made the news.",
+   "sources": [
+    {
+     "name": "Coinpaper",
+     "date": "2026-12-28",
+     "url": "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Coinpaper",
+     "quote": "Oracle's five-year credit default swap (CDS) spread exceeded 420 basis points in December",
+     "url": "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt"
+    },
+    {
+     "source": "Coinpaper",
+     "quote": "AI Companies' Five-Year CDS Spreads December 23, 2026 · Basis points CoreWeave (CRWV) 1,159.2 Oracle (ORCL) 355.1 Broadcom (AVGO) 164.2 Nvidia (NVDA) 130.3",
+     "url": "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt"
+    }
+   ],
+   "derived": [
+    "355: 355.1 in the quote, rounded"
+   ],
+   "short": "Oracle debt insurance 355 on Dec 23, after topping 420",
+   "signal": "insure",
+   "lean": "none"
+  },
+  {
+   "id": "avgo-hock-tan-sale-dec23",
+   "date": "2026-12-23",
+   "status": "scored",
+   "rule": "insell",
+   "size": "small",
+   "text": "Broadcom President and CEO Hock E. Tan sold 43,836 shares of Broadcom common stock on the open market across two transactions, selling 18,836 shares directly on December 21, 2026 at 395.965 dollars per share and 25,000 shares through a trust on December 23, 2026 at a weighted average price of 390.17 dollars per share in trades ranging from 390.00 to 390.53 dollars. His Form 4 filing with the Securities and Exchange Commission marks the preset trading-plan box unchecked (0) and carries no preset-plan footnote.",
+   "why": "An executive of a major AI chip supplier sold shares on the open market, shown in his own SEC filing, and the filing does not mark the sale as made under a preset plan. That fits the insiders-sell rule. Insider sales are always small.",
+   "gains": "Said by Hock E. Tan in his Form 4 filing with the Securities and Exchange Commission. When a chief executive sells shares and does not mark the sale as preset, is it a view on the price or routine personal planning?",
+   "use": "Check the trading-plan box and footnotes on every Form 4 filing, and weigh insider sales cautiously alongside company results since insiders also sell for personal reasons.",
+   "sources": [
+    {
+     "name": "SEC filing, Broadcom",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "Broadcom Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Issuer in Hock E. Tan Form 4 filing"
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "President and CEO",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Hock E. Tan, Broadcom Inc."
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "0 ... Common Stock, $0.001 par value",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Trading-plan indicator marked 0 (unchecked) on Hock E. Tan Form 4"
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "2026-12-21 ... S ... 18836 ... 395.965",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Hock E. Tan direct open-market sale of Broadcom shares"
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "2026-12-23 ... S ... 25000 ... 390.17 ... By Trust",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Hock E. Tan trust open-market sale of Broadcom shares"
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "Transaction executed in multiple trades at prices ranging from $390.00 to $390.53 per share.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Hock E. Tan December 23, 2026 sale of 25,000 Broadcom shares"
+    },
+    {
+     "source": "SEC filing, Broadcom",
+     "quote": "The prices reported in column 4 above reflect the weighted average sale price per share.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/wk-form4_1798068837.xml",
+     "about": "Hock E. Tan December 23, 2026 sale"
+    }
+   ],
+   "rail": "Broadcom CEO Hock Tan sold 43,836 shares; his filing leaves the preset-plan box unchecked",
+   "derived": [
+    "43,836 shares: 18,836 shares sold December 21 plus 25,000 shares sold December 23",
+    "Form 4: SEC insider transaction filing for Broadcom CEO Hock E. Tan",
+    "December 21, 2026: 2026-12-21 in the Form 4 XML",
+    "December 23, 2026: 2026-12-23 in the Form 4 XML"
+   ],
+   "event": "broadcom-hock-tan-sale-2026-12"
+  },
+  {
+   "id": "spacex-nvda-250b-report-dec23",
+   "date": "2026-12-23",
+   "status": "watching",
+   "rule": "orders",
+   "size": "big",
+   "text": "24/7 Wall St., citing a December 23, 2026 New York Times report based on unnamed sources, reported that SpaceX is on track to spend about 250 billion dollars on Nvidia chips in 2027. Neither company has confirmed the figure, and it is not a confirmed purchase order or publicly disclosed contract.",
+   "why": "Watching, zero points. The report cites unnamed sources, neither company has confirmed the 250 billion dollar figure, and future 2027 spending is not reported completed sales yet. If confirmed as actual sales growth above 100 billion dollars, it would sit in the big tier.",
+   "gains": "Said by The New York Times citing unnamed sources, summarized by 24/7 Wall St. Who gains when an unconfirmed 250 billion dollar chip-spending estimate circulates?",
+   "use": "Wait for confirmed revenue or a disclosed purchase contract from Nvidia or SpaceX before treating a reported 2027 spending figure as booked chip sales.",
+   "sources": [
+    {
+     "name": "24/7 Wall St.",
+     "date": "2026-12-24",
+     "url": "https://247wallst.com/market-movers/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "24/7 Wall St.",
+     "quote": "The New York Times reported on Dec. 23, 2026, citing unnamed sources, that SpaceX ... is on track to spend about $250 billion on NVIDIA ... chips in 2027. Neither company has confirmed the figure; Musk and SpaceX did not respond.",
+     "url": "https://247wallst.com/market-movers/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "quote": "not a confirmed purchase order or publicly disclosed contract",
+     "url": "https://247wallst.com/market-movers/2026/12/24/spacex-could-spend-250-billion-on-nvidia-chips-in-2027-more-than-nvidias-entire-revenue-last-year/",
+     "about": "Reported 2027 SpaceX spending on Nvidia chips"
+    }
+   ],
+   "date_label": "Reported Dec 23",
+   "derived": [
+    "December 23, 2026: Dec. 23, 2026 in the 24/7 Wall St. quote"
+   ]
+  },
+  {
+   "id": "sp-nvda-cut-dec22",
+   "date": "2026-12-22",
+   "status": "scored",
+   "rule": "downgrade",
+   "size": "medium",
+   "text": "S&P Global Ratings cut Nvidia's credit rating one step on December 22, 2026, from AA to AA-, with a negative outlook. It pointed to weaknesses in the company's financial controls and to export investigations, which it noted have not established any violations. S&P said Nvidia's competitive position and finances remain strong.",
+   "why": "A rating firm cut the rating itself, so it is medium. S&P's November 25 warning was the first step of the same action, so it now sits at zero and only the cut counts. AA- is still a high grade, far from the line into junk.",
+   "gains": "Said by S&P Global Ratings, as reported by Stock Analysis. Who is affected when a major AI supplier is rated a step lower, and what would S&P need to see to reverse it?",
+   "use": "Read the reason, not only the letter: S&P pointed to how the company is run, and said its finances remain strong.",
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "date": "2026-12-22",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Stock Analysis",
+     "quote": "S&P Global Ratings cut Nvidia's credit rating from AA to AA- on Tuesday",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "AA- is still the fourth-highest grade on S&P's scale. But the outlook is negative",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+     "about": "Nvidia's credit rating"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "S&P warned of a downgrade on November 25, days after Jensen Huang returned as CEO.",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+     "about": "Nvidia"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "Nvidia has reported material weaknesses in its financial controls",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "S&P noted that the investigations have not established any violations.",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+     "about": "Nvidia export investigations"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "S&P says Nvidia's competitive position and finances remain strong",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+    }
+   ],
+   "rail": "S&P cut Nvidia's credit rating one step, from AA to AA-",
+   "derived": [
+    "November 25: the date of S&P's earlier warning, already on file",
+    "one step: AA to AA- in the quote",
+    "December 22, 2026: the Tuesday in the quote, the date on Stock Analysis's page"
+   ],
+   "event": "nvidia-rating-sp-2026-12"
+  },
+  {
+   "id": "whitefiber-stonepeak-loan-dec22",
+   "date": "2026-12-22",
+   "status": "scored",
+   "rule": "debt",
+   "size": "small",
+   "text": "WhiteFiber said on December 22, 2026 that its subsidiary received 200 million dollars in a first term loan led by Stonepeak Credit for its NC-1 data center in Madison, North Carolina. The agreement allows 300 million dollars in total. The site is already running under a long-term customer contract.",
+   "why": "An AI data center funded with borrowed money, confirmed in the company's own release. 200 million dollars is under 10 billion, so it is small.",
+   "gains": "Said by WhiteFiber in its press release filed with the Securities and Exchange Commission. What does the lender get if the customer leaves, and what will WhiteFiber build next?",
+   "use": "Note that this site is already running with a customer. Compare that with loans for sites not yet built.",
+   "sources": [
+    {
+     "name": "SEC filing, WhiteFiber",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026131969/ea031635701ex99-1.htm"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "SEC filing, WhiteFiber",
+     "quote": "received $200 million in initial term loan funding led by Stonepeak Credit",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026131969/ea031635701ex99-1.htm",
+     "about": "Enovum NC-1 Bidco, LLC, a WhiteFiber subsidiary"
+    },
+    {
+     "source": "SEC filing, WhiteFiber",
+     "quote": "under its previously announced credit agreement for the NC-1 data center in Madison, North Carolina",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026131969/ea031635701ex99-1.htm",
+     "about": "WhiteFiber"
+    },
+    {
+     "source": "SEC filing, WhiteFiber",
+     "quote": "provides for $300 million in total term loan commitments",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026131969/ea031635701ex99-1.htm",
+     "about": "WhiteFiber's NC-1 credit agreement"
+    },
+    {
+     "source": "SEC filing, WhiteFiber",
+     "quote": "the site is already delivering 40 MW of IT load under a long-term customer contract",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002042022/000121390026131969/ea031635701ex99-1.htm",
+     "about": "WhiteFiber's NC-1 data center"
+    }
+   ],
+   "rail": "WhiteFiber borrowed 200 million dollars against its North Carolina AI data center",
+   "derived": [
+    "NC-1: the name of WhiteFiber's data center",
+    "December 22, 2026: the date of the press release"
+   ],
+   "event": "whitefiber-nc1-loan-2026-12"
+  },
+  {
+   "id": "intel-china-commitments-dec22",
+   "date": "2026-12-22",
+   "status": "watching",
+   "rule": "orders",
+   "size": "medium",
+   "text": "Reuters reported, from unnamed people, that Chinese buyers have committed to more than 2 million of Intel's upcoming Crescent Island AI chips, valued at 16 to 22 billion dollars. One person said no firm orders had been placed, while two others said major Chinese cloud providers had already ordered.",
+   "why": "Watching, zero points. The report rests on unnamed people who disagree on whether the orders are firm. Confirmed growth in chip orders or sales would count.",
+   "gains": "Said by unnamed people to Reuters, summarized by Stock Analysis. Who gains from news of large commitments before the chip is in mass production, and could new export rules stop the sales?",
+   "use": "Wait for Intel to report the orders or the sales in its own results.",
+   "sources": [
+    {
+     "name": "Stock Analysis",
+     "date": "2026-12-22",
+     "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Stock Analysis",
+     "quote": "has secured purchase commitments in China for more than 2 million of its upcoming Crescent Island AI chips, with ByteDance, Alibaba and Tencent among the prospective buyers, Reuters reports",
+     "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+     "about": "Intel"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "the Chinese commitments are valued at $16B–$22B",
+     "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+     "about": "Intel's Crescent Island chips"
+    },
+    {
+     "source": "Stock Analysis",
+     "quote": "One person told Reuters that no firm orders had been placed, while two others said major Chinese cloud providers had already ordered the chip.",
+     "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+     "about": "Intel's Crescent Island chips"
+    }
+   ]
+  },
   {
    "id": "house-ai-chip-curbs-dec21",
    "date": "2026-12-21",
@@ -410,6 +963,41 @@ window.BUBBLE = {
    ],
    "derived": [
     "December 20: Dec. 20 in the MLQ.ai quote"
+   ]
+  },
+  {
+   "id": "sk-dec-chip-exports-dec20",
+   "date": "2026-12-20",
+   "status": "context",
+   "rule": null,
+   "size": null,
+   "text": "Korea Customs Service figures show semiconductor exports for December 1 to 20 up 237.3% to $39.279 billion, a record for the period and 49.8% of the country's total exports of $78.858 billion.",
+   "why": "Context, zero points. A national export total is a running trade figure, not one company's reported sales, so it stays at zero.",
+   "gains": "Said by the Korea Customs Service, as reported by Seoul Economic Daily. Who gains when chips make up this much of one country's exports, and how much of the rise is price rather than volume?",
+   "use": "Watch the next export reading for whether chip shipments keep rising or turn down.",
+   "sources": [
+    {
+     "name": "Seoul Economic Daily",
+     "date": "2026-12-21",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498"
+    }
+   ],
+   "quotes": [
+    {
+     "source": "Seoul Economic Daily",
+     "quote": "Exports from Dec. 1 to 20 totaled $78.858 billion on a customs-clearance basis, up 83.5% from a year earlier, the Korea Customs Service said on Dec. 21.",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+     "about": "South Korea's exports"
+    },
+    {
+     "source": "Seoul Economic Daily",
+     "quote": "By item, semiconductor exports jumped 237.3% to $39.279 billion, a record for the period. Their share of total exports was 49.8%, up 22.7 percentage points from a year earlier.",
+     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+     "about": "South Korea's semiconductor exports, Korea Customs Service"
+    }
+   ],
+   "derived": [
+    "December 1 to 20: Dec. 1 to 20 in the Seoul Economic Daily quote"
    ]
   },
   {
@@ -1949,9 +2537,9 @@ window.BUBBLE = {
    "status": "watching",
    "rule": "miss",
    "size": "small",
-   "text": "The Wall Street Journal, citing unnamed sources familiar with the situation, reported that OpenAI's annual revenue run rate stood at 50 billion dollars in late November, roughly flat from two months earlier and nearly 20 percent below its fourth-quarter target. OpenAI did not confirm the figures, saying instead it ended the third quarter with more than 130 billion dollars on its balance sheet.",
+   "text": "The Wall Street Journal, citing unnamed sources familiar with the situation, reported that OpenAI's annual revenue run rate stood at 50 billion dollars in late November, roughly flat from two months earlier and nearly 20 percent below its fourth-quarter target. OpenAI told the Journal it ended the third quarter with more than 130 billion dollars on its balance sheet.",
    "why": "Watching, zero points. The report rests on unnamed sources and describes missing an internal target rather than a company-reported fall in year-over-year sales.",
-   "gains": "Said by unnamed sources to The Wall Street Journal, summarized by ForkLog, with a balance-sheet response from OpenAI. Who gains from leaking internal revenue pacing before a possible public listing: rivals, short sellers, or investors negotiating terms?",
+   "gains": "Said by unnamed sources to The Wall Street Journal, summarized by ForkLog, with a balance-sheet response from OpenAI. Who gains from leaking internal revenue pacing: rivals, short sellers, or investors negotiating terms?",
    "use": "Wait for OpenAI's own reported numbers or audited filings before counting leaked run-rate figures as a confirmed sales drop.",
    "sources": [
     {
@@ -1963,18 +2551,18 @@ window.BUBBLE = {
    "quotes": [
     {
      "source": "ForkLog (citing WSJ)",
-     "quote": "OpenAI is falling short of its fourth-quarter revenue targets, according to The Wall Street Journal, citing sources familiar with the situation.",
+     "quote": "OpenAI’s annual revenue run rate stood at $50 billion in late November, nearly 20% below its fourth-quarter target, The Wall Street Journal reported, citing people familiar with the situation.",
      "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/"
     },
     {
      "source": "ForkLog (citing WSJ)",
-     "quote": "These sources indicate that by late November, the annual revenue run rate for the ChatGPT developer was $50 billion. This figure was roughly the same two months earlier, leaving it nearly 20% below the quarterly target.",
+     "quote": "The figure was roughly unchanged from two months earlier, the sources said.",
      "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/",
-     "about": "OpenAI"
+     "about": "OpenAI's annual revenue run rate"
     },
     {
      "source": "ForkLog (citing WSJ)",
-     "quote": "In response to a WSJ inquiry, OpenAI stated that by the end of the third quarter, the company had more than $130 billion on its balance sheet, which they believe is sufficient for long-term planning.",
+     "quote": "OpenAI told the Journal it had more than $130 billion on its balance sheet at the end of the third quarter, an amount it considers sufficient for long-term planning.",
      "url": "https://forklog.com/en/wsj-openai-misses-revenue-forecast-by-20/"
     }
    ]
@@ -2356,11 +2944,11 @@ window.BUBBLE = {
   {
    "id": "sp-nvda-creditwatch-nov25",
    "date": "2026-11-25",
-   "status": "scored",
-   "rule": "downgrade",
-   "size": "small",
+   "status": "context",
+   "rule": null,
+   "size": null,
    "text": "S&P put Nvidia's AA issuer and senior unsecured debt ratings on CreditWatch negative, with a possible cut of one notch within 90 days, and lowered its management and governance assessment to neutral from positive. Moody's kept its Aa1 rating and stable outlook the same day. Nvidia's shares closed at 149.30 dollars, down 3.91 percent.",
-   "why": "A rating firm signalling a possible cut on an AI borrower's debt. The rating itself was not cut, so it is sized like an outlook change: small. The share move that day is part of the same event and does not count again. Moody's earlier outlook change is a separate event by a separate firm.",
+   "why": "Context, zero points. This was S&P's warning that it might cut Nvidia's rating. The cut came on December 22 and is scored there, so the warning and the cut count once, sized on the cut. It was scored as small until then. Moody's earlier outlook change is a separate event by a separate firm.",
    "gains": "Said by S&P Global Ratings, as reported by InvestingLive and FinanceFeeds. Moody's read the same week the other way. Who gains when two rating firms disagree, and what would settle it?",
    "use": "A watch is a rating firm saying it may move. Note the 90 day clock and watch for board changes that could head off a cut.",
    "sources": [
@@ -2404,8 +2992,12 @@ window.BUBBLE = {
      "url": "https://financefeeds.com/nvidia-shares-sp-creditwatch-negative/"
     }
    ],
-   "rail": "S&P put Nvidia's AA rating on watch for a possible one-notch cut",
-   "event": "nvidia-rating-sp-2026-11"
+   "derived": [
+    "December 22: the date of S&P's cut, in its own entry on this list"
+   ],
+   "short": "S&P put Nvidia's AA rating on watch for a possible cut",
+   "signal": "ratings",
+   "lean": "closer"
   },
   {
    "id": "adi-nov24-fall",
@@ -6658,41 +7250,6 @@ window.BUBBLE = {
    "date_label": "Jan 8",
    "kind": "bounce",
    "short": "Zhipu AI rose in its Hong Kong debut, week not checked"
-  },
-  {
-   "id": "sk-dec-chip-exports-dec20",
-   "date": "2026-12-20",
-   "status": "context",
-   "rule": null,
-   "size": null,
-   "text": "Korea Customs Service figures show semiconductor exports for December 1 to 20 up 237.3% to $39.279 billion, a record for the period and 49.8% of the country's total exports of $78.858 billion.",
-   "why": "Context, zero points. A national export total is a running trade figure, not one company's reported sales, so it stays at zero.",
-   "gains": "Said by the Korea Customs Service, as reported by Seoul Economic Daily. Who gains when chips make up this much of one country's exports, and how much of the rise is price rather than volume?",
-   "use": "Watch the next export reading for whether chip shipments keep rising or turn down.",
-   "sources": [
-    {
-     "name": "Seoul Economic Daily",
-     "date": "2026-12-21",
-     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498"
-    }
-   ],
-   "quotes": [
-    {
-     "source": "Seoul Economic Daily",
-     "quote": "Exports from Dec. 1 to 20 totaled $78.858 billion on a customs-clearance basis, up 83.5% from a year earlier, the Korea Customs Service said on Dec. 21.",
-     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
-     "about": "South Korea's exports"
-    },
-    {
-     "source": "Seoul Economic Daily",
-     "quote": "By item, semiconductor exports jumped 237.3% to $39.279 billion, a record for the period. Their share of total exports was 49.8%, up 22.7 percentage points from a year earlier.",
-     "url": "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
-     "about": "South Korea's semiconductor exports, Korea Customs Service"
-    }
-   ],
-   "derived": [
-    "December 1 to 20: Dec. 1 to 20 in the Seoul Economic Daily quote"
-   ]
   }
  ],
  "playbook": {
